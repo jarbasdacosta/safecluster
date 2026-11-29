@@ -25,6 +25,32 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
+
+      # MARCA_PORTOES_CI_V1 (29/11/2026). Decisao do dono: as provas BLOQUEIAM
+      # a publicacao, o check so avisa. Prova quebrada e defeito de
+      # comportamento; tipos e formatacao nao mudam o que o site diz, e parar a
+      # publicacao do boletim por causa deles contraria a regra de o site
+      # atualizar assim que a B3 publica.
+      # Medido no CT109 em 29/11: test 2 s, check 15 s, build 67 s.
+      - name: Provas — reprovar aqui PARA a publicacao
+        run: npm test
+
+      - name: Tipos e formatacao — so avisa, nao para
+        id: check
+        continue-on-error: true
+        run: npm run check
+
+      - name: Dizer que o check reprovou, onde se veja
+        if: steps.check.outcome == 'failure'
+        run: |
+          echo "::warning title=npm run check reprovou::A publicacao seguiu de proposito; o detalhe esta no log do passo anterior."
+          {
+            echo "### npm run check reprovou"
+            echo
+            echo "A publicacao **seguiu**, de proposito: tipos e formatacao nao mudam o que o site diz."
+            echo "O detalhe esta no log do passo anterior."
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - run: npx quartz build
       - uses: actions/upload-pages-artifact@v3
         with:
