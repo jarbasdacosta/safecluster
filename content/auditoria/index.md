@@ -1,34 +1,33 @@
 ---
 title: "Auditoria dos dados"
-date: 2026-11-28
+date: 2026-11-29
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ⚠ 2 ponto(s) de atenção
+# ✅ Dados íntegros
 
-*Medido em 28/11/2026 às 08:21 · último pregão no acervo: 27/11/2026*
+*Medido em 29/11/2026 às 16:31 · último pregão no acervo: 27/11/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
+
+> [!note] Medição datada, em página própria
+
+> [O fechamento do WIN: 1 pregão em 6 publica o número errado](/auditoria/fechamento-do-win) — medido em 29/11/2026, em 94 pregões: a série histórica do WIN trunca o leilão de fechamento e erra o fechamento oficial em 15 deles, até 165 pontos. O feed, que traz a barra das 18:30, acerta em 94 de 94.
 
 ## A série do pregão chegou inteira?
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 563 | 565 | 09:03 ⚠ | 18:31 | 7 min ⚠ | sim |
+| WINSN | 563 | 565 | 09:03 ⚠ | 18:31 | 1 min | sim |
 | WDOSN | 567 | 570 | 09:03 ⚠ | 18:29 | 1 min | sim |
 | DI1SN | 534 | 528 | 09:03 ⚠ | 17:59 | 2 min | sim |
-| IBOV | 492 | 493 | 10:02 ⚠ | 18:18 | 6 min ⚠ | sim |
+| IBOV | 492 | 493 | 10:02 ⚠ | 18:18 | 1 min | sim |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
 > - **Primeiro**: a hora do primeiro candle. Mais tarde que o costume significa que o começo do pregão não chegou.
-> - **Maior vão**: o maior intervalo sem candle **dentro** do pregão.
+> - **Maior vão**: o maior intervalo sem candle **dentro** do pregão. O último vão do dia não entra na conta: é o leilão de fechamento, em que não há negócio e por isso não há candle. Medido em 27/11/2026, o WIN tem 7 min entre 18:24 e 18:31, e a barra das 18:31 move 18.822 contratos em 20 negócios — é o fechamento oficial, não uma falha.
 > - **D1 bate com M1**: a barra diária tem de ter a abertura do primeiro minuto, os extremos de todos os minutos e o fechamento do último. Quando não bate, um dos dois está errado.
-
-### O que não está certo
-
-- WINSN: vao de 7 min dentro do pregao de 2026.11.27 (18:24 -> 18:31)
-- IBOV: vao de 6 min dentro do pregao de 2026.11.27 (18:12 -> 18:18)
 
 ## O que já foi publicado mudou?
 
@@ -54,28 +53,36 @@ Cada vez que um pregão já publicado mudou, fica registrado aqui — mesmo depo
 
 | Registrado em | Pregão | O que mudou | Antes | Depois | Diferença |
 |---|---|---|---|---|---:|
-| 27/11/2026 20:25 | 27/11/2026 | operacoes vai-na-onda | 1 op · -723,27 pts líq | 2 op · 1.776,73 pts líq | +2.500 pts |
-| 27/11/2026 20:25 | 27/11/2026 | operacoes por-do-sol | não havia | 1 op · 15 pts líq | +15 pts |
-| 27/11/2026 20:25 | 27/11/2026 | operacoes adx-da-manha | 1 op · 2.200 pts líq | 1 op · 2.379,14 pts líq | +179,14 pts |
+| 27/11/2026 20:25 | 27/11/2026 | operações vai-na-onda | 1 op · -723,27 pts líq | 2 op · 1.776,73 pts líq | +2.500 pts |
+| 27/11/2026 20:25 | 27/11/2026 | operações por-do-sol | não havia | 1 op · 15 pts líq | +15 pts |
+| 27/11/2026 20:25 | 27/11/2026 | operações adx-da-manha | 1 op · 2.200 pts líq | 1 op · 2.379,14 pts líq | +179,14 pts |
 | 27/11/2026 20:25 | 2026.11.27 | serie WINSN | 141 candles · mínima 181.910 · fechamento 181.950 | 563 candles · mínima 177.050 · fechamento 177.600 | +422 candles |
 | 27/11/2026 20:25 | 2026.11.27 | serie WDOSN | 141 candles · máxima 5.562,5 · fechamento 5.536 | 567 candles · máxima 5.591,5 · fechamento 5.576,5 | +426 candles |
 | 27/11/2026 20:25 | 2026.11.27 | serie IBOV | 82 candles · mínima 176.814 · fechamento 180.825 | 492 candles · mínima 175.899 · fechamento 176.573 | +410 candles |
 | 27/11/2026 20:25 | 2026.11.27 | serie DI1SN | 141 candles · máxima 13,95 · fechamento 13,89 | 534 candles · máxima 13,97 · fechamento 13,93 | +393 candles |
-| 27/11/2026 12:24 | 26/11/2026 | operacoes tendencia-forte-do-dia | 3 op · 2.827,42 pts líq | 4 op · 4.469,58 pts líq | +1.642,17 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operacoes primeira-vela-de-quinta | não havia | 1 op · 591,32 pts líq | +591,32 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operacoes macd-na-tendencia | 1 op · 3.016,61 pts líq | 2 op · 3.001,61 pts líq | -15 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operacoes ifr-de-tendencia | 2 op · 1.347,15 pts líq | 2 op · 1.347,09 pts líq | -0,06 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operacoes fibo-50-do-dia | 1 op · 1.990 pts líq | deixou de existir | -1.990 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operacoes explosao-da-bollinger | 1 op · 2.405 pts líq | 1 op · 2.410 pts líq | +5 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operacoes adx-da-manha | 2 op · 1.952,63 pts líq | 2 op · 1.952,56 pts líq | -0,07 pts |
+| 27/11/2026 12:24 | 26/11/2026 | operações tendencia-forte-do-dia | 3 op · 2.827,42 pts líq | 4 op · 4.469,58 pts líq | +1.642,17 pts |
+| 27/11/2026 12:24 | 26/11/2026 | operações primeira-vela-de-quinta | não havia | 1 op · 591,32 pts líq | +591,32 pts |
+| 27/11/2026 12:24 | 26/11/2026 | operações macd-na-tendencia | 1 op · 3.016,61 pts líq | 2 op · 3.001,61 pts líq | -15 pts |
+| 27/11/2026 12:24 | 26/11/2026 | operações ifr-de-tendencia | 2 op · 1.347,15 pts líq | 2 op · 1.347,09 pts líq | -0,06 pts |
+| 27/11/2026 12:24 | 26/11/2026 | operações fibo-50-do-dia | 1 op · 1.990 pts líq | deixou de existir | -1.990 pts |
+| 27/11/2026 12:24 | 26/11/2026 | operações explosao-da-bollinger | 1 op · 2.405 pts líq | 1 op · 2.410 pts líq | +5 pts |
+| 27/11/2026 12:24 | 26/11/2026 | operações adx-da-manha | 2 op · 1.952,63 pts líq | 2 op · 1.952,56 pts líq | -0,07 pts |
 | 27/11/2026 12:24 | 2026.11.26 | serie WINSN | 550 candles · abertura 170.620 · mínima 170.570 | 562 candles · abertura 169.790 · mínima 169.340 | +12 candles |
 
 Os 15 mais recentes. A lista completa está em [incidentes.csv](auditoria/incidentes.csv).
+
+## Algum aviso deixou de sair?
+
+Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi aceito pelo Telegram.
 
 ## Histórico das medições
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 29/11/2026 16:27 | 2026.11.27 | 0 | 0 |
+| 29/11/2026 16:25 | 2026.11.27 | 0 | 0 |
+| 29/11/2026 16:19 | 2026.11.27 | 2 | 0 |
+| 28/11/2026 08:21 | 2026.11.27 | 2 | 0 |
 | 27/11/2026 20:25 | 2026.11.27 | 2 | 5 |
 | 27/11/2026 13:32 | 2026.11.26 | 1 | 0 |
 | 27/11/2026 13:09 | 2026.11.26 | 1 | 0 |
