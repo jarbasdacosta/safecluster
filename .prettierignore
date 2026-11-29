@@ -1,3 +1,9 @@
 public
 node_modules
 .quartz-cache
+
+# 29/11/2026 — o que NAO e codigo nosso, e por isso nao e conferido aqui.
+# Mesma razao do Pendulo: o prettier reclamava da saida do sistema, e
+# reformatar content/ reescreveria pagina publicada, que e o registro.
+content
+quartz/static

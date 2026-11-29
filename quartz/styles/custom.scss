@@ -18,8 +18,13 @@
   }
 }
 @keyframes sb3-forte-pulso {
-  0%, 100% { box-shadow: 0 0 0 0 transparent; }
-  50% { box-shadow: 0 0 16px 3px var(--color); }
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+  50% {
+    box-shadow: 0 0 16px 3px var(--color);
+  }
 }
 
 /* v7-ondaleta: simbolo antes do nome do site */
@@ -35,11 +40,17 @@
   width: 2.4rem;
   height: 1.6rem;
   flex: none;
-  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><circle cx='24' cy='24' r='17' fill='none' stroke='%239A97F0' stroke-width='1.6' stroke-dasharray='2 4'/><path d='M18 17 L31 21 L21 31 Z' fill='none' stroke='%236C69DE' stroke-width='1.8' stroke-linejoin='round'/><circle cx='18' cy='17' r='4.4' fill='%236C69DE'/><circle cx='31' cy='21' r='4.4' fill='%236C69DE'/><circle cx='21' cy='31' r='4.4' fill='%236C69DE'/></svg>") no-repeat center / contain;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><circle cx='24' cy='24' r='17' fill='none' stroke='%239A97F0' stroke-width='1.6' stroke-dasharray='2 4'/><path d='M18 17 L31 21 L21 31 Z' fill='none' stroke='%236C69DE' stroke-width='1.8' stroke-linejoin='round'/><circle cx='18' cy='17' r='4.4' fill='%236C69DE'/><circle cx='31' cy='21' r='4.4' fill='%236C69DE'/><circle cx='21' cy='31' r='4.4' fill='%236C69DE'/></svg>")
+    no-repeat center / contain;
 }
 @media (max-width: 800px) {
-  .page-title { font-size: 1.3rem; }
-  .page-title a::before { width: 1.8rem; height: 1.2rem; }
+  .page-title {
+    font-size: 1.3rem;
+  }
+  .page-title a::before {
+    width: 1.8rem;
+    height: 1.2rem;
+  }
 }
 
 /* setups-tabelas v1: tabelas mais legíveis nas páginas de setups (fonte menor, 1ª coluna fixa, área mais larga) */
@@ -49,7 +60,8 @@ body[data-slug^="setups/"] {
     line-height: 1.3;
     font-variant-numeric: tabular-nums;
   }
-  th, td {
+  th,
+  td {
     padding: 0.3rem 0.55rem;
   }
   th {
@@ -85,7 +97,8 @@ body[data-slug^="setups/"] {
 
 /* sinal-b3: tabelas rolam de lado no celular */
 @media (max-width: 700px) {
-  article table, .popover-inner table {
+  article table,
+  .popover-inner table {
     display: block;
     overflow-x: auto;
     white-space: nowrap;
