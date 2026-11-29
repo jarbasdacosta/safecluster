@@ -6,19 +6,19 @@ description: "A série do pregão chegou inteira? O que já foi publicado contin
 
 # ✅ Dados íntegros
 
-*Medido em 29/11/2026 às 16:31 · último pregão no acervo: 27/11/2026*
+*Medido em 29/11/2026 às 17:18 · último pregão no acervo: 27/11/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
 > [!note] Medição datada, em página própria
 
-> [O fechamento do WIN: 1 pregão em 6 publica o número errado](/auditoria/fechamento-do-win) — medido em 29/11/2026, em 94 pregões: a série histórica do WIN trunca o leilão de fechamento e erra o fechamento oficial em 15 deles, até 165 pontos. O feed, que traz a barra das 18:30, acerta em 94 de 94.
+> [O fechamento do WIN: de 15 pregões errados para 4](/auditoria/fechamento-do-win) — a série histórica truncava o leilão de fechamento e errava o fechamento oficial em 15 de 94 pregões, até 165 pontos. Onze foram reparados em 29/11/2026 às 17h11, com fonte medida; quatro ficaram, por falta de fonte, e a decisão está registrada na página. O placar contra a barra diária passou de 79 para 90 pregões certos, de 94.
 
 ## A série do pregão chegou inteira?
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 563 | 565 | 09:03 ⚠ | 18:31 | 1 min | sim |
+| WINSN | 563 | 566 | 09:03 ⚠ | 18:31 | 1 min | sim |
 | WDOSN | 567 | 570 | 09:03 ⚠ | 18:29 | 1 min | sim |
 | DI1SN | 534 | 528 | 09:03 ⚠ | 17:59 | 2 min | sim |
 | IBOV | 492 | 493 | 10:02 ⚠ | 18:18 | 1 min | sim |
@@ -53,6 +53,10 @@ Cada vez que um pregão já publicado mudou, fica registrado aqui — mesmo depo
 
 | Registrado em | Pregão | O que mudou | Antes | Depois | Diferença |
 |---|---|---|---|---|---:|
+| 29/11/2026 17:13 | 2026.11.18 | serie WINSN | 565 candles · fechamento 168.805 | 566 candles · fechamento 168.970 | +1 candles |
+| 29/11/2026 17:13 | 2026.11.17 | serie WINSN | 565 candles · fechamento 171.565 | 566 candles · fechamento 171.540 | +1 candles |
+| 29/11/2026 17:13 | 2026.11.16 | serie WINSN | 565 candles · fechamento 170.935 | 566 candles · fechamento 171.000 | +1 candles |
+| 29/11/2026 17:13 | 2026.11.13 | serie WINSN | 565 candles · fechamento 174.230 | 566 candles · fechamento 174.360 | +1 candles |
 | 27/11/2026 20:25 | 27/11/2026 | operações vai-na-onda | 1 op · -723,27 pts líq | 2 op · 1.776,73 pts líq | +2.500 pts |
 | 27/11/2026 20:25 | 27/11/2026 | operações por-do-sol | não havia | 1 op · 15 pts líq | +15 pts |
 | 27/11/2026 20:25 | 27/11/2026 | operações adx-da-manha | 1 op · 2.200 pts líq | 1 op · 2.379,14 pts líq | +179,14 pts |
@@ -64,10 +68,6 @@ Cada vez que um pregão já publicado mudou, fica registrado aqui — mesmo depo
 | 27/11/2026 12:24 | 26/11/2026 | operações primeira-vela-de-quinta | não havia | 1 op · 591,32 pts líq | +591,32 pts |
 | 27/11/2026 12:24 | 26/11/2026 | operações macd-na-tendencia | 1 op · 3.016,61 pts líq | 2 op · 3.001,61 pts líq | -15 pts |
 | 27/11/2026 12:24 | 26/11/2026 | operações ifr-de-tendencia | 2 op · 1.347,15 pts líq | 2 op · 1.347,09 pts líq | -0,06 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operações fibo-50-do-dia | 1 op · 1.990 pts líq | deixou de existir | -1.990 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operações explosao-da-bollinger | 1 op · 2.405 pts líq | 1 op · 2.410 pts líq | +5 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operações adx-da-manha | 2 op · 1.952,63 pts líq | 2 op · 1.952,56 pts líq | -0,07 pts |
-| 27/11/2026 12:24 | 2026.11.26 | serie WINSN | 550 candles · abertura 170.620 · mínima 170.570 | 562 candles · abertura 169.790 · mínima 169.340 | +12 candles |
 
 Os 15 mais recentes. A lista completa está em [incidentes.csv](auditoria/incidentes.csv).
 
@@ -79,6 +79,8 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 29/11/2026 17:13 | 2026.11.27 | 0 | 4 |
+| 29/11/2026 16:31 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 16:27 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 16:25 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 16:19 | 2026.11.27 | 2 | 0 |
