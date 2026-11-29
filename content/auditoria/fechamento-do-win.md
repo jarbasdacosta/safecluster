@@ -70,7 +70,9 @@ A leitura **do pregão em curso** vem do feed e está certa, inclusive o fechame
 
 No **passado**, a série histórica — base dos estudos e dos backtests — agora erra o fechamento do dia em 4 de 94 pregões, não mais em 15. Qualquer regra que leia o fechamento do dia (média que inclui o último fechamento, IFR diário, "fechou acima de X", decisão de carregar posição) continua lendo um número errado nesses quatro, até 140 pontos.
 
-E uma consequência que não é do defeito, mas do conserto: **os resultados de backtest que usam o fechamento do dia mudam** nos 11 pregões corrigidos. Resultado publicado antes de 29/11/2026 às 17h11 foi calculado sobre a série antiga.
+E uma consequência que não é do defeito, mas do conserto — agora medida. As operações dos setups foram recalculadas sobre a série corrigida às 17h46, e um teste A/B contra a série antiga, às 19h44, mostrou que **1 de 87 variantes mudou**: em `adx-da-manha` variante 1 apareceu uma operação, 04/11/2026 às 11:15, venda, stop, −268,51 pontos líquidos, e o total foi de 1.990 para 1.991 operações. A preocupação ao autorizar o reparo era mexer em cinco anos de backtest; o tamanho do mexido é **uma operação em 87 variantes**. Resultado publicado antes de 29/11/2026 às 17h46 foi calculado sobre a série antiga.
+
+O teste A/B teve controle positivo, porque resultado igual seria ambíguo entre "nada mudou" e "o recálculo não leu a série que eu mandei": apontando o diretório da série para uma pasta vazia, a rodada quebra dizendo que falta o arquivo. Logo ela lê de onde foi mandada, e igual significa igual.
 
 O que **não** fazer:
 
