@@ -6,7 +6,7 @@ description: "A série do pregão chegou inteira? O que já foi publicado contin
 
 # ✅ Dados íntegros
 
-*Medido em 29/11/2026 às 17:46 · último pregão no acervo: 27/11/2026*
+*Medido em 29/11/2026 às 20:38 · último pregão no acervo: 27/11/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -30,6 +30,32 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 > - **D1 bate com M1**: a barra diária tem de ter a abertura do primeiro minuto, os extremos de todos os minutos e o fechamento do último. Quando não bate, um dos dois está errado.
 
 ## O que já foi publicado mudou?
+
+A comparação abaixo cobre **87 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 29/11/2026 às 20:38.
+
+### 70 variantes entraram na conferência nesta rodada
+
+Elas **não** são número publicado que mudou: já estavam no site e só não eram conferidas, porque a varredura olhava apenas a variante principal de cada setup. A partir desta rodada, alteração em qualquer uma delas aparece nesta página.
+
+| Setup | Variantes que entraram | Operações no histórico |
+|---|---|---|
+| adx-da-manha | #1, #2 | 3.870 |
+| bandas-de-vwap | #1, #2, #3, #4, #5 | 8.271 |
+| donchian-com-medias | #1, #2, #3, #4, #5 | 10.399 |
+| explosao-da-bollinger | #1, #2, #3, #4, #5 | 6.335 |
+| extremos-da-semana-virada | #1, #2, #3, #4, #5 | 2.756 |
+| fibo-50-do-dia | #1, #2, #3, #4, #5 | 1.168 |
+| gps-de-medias | #1, #2, #3, #4, #5 | 7.196 |
+| ifr-de-tendencia | #1, #2, #3 | 1.888 |
+| macd-na-tendencia | #1, #2, #3, #4 | 4.267 |
+| por-do-sol | #1, #2, #3, #4, #5 | 2.883 |
+| primeira-vela-80-min | #1, #2, #3, #4 | 2.233 |
+| primeira-vela-de-quinta | #1, #2, #3, #4, #5 | 2.428 |
+| pullback-na-media | #1, #2 | 432 |
+| rompe-media-200 | #1, #2, #3, #4, #5 | 1.109 |
+| rompimento-da-bollinger | #1, #2, #3 | 766 |
+| tendencia-forte-do-dia | #1, #2 | 5.312 |
+| vai-na-onda | #1, #2, #3, #4, #5 | 7.763 |
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
@@ -79,6 +105,8 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 29/11/2026 20:31 | 2026.11.27 | 0 | 0 |
+| 29/11/2026 17:46 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 17:22 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 17:18 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 17:13 | 2026.11.27 | 0 | 4 |
