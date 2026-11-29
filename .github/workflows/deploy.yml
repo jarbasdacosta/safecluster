@@ -35,8 +35,35 @@ jobs:
     runs-on: ubuntu-22.04
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url || steps.deployment3.outputs.page_url }}
     steps:
+      # MARCA_RETRY_DEPLOY_V1 (29/11/2026). MEDIDO em 22 dias: 10 episodios de
+      # falha, 7 deles de uma rodada so, com o site velho por 16 min de mediana
+      # ate a rodada seguinte publicar sozinha. As tentativas abaixo encurtam
+      # esses 16 min para cerca de 2. Os 3 episodios longos (ate 30 min) nao
+      # cabem aqui: a ULTIMA tentativa fica SEM continue-on-error de proposito,
+      # para apagao de verdade continuar falhando a rodada e chamando o vigia.
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Esperar 90s antes da 2a tentativa
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 90
+
+      - name: Deploy to GitHub Pages (2a tentativa)
+        id: deployment2
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Esperar 4 min antes da ultima tentativa
+        if: steps.deployment.outcome == 'failure' && steps.deployment2.outcome == 'failure'
+        run: sleep 240
+
+      # sem continue-on-error: aqui a rodada falha de verdade, se for o caso
+      - name: Deploy to GitHub Pages (3a tentativa)
+        id: deployment3
+        if: steps.deployment.outcome == 'failure' && steps.deployment2.outcome == 'failure'
         uses: actions/deploy-pages@v4
