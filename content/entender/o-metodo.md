@@ -1,6 +1,6 @@
 ---
 title: 6 · O método de escolha
-date: 2026-11-28
+date: 2026-11-29
 description: "A regra adotada, as outras testadas, e o que não funcionou"
 tags: [entender]
 ---

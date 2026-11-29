@@ -6,7 +6,7 @@ description: "A série do pregão chegou inteira? O que já foi publicado contin
 
 # ✅ Dados íntegros
 
-*Medido em 29/11/2026 às 17:18 · último pregão no acervo: 27/11/2026*
+*Medido em 29/11/2026 às 17:46 · último pregão no acervo: 27/11/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -79,6 +79,8 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 29/11/2026 17:22 | 2026.11.27 | 0 | 0 |
+| 29/11/2026 17:18 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 17:13 | 2026.11.27 | 0 | 4 |
 | 29/11/2026 16:31 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 16:27 | 2026.11.27 | 0 | 0 |

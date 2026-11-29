@@ -6,50 +6,13 @@ import * as Component from "./quartz/components"
 const explorerDateSort = Component.Explorer({
   sortFn: (a, b) => {
     // SETUPS-ORDEM-INICIO (gerado por gerar_setups.py — não edite à mão)
-    const ordemSetups = [
-      "carteira",
-      "operacoes",
-      "lote-inteiro",
-      "testados",
-      "ifr-de-tendencia",
-      "rompimento-da-bollinger",
-      "donchian-com-medias",
-      "adx-da-manha",
-      "por-do-sol",
-      "gps-de-medias",
-      "primeira-vela-80-min",
-      "macd-na-tendencia",
-      "tendencia-forte-do-dia",
-      "pullback-na-media",
-      "explosao-da-bollinger",
-      "vai-na-onda",
-      "extremos-da-semana-virada",
-      "bandas-de-vwap",
-      "primeira-vela-de-quinta",
-      "fibo-50-do-dia",
-      "rompe-media-200",
-    ]
-    const sa = ordemSetups.indexOf(a.slugSegment),
-      sb = ordemSetups.indexOf(b.slugSegment)
+    const ordemSetups = ["carteira", "operacoes", "lote-inteiro", "testados", "ifr-de-tendencia", "rompimento-da-bollinger", "donchian-com-medias", "adx-da-manha", "por-do-sol", "gps-de-medias", "primeira-vela-80-min", "macd-na-tendencia", "tendencia-forte-do-dia", "pullback-na-media", "explosao-da-bollinger", "vai-na-onda", "extremos-da-semana-virada", "bandas-de-vwap", "primeira-vela-de-quinta", "fibo-50-do-dia", "rompe-media-200"]
+    const sa = ordemSetups.indexOf(a.slugSegment), sb = ordemSetups.indexOf(b.slugSegment)
     if (sa !== -1 || sb !== -1) return (sa === -1 ? 999 : sa) - (sb === -1 ? 999 : sb)
     // SETUPS-ORDEM-FIM
     // ENTENDER-ORDEM-INICIO (gerado por site.py — não edite à mão)
-    const ordemEntender = [
-      "index",
-      "o-problema",
-      "os-setups",
-      "por-que-combinar",
-      "suavidade",
-      "o-que-o-passado-preve",
-      "o-metodo",
-      "o-ranking",
-      "ano-a-ano",
-      "extrato",
-      "limites",
-      "glossario",
-    ]
-    const ea = ordemEntender.indexOf(a.slugSegment),
-      eb = ordemEntender.indexOf(b.slugSegment)
+    const ordemEntender = ["index", "o-problema", "os-setups", "por-que-combinar", "suavidade", "o-que-o-passado-preve", "o-metodo", "o-ranking", "ano-a-ano", "extrato", "limites", "glossario"]
+    const ea = ordemEntender.indexOf(a.slugSegment), eb = ordemEntender.indexOf(b.slugSegment)
     if (ea !== -1 || eb !== -1) return (ea === -1 ? 999 : ea) - (eb === -1 ? 999 : eb)
     // ENTENDER-ORDEM-FIM
     // menu: ordem fixa na raiz do site
