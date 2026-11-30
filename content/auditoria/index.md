@@ -4,9 +4,9 @@ date: 2026-11-30
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ✅ Dados íntegros
+# ⚠ 5 ponto(s) de atenção
 
-*Medido em 30/11/2026 às 16:57 · último pregão no acervo: 27/11/2026*
+*Medido em 30/11/2026 às 20:25 · último pregão no acervo: 30/11/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -18,16 +18,21 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 563 | 566 | 09:03 ⚠ | 18:31 | 1 min | sim |
-| WDOSN | 567 | 570 | 09:03 ⚠ | 18:29 | 1 min | sim |
-| DI1SN | 534 | 528 | 09:03 ⚠ | 17:59 | 2 min | sim |
-| IBOV | 492 | 493 | 10:02 ⚠ | 18:18 | 1 min | sim |
+| WINSN | 564 | 566 | 09:02 ⚠ | 18:31 | 1 min | **não** ⚠ |
+| WDOSN | 533 ⚠ | 570 | 09:00 | 18:28 | 4 min ⚠ | **não** ⚠ |
+| DI1SN | 537 | 530 | 09:01 ⚠ | 17:59 | 2 min | **não** ⚠ |
+| IBOV | 495 | 492 | 10:01 | 18:20 | 1 min | **não** ⚠ |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
 > - **Primeiro**: a hora do primeiro candle. Mais tarde que o costume significa que o começo do pregão não chegou.
 > - **Maior vão**: o maior intervalo sem candle **dentro** do pregão. O último vão do dia não entra na conta: é o leilão de fechamento, em que não há negócio e por isso não há candle. Medido em 27/11/2026, o WIN tem 7 min entre 18:24 e 18:31, e a barra das 18:31 move 18.822 contratos em 20 negócios — é o fechamento oficial, não uma falha.
 > - **D1 bate com M1**: a barra diária tem de ter a abertura do primeiro minuto, os extremos de todos os minutos e o fechamento do último. Quando não bate, um dos dois está errado.
+
+### O que não está certo
+
+- WDOSN: 533 candles em 2026.11.30, mediana dos últimos 10 pregões é 570 — faltam 37
+- WDOSN: vão de 4 min dentro do pregão de 2026.11.30 (16:30 -> 16:34)
 
 ## O feed concorda com a barra diária?
 
@@ -48,19 +53,38 @@ Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondam
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **87 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 30/11/2026 às 16:57.
+A comparação abaixo cobre **87 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 30/11/2026 às 20:25.
 
-Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
+**Mudança em pregão anterior é o alarme desta página:** o site vai publicar hoje um número diferente do que publicou antes, e quem leu antes leu outra coisa.
+
+### Série do DI1SN, pregão de 2026.11.30
+
+- Candles: **30 → 537**
+- Abertura do dia: **13,94 → 13,94**
+- Máxima: 13,95 → 13,95 · Mínima: **13,805 → 13,735** · Fechamento: 13,82 → 13,8
+
+### Série do WDOSN, pregão de 2026.11.30
+
+- Candles: **31 → 533**
+- Abertura do dia: **5.560 → 5.560**
+- Máxima: 5.563 → 5.570 · Mínima: **5.523 → 5.520** · Fechamento: 5.525,5 → 5.550,5
+
+### Série do WINSN, pregão de 2026.11.30
+
+- Candles: **29 → 564**
+- Abertura do dia: **178.220 → 178.220**
+- Máxima: 178.710 → 179.975 · Mínima: **177.315 → 177.315** · Fechamento: 178.655 → 179.780
 
 ## Conta real × sinal
 
-Pregão de 27/11/2026 · **1** sinal(is) da regra · **1** posição(ões) na conta.
+Pregão de 30/11/2026 · **2** sinal(is) da regra · **2** posição(ões) na conta.
 
 ### Operações que bateram
 
 | Horário | Setup | Sinal (pts líq) | Conta (pts) | Contratos | Saída | Resultado |
 |---|---|---:|---:|---:|---|---:|
-| 11:00 | IFR de Tendência | -381,18 | -365 | 2 | stop | R$ -146,00 |
+| 10:45 | Pullback na Média | -586,82 | -570 | 1 | stop | R$ -114,00 |
+| 12:16 | Pullback na Média | -586,82 | -570 | 1 | stop | R$ -114,00 |
 
 A coluna do sinal é a simulação do site, com 2.000 contratos e preenchimento ideal; a da conta é o que aconteceu. Comparar reais seria comparar coisas diferentes — o que vale conferir é existência, horário e pontos por contrato.
 
@@ -72,6 +96,9 @@ Cada vez que um pregão já publicado mudou, fica registrado aqui — mesmo depo
 
 | Registrado em | Pregão | O que mudou | Antes | Depois | Diferença |
 |---|---|---|---|---|---:|
+| 30/11/2026 20:25 | 2026.11.30 | serie WINSN | 29 candles · máxima 178.710 · fechamento 178.655 | 564 candles · máxima 179.975 · fechamento 179.780 | +535 candles |
+| 30/11/2026 20:25 | 2026.11.30 | serie WDOSN | 31 candles · máxima 5.563 · mínima 5.523 · fechamento 5.525,5 | 533 candles · máxima 5.570 · mínima 5.520 · fechamento 5.550,5 | +502 candles |
+| 30/11/2026 20:25 | 2026.11.30 | serie DI1SN | 30 candles · mínima 13,805 · fechamento 13,82 | 537 candles · mínima 13,735 · fechamento 13,8 | +507 candles |
 | 29/11/2026 17:13 | 2026.11.18 | serie WINSN | 565 candles · fechamento 168.805 | 566 candles · fechamento 168.970 | +1 candles |
 | 29/11/2026 17:13 | 2026.11.17 | serie WINSN | 565 candles · fechamento 171.565 | 566 candles · fechamento 171.540 | +1 candles |
 | 29/11/2026 17:13 | 2026.11.16 | serie WINSN | 565 candles · fechamento 170.935 | 566 candles · fechamento 171.000 | +1 candles |
@@ -84,9 +111,6 @@ Cada vez que um pregão já publicado mudou, fica registrado aqui — mesmo depo
 | 27/11/2026 20:25 | 2026.11.27 | serie IBOV | 82 candles · mínima 176.814 · fechamento 180.825 | 492 candles · mínima 175.899 · fechamento 176.573 | +410 candles |
 | 27/11/2026 20:25 | 2026.11.27 | serie DI1SN | 141 candles · máxima 13,95 · fechamento 13,89 | 534 candles · máxima 13,97 · fechamento 13,93 | +393 candles |
 | 27/11/2026 12:24 | 26/11/2026 | operações tendencia-forte-do-dia | 3 op · 2.827,42 pts líq | 4 op · 4.469,58 pts líq | +1.642,17 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operações primeira-vela-de-quinta | não havia | 1 op · 591,32 pts líq | +591,32 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operações macd-na-tendencia | 1 op · 3.016,61 pts líq | 2 op · 3.001,61 pts líq | -15 pts |
-| 27/11/2026 12:24 | 26/11/2026 | operações ifr-de-tendencia | 2 op · 1.347,15 pts líq | 2 op · 1.347,09 pts líq | -0,06 pts |
 
 Os 15 mais recentes. A lista completa está em [incidentes.csv](auditoria/incidentes.csv).
 
@@ -98,6 +122,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 30/11/2026 16:57 | 2026.11.27 | 0 | 0 |
 | 30/11/2026 10:43 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 20:38 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 20:31 | 2026.11.27 | 0 | 0 |
@@ -117,7 +142,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 27/11/2026 12:19 | 2026.11.26 | 1 | 5 |
 | 27/11/2026 12:13 | 2026.11.26 | 1 | 0 |
 | 27/11/2026 12:12 | 2026.11.26 | 1 | 5 |
-| 27/11/2026 12:08 | 2026.11.26 | 1 | 5 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 

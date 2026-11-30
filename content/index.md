@@ -1,12 +1,12 @@
 ---
 title: "safecluster"
-date: 2026-11-29
+date: 2026-11-30
 description: "Setups de day trade no índice futuro, testados um por um contra o acaso"
 ---
 
 **Setups de day trade no mini índice, testados um por um contra o acaso.** As regras vêm prontas de um vídeo ou livro e não são ajustadas olhando os nossos dados. Cada uma é convertida para ATR, treinada até 2023 e testada de 2024 até hoje — e só aparece aqui se o resultado no teste não puder ser explicado por sorte.
 
-*Atualizado em 29/11/2026 17:42 BRT · 17 setups no ar · dados de 01/11/2021 a 27/11/2026 · 15 pts de custo por operação já descontados.*
+*Atualizado em 30/11/2026 20:22 BRT · 17 setups no ar · dados de 01/11/2021 a 30/11/2026 · 15 pts de custo por operação já descontados.*
 
 ## A carteira recomendada
 
@@ -30,9 +30,9 @@ A ordem não é por retorno: é pela nota combinada em Sharpe, retorno ÷ pior q
 |---|---|---|---|
 | 1º | [**IFR**](setups/ifr-de-tendencia) ·TEN | **+65%** | −11% |
 | 2º | [**Bollinger**](setups/rompimento-da-bollinger) ·TEN | **+53%** | −7% |
-| 3º | [**Donchian**](setups/donchian-com-medias) ·TEN | **+87%** | −24% |
-| 4º | [**ADX**](setups/adx-da-manha) ·ADX | **+67%** | −31% |
-| 5º | [**Pôr do sol**](setups/por-do-sol) ·POR | **+20%** | −3% |
+| 3º | [**Donchian**](setups/donchian-com-medias) ·TEN | **+86%** | −24% |
+| 4º | [**Pôr do sol**](setups/por-do-sol) ·POR | **+20%** | −3% |
+| 5º | [**ADX**](setups/adx-da-manha) ·ADX | **+67%** | −31% |
 
 [Todos os setups testados](setups/) — inclusive os que não passaram, e por quê.
 

@@ -17,12 +17,12 @@ Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma a
 
 | Carteira | Risco por operação para cair 40% | Virou | Por ano |
 |---|---|---|---|
-| extremos + ifr + pullback + rompimento + tendencia | **1,34%** | R\$ 33.965.566 | +214% |
-| fibo + ifr + pullback + rompe + tendencia | **1,15%** | R\$ 20.801.376 | +186% |
+| donchian + ifr + macd + pullback + rompimento | **1,12%** | R\$ 35.427.926 | +216% |
+| gps + por + pullback + rompe + tendencia | **0,91%** | R\$ 12.437.384 | +158% |
 
-Mesma dor exata — as duas caem 40% — e a primeira termina com **1,6 vezes mais dinheiro**.
+Mesma dor exata — as duas caem 40% — e a primeira termina com **2,8 vezes mais dinheiro**.
 
-Nesta rodada as duas suportam risco parecido (1,34% e 1,15%), então a diferença de resultado vem mais da qualidade das operações que da suavidade. O mecanismo descrito abaixo continua valendo, mas neste conjunto de carteiras ele está menos visível.
+A explicação está na coluna do meio: a primeira **suporta 1,2 vezes mais risco por operação** antes de chegar na mesma queda. Ela é mais lisa, e ser mais lisa é uma licença para apostar mais alto.
 
 > [!note] Por que uma suporta mais que a outra
 > Porque a pior queda não vem do tamanho da aposta sozinho — vem do tamanho da aposta **multiplicado pelo quanto a carteira tropeça**. Uma carteira cujos erros vêm espalhados pode apostar alto e ainda assim nunca acumular uma sequência funda. Uma cujos erros vêm agrupados chega na mesma queda apostando muito menos.
@@ -38,12 +38,12 @@ As seis melhores quando se compara a 1% fixo, e onde elas ficam quando todas sã
 
 | A 1% fixo | Carteira | Virou a 1% | Ordenando por 40% | Virou a 40% |
 |---|---|---|---|---|
-| 1º | extremos + ifr + pullback + rompimento + tendencia | R\$ 30.140.947 | 1º | R\$ 33.965.566 |
-| 2º | ifr + macd + rompe + rompimento + tendencia | R\$ 29.064.080 | 10º | R\$ 25.974.119 |
-| 3º | fibo + ifr + macd + rompimento + tendencia | R\$ 28.937.212 | 9º | R\$ 26.814.662 |
-| 4º | gps + ifr + pullback + rompe + tendencia | R\$ 28.387.973 | 19º | R\$ 21.161.063 |
-| 5º | donchian + ifr + pullback + rompe + rompimento | R\$ 27.956.888 | 2º | R\$ 30.219.240 |
-| 6º | ifr + pullback + rompe + rompimento + tendencia | R\$ 27.597.977 | 7º | R\$ 27.990.771 |
+| 1º | donchian + ifr + macd + pullback + rompimento | R\$ 33.829.291 | 1º | R\$ 35.427.926 |
+| 2º | gps + ifr + macd + pullback + rompimento | R\$ 29.710.311 | 3º | R\$ 30.314.817 |
+| 3º | extremos + ifr + pullback + rompimento + tendencia | R\$ 29.402.561 | 2º | R\$ 33.227.180 |
+| 4º | donchian + por + pullback + rompimento + tendencia | R\$ 28.408.979 | 9º | R\$ 27.668.655 |
+| 5º | donchian + pullback + rompimento + tendencia | R\$ 27.829.601 | 11º | R\$ 25.822.994 |
+| 6º | gps + ifr + pullback + rompe + tendencia | R\$ 27.475.275 | 18º | R\$ 20.479.850 |
 
 5 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
 
