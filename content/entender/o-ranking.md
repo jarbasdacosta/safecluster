@@ -1,6 +1,6 @@
 ---
 title: 7 · O ranking
-date: 2026-11-29
+date: 2026-11-30
 description: "As carteiras escolhidas e o risco de cada uma"
 tags: [entender]
 ---

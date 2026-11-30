@@ -1,6 +1,6 @@
 ---
 title: 2 · Os setups, um por um
-date: 2026-11-29
+date: 2026-11-30
 description: "As regras de cada setup e a ficha completa"
 tags: [entender]
 ---
@@ -98,7 +98,7 @@ Esta tabela não é sobre quanto cada setup rende. É sobre **se a promessa de r
 | [Vai na Onda](../setups/vai-na-onda) | -28% | -31% | **+3 pontos** | entrega |
 | [Pôr do Sol (17h45)](../setups/por-do-sol) | -28% | -31% | **+3 pontos** | entrega |
 
-O extremo de cima é claro: as combinações que incluem **explosao-da-bollinger** caem 9 pontos a mais do que as que não o incluem.
+O extremo de cima é claro: as combinações que incluem `explosao-da-bollinger` caem 9 pontos a mais do que as que não o incluem.
 
 > [!example] E o que fizemos com essa informação: nada
 > **Tentamos usar essa tabela e não funcionou.** Tirar os piores do universo foi testado com 3 cortes diferentes e os cortes discordaram entre si — 1,45× de espalhamento no retorno e 1,08× no erro de risco.
