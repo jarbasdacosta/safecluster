@@ -6,7 +6,7 @@ description: "A série do pregão chegou inteira? O que já foi publicado contin
 
 # ✅ Dados íntegros
 
-*Medido em 30/11/2026 às 10:43 · último pregão no acervo: 27/11/2026*
+*Medido em 30/11/2026 às 16:57 · último pregão no acervo: 27/11/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -33,7 +33,9 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 O feed M15 é o que os setups leem **durante o pregão em curso**, o único que ainda não tem barra diária. A barra diária chega na manhã seguinte, e é contra ela que o feed de ontem é conferido aqui.
 
-Esta seção mede **discordância entre duas fontes, não correção de uma delas**. Em 26/10/2026 o IBOV tinha um pico de 205.070 no feed às 10:30, com o pregão rodando a 173 mil — e o mesmo pico está na barra diária, que o tomou como abertura do dia. Quem ler essa linha como "o feed está errado" vai consertar o lado errado.
+Esta seção mede **discordância entre duas fontes, não correção de uma delas** — mas, quando há como conferir fora do MT5, esta seção diz de que lado está o erro, porque linha que não diz isso faz consertar o lado errado.
+
+Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a barra diária discordam naquele dia, e quem está certa é a **barra diária**: o Ibovespa caiu **13,88%** naquele pregão, da máxima de 205.089 à mínima de 169.516, fechando em 176.608 — exatamente o que ela registra, conferido contra a imprensa do dia. Quem destoa é o **feed**, cujas barras de 10:00 e 10:15 já aparecem no nível de depois da queda, antes de ela acontecer. Apagar aquela abertura de 205.070, que parecia lixo, teria apagado o maior evento da série que alimenta o IMA.
 
 | Ativo | Oficial | Pregões comparáveis | Divergentes | Último pregão |
 |---|---|---:|---:|---|
@@ -46,7 +48,7 @@ Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondam
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **87 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 30/11/2026 às 10:43.
+A comparação abaixo cobre **87 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 30/11/2026 às 16:57.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
@@ -96,6 +98,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 30/11/2026 10:43 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 20:38 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 20:31 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 17:46 | 2026.11.27 | 0 | 0 |
@@ -115,7 +118,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 27/11/2026 12:13 | 2026.11.26 | 1 | 0 |
 | 27/11/2026 12:12 | 2026.11.26 | 1 | 5 |
 | 27/11/2026 12:08 | 2026.11.26 | 1 | 5 |
-| 27/11/2026 12:02 | 2026.11.27 | 12 | 5 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
