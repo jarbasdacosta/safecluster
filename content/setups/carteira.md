@@ -1,19 +1,19 @@
 ---
 title: Carteira de setups
-date: 2026-11-30
+date: 2026-12-01
 tags: [setup, carteira]
 ---
 
 **O que acontece quando os setups aprovados são operados juntos? A carteira divide o capital igualmente entre eles e testa todas as combinações, sempre comparando com o CDI e com o Ibovespa comprado.**
 
-*Página gerada em 30/11/2026 20:22 BRT · dados de 01/11/2021 a 30/11/2026 · [voltar para todos os setups](./)*
+*Página gerada em 01/12/2026 20:22 BRT · dados de 01/11/2021 a 01/12/2026 · [voltar para todos os setups](./)*
 
 > [!success] Em resumo: com R\$ 10.000, operando os 17 setups juntos (capital dividido igualmente, capital no CDI)
-> - **R\$ 40.925** (+32% ao ano · pior queda −12% · Sharpe 1,24)
-> - CDI: **R\$ 18.332** (+13% ao ano) · Ibovespa: **R\$ 16.897** (+11% ao ano · pior queda −22%)
-> - **Combinação recomendada (melhor equilíbrio entre retorno, queda e estabilidade): IFR de Tendência + Pullback na Média + Rompimento da Bollinger** — R\$ 39.274, +31% ao ano, pior queda −3%. **Arriscando 1% por operação: R\$ 1.174.984, +158% ao ano, pior queda −17%** (veja o tamanho de posição).
-> - **Dobrando o risco (2% dividido em vez de 1%): R\$ 319.041, +99% ao ano, pior queda −11%** — contra +51% ao ano e queda −5% com 1%. O site continua recomendando 1%; o 2% está aí só para você ver os números.
-> - **Ao vivo desde 27/10/2026** (dias que nenhum vídeo viu), a recomendada com 1% dividido: **+2,2%** em 23 pregões.
+> - **R\$ 41.323** (+33% ao ano · pior queda −12% · Sharpe 1,25)
+> - CDI: **R\$ 18.341** (+13% ao ano) · Ibovespa: **R\$ 16.545** (+11% ao ano · pior queda −22%)
+> - **Combinação recomendada (melhor equilíbrio entre retorno, queda e estabilidade): IFR de Tendência + Pullback na Média + Rompimento da Bollinger** — R\$ 39.102, +31% ao ano, pior queda −3%. **Arriscando 1% por operação: R\$ 1.152.081, +157% ao ano, pior queda −17%** (veja o tamanho de posição).
+> - **Dobrando o risco (2% dividido em vez de 1%): R\$ 314.950, +98% ao ano, pior queda −11%** — contra +51% ao ano e queda −5% com 1%. O site continua recomendando 1%; o 2% está aí só para você ver os números.
+> - **Ao vivo desde 27/10/2026** (dias que nenhum vídeo viu), a recomendada com 1% dividido: **+1,6%** em 24 pregões.
 
 > [!warning] Leia antes
 > Resultado passado, em backtest, não garante resultado futuro. É um estudo educacional, **não é recomendação de investimento**. Day trade com mini índice é alavancado: dá para perder mais do que o capital da conta.
@@ -33,40 +33,40 @@ Cada setup sozinho, na versão principal, com o capital no CDI.
 
 | Setup | Sharpe | Retorno ÷ queda | Dias no vermelho | Teste ÷ treino · meses > CDI | Correlação · op./mês |
 |---|---|---|---|---|---|
-| **1º** [IFR](ifr-de-tendencia) ·TEN | 1,54 | 3,0 | 69 d | 150% · 70% | 0,25 · 12,7 |
-| **2º** [Bollinger](rompimento-da-bollinger) ·TEN | 1,64 | 2,1 | 84 d | 150% · 66% | 0,24 · 4,2 |
-| **3º** [Donchian](donchian-com-medias) ·TEN | 1,36 | 2,2 | 188 d | 114% · 67% | 0,28 · 21,5 |
-| **4º** [Pôr do sol](por-do-sol) ·POR | 1,24 | 0,6 | 328 d | 150% · 66% | −0,08 · 8,2 |
-| **5º** [ADX](adx-da-manha) ·ADX | 1,06 | 1,3 | 198 d | 150% · 64% | 0,21 · 29,3 |
-| **6º** [GPS médias](gps-de-medias) ·TEN | 1,13 | 1,4 | 205 d | 72% · 66% | 0,25 · 20,1 |
-| **7º** [Tendência](tendencia-forte-do-dia) ·TEN | 1,34 | 1,8 | 206 d | 95% · 61% | 0,31 · 28,6 |
-| **8º** [1ª vela 80](primeira-vela-80-min) ·VEL | 1,06 | 1,0 | 298 d | 150% · 62% | 0,16 · 7,8 |
-| **9º** [MACD](macd-na-tendencia) ·TEN | 0,95 | 0,9 | 256 d | 150% · 64% | 0,28 · 14,7 |
-| **10º** [Pullback](pullback-na-media) ·PUL | 1,19 | 1,8 | 204 d | 29% · 61% | −0,03 · 5,0 |
-| **11º** [BB explosão](explosao-da-bollinger) ·TEN | 0,87 | 0,7 | 273 d | 150% · 59% | 0,28 · 19,6 |
-| **12º** [Onda](vai-na-onda) ·OND | 0,77 | 0,6 | 471 d | 150% · 57% | 0,15 · 19,4 |
-| **13º** [Extremos sem](extremos-da-semana-virada) ·EXT | 0,66 | 0,4 | 545 d | 150% · 62% | 0,19 · 9,6 |
-| **14º** [VWAP](bandas-de-vwap) ·TEN | 0,49 | 0,2 | 511 d | 150% · 57% | 0,34 · 25,5 |
-| **15º** [Quinta](primeira-vela-de-quinta) ·QUI | 0,77 | 0,4 | 198 d | 47% · 49% | −0,07 · 1,8 |
-| **16º** [Fibo 50%](fibo-50-do-dia) ·FIB | 0,65 | 0,4 | 223 d | 30% · 54% | 0,19 · 3,7 |
-| **17º** [Rompe 200](rompe-media-200) ·ROM | 0,40 | 0,2 | 206 d | 17% · 44% | 0,15 · 3,3 |
+| **1º** [IFR](ifr-de-tendencia) ·TEN | 1,52 | 2,9 | 69 d | 150% · 69% | 0,25 · 12,5 |
+| **2º** [Bollinger](rompimento-da-bollinger) ·TEN | 1,64 | 2,1 | 84 d | 150% · 65% | 0,24 · 4,1 |
+| **3º** [Donchian](donchian-com-medias) ·TEN | 1,36 | 2,2 | 188 d | 114% · 66% | 0,28 · 21,1 |
+| **4º** [Pôr do sol](por-do-sol) ·POR | 1,29 | 0,7 | 328 d | 150% · 66% | −0,08 · 8,0 |
+| **5º** [ADX](adx-da-manha) ·ADX | 1,10 | 1,4 | 198 d | 150% · 65% | 0,21 · 28,9 |
+| **6º** [1ª vela 80](primeira-vela-80-min) ·VEL | 1,14 | 1,2 | 298 d | 150% · 63% | 0,16 · 7,7 |
+| **7º** [MACD](macd-na-tendencia) ·TEN | 0,95 | 0,9 | 256 d | 150% · 65% | 0,28 · 14,5 |
+| **8º** [Tendência](tendencia-forte-do-dia) ·TEN | 1,34 | 1,8 | 206 d | 95% · 60% | 0,31 · 28,1 |
+| **9º** [GPS médias](gps-de-medias) ·TEN | 1,13 | 1,4 | 205 d | 72% · 65% | 0,25 · 19,8 |
+| **10º** [Pullback](pullback-na-media) ·PUL | 1,19 | 1,8 | 204 d | 29% · 60% | −0,03 · 4,9 |
+| **11º** [BB explosão](explosao-da-bollinger) ·TEN | 0,86 | 0,7 | 273 d | 150% · 58% | 0,28 · 19,3 |
+| **12º** [Onda](vai-na-onda) ·OND | 0,83 | 0,7 | 471 d | 150% · 58% | 0,15 · 19,1 |
+| **13º** [Extremos sem](extremos-da-semana-virada) ·EXT | 0,66 | 0,4 | 545 d | 150% · 61% | 0,19 · 9,4 |
+| **14º** [VWAP](bandas-de-vwap) ·TEN | 0,49 | 0,2 | 511 d | 150% · 56% | 0,33 · 25,1 |
+| **15º** [Quinta](primeira-vela-de-quinta) ·QUI | 0,77 | 0,4 | 199 d | 47% · 48% | −0,07 · 1,8 |
+| **16º** [Fibo 50%](fibo-50-do-dia) ·FIB | 0,65 | 0,4 | 223 d | 30% · 53% | 0,19 · 3,6 |
+| **17º** [Rompe 200](rompe-media-200) ·ROM | 0,40 | 0,2 | 207 d | 17% · 44% | 0,15 · 3,3 |
 
 **Resultado: 1 contrato por R\$ 10 mil × arriscando 1% por operação**
 
 | Setup | Ao ano (1 contrato) | Ao ano (risco 1%) | Pior queda (1 contrato) | Pior queda (risco 1%) | Ao vivo desde 27/10 |
 |---|---|---|---|---|---|
-| **1º** [IFR](ifr-de-tendencia) | +41% | **+65%** | −9% | **−11%** | 20 op · −0,16R |
+| **1º** [IFR](ifr-de-tendencia) | +41% | **+64%** | −9% | **−11%** | 22 op · −0,24R |
 | **2º** [Bollinger](rompimento-da-bollinger) | +26% | **+53%** | −6% | **−7%** | 2 op · +2,44R |
 | **3º** [Donchian](donchian-com-medias) | +44% | **+86%** | −12% | **−24%** | 22 op · +0,89R |
-| **4º** [Pôr do sol](por-do-sol) | +17% | **+20%** | −6% | **−3%** | 9 op · +0,28R |
-| **5º** [ADX](adx-da-manha) | +39% | **+67%** | −17% | **−31%** | 34 op · +0,32R |
-| **6º** [GPS médias](gps-de-medias) | +38% | **+70%** | −17% | **−23%** | 23 op · +0,99R |
-| **7º** [Tendência](tendencia-forte-do-dia) | +49% | **+73%** | −18% | **−24%** | 22 op · +0,62R |
-| **8º** [1ª vela 80](primeira-vela-80-min) | +31% | **+46%** | −16% | **−14%** | 9 op · −0,05R |
-| **9º** [MACD](macd-na-tendencia) | +31% | **+40%** | −18% | **−11%** | 20 op · +0,14R |
+| **4º** [Pôr do sol](por-do-sol) | +17% | **+20%** | −6% | **−3%** | 10 op · +0,33R |
+| **5º** [ADX](adx-da-manha) | +40% | **+70%** | −17% | **−31%** | 35 op · +0,56R |
+| **6º** [1ª vela 80](primeira-vela-80-min) | +33% | **+48%** | −16% | **−14%** | 10 op · +0,70R |
+| **7º** [MACD](macd-na-tendencia) | +31% | **+40%** | −18% | **−11%** | 22 op · +0,14R |
+| **8º** [Tendência](tendencia-forte-do-dia) | +49% | **+73%** | −18% | **−24%** | 22 op · +0,62R |
+| **9º** [GPS médias](gps-de-medias) | +38% | **+70%** | −17% | **−23%** | 23 op · +0,99R |
 | **10º** [Pullback](pullback-na-media) | +26% | **+32%** | −6% | **−9%** | 4 op · +0,49R |
 | **11º** [BB explosão](explosao-da-bollinger) | +29% | **+43%** | −20% | **−33%** | 17 op · +1,45R |
-| **12º** [Onda](vai-na-onda) | +32% | **+41%** | −26% | **−20%** | 19 op · +0,35R |
+| **12º** [Onda](vai-na-onda) | +34% | **+43%** | −26% | **−20%** | 20 op · +0,58R |
 | **13º** [Extremos sem](extremos-da-semana-virada) | +25% | **+30%** | −28% | **−18%** | 9 op · −0,31R |
 | **14º** [VWAP](bandas-de-vwap) | +21% | **+26%** | −31% | **−20%** | 30 op · −0,11R |
 | **15º** [Quinta](primeira-vela-de-quinta) | +16% | **+18%** | −8% | **−3%** | 3 op · −0,36R |
@@ -78,10 +78,10 @@ Cada setup sozinho, na versão principal, com o capital no CDI.
 - **Donchian com Médias:** rompimento de canal a favor da tendência · 10h às 16h
 - **Pôr do Sol (17h45):** scalp no fim do pregão, a favor do dia · 17h50 às 18h10
 - **ADX da Manhã:** pega o começo da tendência (ADX subindo), stop curto · 10h–11h
-- **GPS de Médias:** tendência com alvo longo e stop curto · 10h–11h e 14h–16h
-- **Tendência Forte do Dia:** segue a tendência já formada (rompimento longe da abertura) · o dia todo, até 17h
 - **Primeira Vela de 80 Minutos:** força da primeira vela do dia, alvo longo com stop móvel · entra 10h20
 - **MACD na Tendência:** tendência do dia confirmada pelo MACD, com break even · 9h–11h30 e 14h–16h
+- **Tendência Forte do Dia:** segue a tendência já formada (rompimento longe da abertura) · o dia todo, até 17h
+- **GPS de Médias:** tendência com alvo longo e stop curto · 10h–11h e 14h–16h
 - **Pullback na Média:** entra na volta da correção até a média · 10h30–12h30 e 14h45–15h45
 - **Explosão da Bollinger:** rompimento de volatilidade a favor da tendência · 10h às 16h (zera às 17h)
 - **Vai na Onda:** segue o fluxo: 3 velas a favor renovando o extremo do dia com volume · 9h45–16h
@@ -99,29 +99,29 @@ As 5 melhores combinações e cada setup, vistos por operação em vez de por an
 
 | | Operações · acerto | Ganho · perda média | Payoff | Expectativa (pts · R) | Lucro total (pts · R\$) |
 |---|---|---|---|---|---|
-| ⭐ **Recomendada** (IFR + Pullback + Bollinger) | 1356 · 34,4% | +758 · 267 pts | 2,83 | **85,6 pts** · +0,33 R | 116.059 pts · R\$ 23.212 |
+| ⭐ **Recomendada** (IFR + Pullback + Bollinger) | 1358 · 34,4% | +758 · 268 pts | 2,83 | **84,9 pts** · +0,33 R | 115.324 pts · R\$ 23.065 |
 | **2ª** (Pullback + Bollinger) | 568 · 37,5% | +686 · 253 pts | 2,71 | **99,2 pts** · +0,43 R | 56.323 pts · R\$ 11.265 |
-| **3ª** (IFR + Pullback + Rompe 200 + Bollinger) | 1562 · 35,0% | +763 · 288 pts | 2,65 | **80,2 pts** · +0,31 R | 125.267 pts · R\$ 25.053 |
-| **4ª** (Fibo 50% + IFR + Pullback + Bollinger) | 1583 · 35,5% | +776 · 294 pts | 2,64 | **85,9 pts** · +0,30 R | 135.952 pts · R\$ 27.190 |
+| **3ª** (IFR + Pullback + Rompe 200 + Bollinger) | 1564 · 35,0% | +763 · 288 pts | 2,65 | **79,6 pts** · +0,31 R | 124.533 pts · R\$ 24.907 |
+| **4ª** (Fibo 50% + IFR + Pullback + Bollinger) | 1585 · 35,5% | +776 · 294 pts | 2,64 | **85,3 pts** · +0,30 R | 135.217 pts · R\$ 27.043 |
 | **5ª** (Fibo 50% + Pullback + Bollinger) | 795 · 38,7% | +741 · 312 pts | 2,37 | **95,9 pts** · +0,33 R | 76.216 pts · R\$ 15.243 |
-| [ADX](adx-da-manha) | 1819 · 18,3% | +1.126 · 214 pts | 5,26 | **31,1 pts** · +0,14 R | 56.638 pts · R\$ 11.328 |
+| [ADX](adx-da-manha) | 1820 · 18,4% | +1.129 · 214 pts | 5,27 | **32,4 pts** · +0,14 R | 58.943 pts · R\$ 11.789 |
 | [VWAP](bandas-de-vwap) | 1581 · 25,1% | +718 · 222 pts | 3,24 | **14,1 pts** · +0,04 R | 22.323 pts · R\$ 4.465 |
 | [Donchian](donchian-com-medias) | 1332 · 19,7% | +1.042 · 195 pts | 5,34 | **49,3 pts** · +0,22 R | 65.606 pts · R\$ 13.121 |
 | [BB explosão](explosao-da-bollinger) | 1218 · 26,1% | +753 · 225 pts | 3,35 | **30,3 pts** · +0,12 R | 36.911 pts · R\$ 7.382 |
 | [Extremos sem](extremos-da-semana-virada) | 594 · 35,5% | +948 · 444 pts | 2,13 | **50,4 pts** · +0,14 R | 29.911 pts · R\$ 5.982 |
 | [Fibo 50%](fibo-50-do-dia) | 227 · 41,9% | +865 · 472 pts | 1,83 | **87,6 pts** · +0,08 R | 19.893 pts · R\$ 3.979 |
 | [GPS médias](gps-de-medias) | 1245 · 23,1% | +956 · 228 pts | 4,19 | **44,9 pts** · +0,20 R | 55.900 pts · R\$ 11.180 |
-| [IFR](ifr-de-tendencia) | 788 · 32,2% | +818 · 277 pts | 2,95 | **75,8 pts** · +0,26 R | 59.736 pts · R\$ 11.947 |
-| [MACD](macd-na-tendencia) | 914 · 22,0% | +1.008 · 226 pts | 4,46 | **45,5 pts** · +0,13 R | 41.574 pts · R\$ 8.315 |
-| [Pôr do sol](por-do-sol) | 506 · 53,6% | +123 · 101 pts | 1,21 | **18,8 pts** · +0,06 R | 9.499 pts · R\$ 1.900 |
-| [1ª vela 80](primeira-vela-80-min) | 481 · 21,4% | +1.357 · 263 pts | 5,15 | **83,6 pts** · +0,29 R | 40.236 pts · R\$ 8.047 |
+| [IFR](ifr-de-tendencia) | 790 · 32,2% | +818 · 277 pts | 2,95 | **74,7 pts** · +0,26 R | 59.001 pts · R\$ 11.800 |
+| [MACD](macd-na-tendencia) | 916 · 22,1% | +1.007 · 227 pts | 4,45 | **45,6 pts** · +0,13 R | 41.773 pts · R\$ 8.355 |
+| [Pôr do sol](por-do-sol) | 507 · 53,6% | +124 · 101 pts | 1,23 | **19,6 pts** · +0,07 R | 9.929 pts · R\$ 1.986 |
+| [1ª vela 80](primeira-vela-80-min) | 482 · 21,6% | +1.384 · 263 pts | 5,26 | **92,3 pts** · +0,31 R | 44.476 pts · R\$ 8.895 |
 | [Quinta](primeira-vela-de-quinta) | 111 · 63,1% | +398 · 481 pts | 0,83 | **73,5 pts** · +0,21 R | 8.161 pts · R\$ 1.632 |
 | [Pullback](pullback-na-media) | 307 · 38,1% | +731 · 303 pts | 2,42 | **91,3 pts** · +0,28 R | 28.029 pts · R\$ 5.606 |
 | [Rompe 200](rompe-media-200) | 206 · 38,8% | +793 · 431 pts | 1,84 | **44,7 pts** · +0,16 R | 9.208 pts · R\$ 1.842 |
 | [Bollinger](rompimento-da-bollinger) | 261 · 36,8% | +632 · 196 pts | 3,22 | **108,4 pts** · +0,61 R | 28.294 pts · R\$ 5.659 |
 | [Tendência](tendencia-forte-do-dia) | 1773 · 34,6% | +728 · 319 pts | 2,28 | **43,2 pts** · +0,14 R | 76.563 pts · R\$ 15.313 |
-| [Onda](vai-na-onda) | 1201 · 35,5% | +893 · 432 pts | 2,07 | **38,1 pts** · +0,11 R | 45.710 pts · R\$ 9.142 |
-| Todos os 17 juntos | 14564 · 28,4% | +817 · 263 pts | 3,11 | **43,5 pts** · +0,16 R | 634.190 pts · R\$ 126.838 |
+| [Onda](vai-na-onda) | 1202 · 35,5% | +900 · 432 pts | 2,08 | **41,2 pts** · +0,11 R | 49.526 pts · R\$ 9.905 |
+| Todos os 17 juntos | 14572 · 28,4% | +819 · 263 pts | 3,11 | **44,2 pts** · +0,16 R | 644.446 pts · R\$ 128.889 |
 
 *Taxa de acerto = operações no lucro ÷ total. Payoff = ganho médio ÷ perda média. **Expectativa matemática** = quanto a operação rende em média (acerto × ganho médio − erro × perda média); em **R** é o mesmo em múltiplos do risco (stop + custo), que é o que o tamanho de 1% usa. Lucro total em pontos, já com o custo de 15 pontos por operação.*
 
@@ -131,11 +131,11 @@ Não existe uma única "melhor": depende de quanto de queda você aguenta. As tr
 
 | Perfil | Combinação | **⭐ 1% por setup: ao ano · queda** | ⭐ 1% dividido: ao ano · queda | 1 contrato: ao ano · queda | Sharpe treino → teste |
 |---|---|---|---|---|---|
-| ⭐ **Equilíbrio** (recomendada) | IFR + Pullback + Bollinger | **+158% · −17,1%** | +51% · −5,1% | +31% · −2,6% | 2,34 → 2,06 |
+| ⭐ **Equilíbrio** (recomendada) | IFR + Pullback + Bollinger | **+157% · −17,1%** | +51% · −5,1% | +31% · −2,6% | 2,34 → 2,03 |
 | 📈 Maior retorno | Tendência | **+73% · −23,6%** | +73% · −23,6% | +49% · −16,1% | 1,58 → 1,23 |
-| 🛡️ Menor queda | Pôr do sol + Pullback + Bollinger | **+91% · −9,1%** | +35% · −2,5% | +23% · −1,6% | 2,30 → 1,96 |
+| 🛡️ Menor queda | Pôr do sol + Pullback + Bollinger | **+91% · −9,1%** | +35% · −2,5% | +23% · −1,6% | 2,30 → 1,98 |
 
-*R\$ 10 mil viraram, na recomendada: R\$ 39.274 com 1 contrato por R\$ 10 mil · R\$ 79.813 com 1% dividido entre os setups · **R\$ 1.174.984 arriscando 1% por setup**. Nomes: Tendência = Tendência Forte do Dia · ADX = ADX da Manhã · IFR = IFR de Tendência · Pullback = Pullback na Média · VWAP = Bandas de VWAP · Donchian = Donchian com Médias · BB explosão = Explosão da Bollinger · Extremos sem = Extremos da Semana (virada de mão) · Fibo 50% = Pullback no 50% do dia · GPS médias = GPS de Médias · MACD = MACD na Tendência · Pôr do sol = Pôr do Sol (17h45) · 1ª vela 80 = Primeira Vela de 80 Minutos · Quinta = Primeira Vela de Quinta · Rompe 200 = Rompimento da Média de 200 · Bollinger = Rompimento da Bollinger · Onda = Vai na Onda.*
+*R\$ 10 mil viraram, na recomendada: R\$ 39.102 com 1 contrato por R\$ 10 mil · R\$ 79.321 com 1% dividido entre os setups · **R\$ 1.152.081 arriscando 1% por setup**. Nomes: Tendência = Tendência Forte do Dia · ADX = ADX da Manhã · IFR = IFR de Tendência · Pullback = Pullback na Média · VWAP = Bandas de VWAP · Donchian = Donchian com Médias · BB explosão = Explosão da Bollinger · Extremos sem = Extremos da Semana (virada de mão) · Fibo 50% = Pullback no 50% do dia · GPS médias = GPS de Médias · MACD = MACD na Tendência · Pôr do sol = Pôr do Sol (17h45) · 1ª vela 80 = Primeira Vela de 80 Minutos · Quinta = Primeira Vela de Quinta · Rompe 200 = Rompimento da Média de 200 · Bollinger = Rompimento da Bollinger · Onda = Vai na Onda.*
 
 ### As 5 melhores combinações, lado a lado
 
@@ -149,24 +149,24 @@ A recomendada é a 1ª, mas a diferença para as outras quatro costuma ser peque
 | ├ expectativa por operação (treino) · peso 2 | +0,32 R · nota 6,4 | +0,44 R · nota 8,9 | +0,31 R · nota 6,2 | +0,29 R · nota 5,8 | +0,35 R · nota 7,0 |
 | ├ dias no vermelho (treino) · peso 1 | 34 d · nota 8,6 | 57 d · nota 6,3 | 34 d · nota 8,6 | 37 d · nota 8,3 | 38 d · nota 8,2 |
 | └ pior 60 dias (treino) · peso 1 | −1,4% · nota 8,6 | −3,1% · nota 6,9 | −0,9% · nota 9,1 | −1,4% · nota 8,6 | −2,1% · nota 7,9 |
-| **Queda de 1 em 20** · 1% dividido (o tamanho recomendado) | **−11%** | **−13%** | **−9%** | **−9%** | **−9%** |
-| **Queda de 1 em 20** · 1% por operação (o corte) | **−31%** | **−24%** | **−33%** | **−32%** | **−24%** |
-| Operações · acerto | 1.356 · 34,4% | 568 · 37,5% | 1.562 · 35,0% | 1.583 · 35,5% | 795 · 38,7% |
-| Ganho médio · perda média | +758 · −267 pts | +686 · −253 pts | +763 · −288 pts | +776 · −294 pts | +741 · −312 pts |
-| Payoff · fator de lucro | 2,83 · 1,49 | 2,71 · 1,63 | 2,65 · 1,43 | 2,64 · 1,45 | 2,37 · 1,50 |
-| **Expectativa** (pts · R) | **85,6 pts · +0,33 R** | **99,2 pts · +0,43 R** | **80,2 pts · +0,31 R** | **85,9 pts · +0,30 R** | **95,9 pts · +0,33 R** |
+| **Queda de 1 em 20** · 1% dividido (o tamanho recomendado) | **−12%** | **−13%** | **−10%** | **−9%** | **−9%** |
+| **Queda de 1 em 20** · 1% por operação (o corte) | **−32%** | **−24%** | **−34%** | **−34%** | **−24%** |
+| Operações · acerto | 1.358 · 34,4% | 568 · 37,5% | 1.564 · 35,0% | 1.585 · 35,5% | 795 · 38,7% |
+| Ganho médio · perda média | +758 · −268 pts | +686 · −253 pts | +763 · −288 pts | +776 · −294 pts | +741 · −312 pts |
+| Payoff · fator de lucro | 2,83 · 1,48 | 2,71 · 1,63 | 2,65 · 1,43 | 2,64 · 1,45 | 2,37 · 1,50 |
+| **Expectativa** (pts · R) | **84,9 pts · +0,33 R** | **99,2 pts · +0,43 R** | **79,6 pts · +0,31 R** | **85,3 pts · +0,30 R** | **95,9 pts · +0,33 R** |
 | Maior sequência de perdas | 15 seguidas | 10 seguidas | 13 seguidas | 19 seguidas | 12 seguidas |
-| **Lucro** (pts · R\$, 1 contrato) | **116.059 · R\$ 23.212** | **56.323 · R\$ 11.265** | **125.267 · R\$ 25.053** | **135.952 · R\$ 27.190** | **76.216 · R\$ 15.243** |
+| **Lucro** (pts · R\$, 1 contrato) | **115.324 · R\$ 23.065** | **56.323 · R\$ 11.265** | **124.533 · R\$ 24.907** | **135.217 · R\$ 27.043** | **76.216 · R\$ 15.243** |
 | Pior queda em pontos (1 contrato) | −7.326 pts · −R\$ 1.465 | −3.439 pts · −R\$ 688 | −10.610 pts · −R\$ 2.122 | −11.493 pts · −R\$ 2.299 | −9.021 pts · −R\$ 1.804 |
 | **1% dividido:** ao ano · queda | **+51% · −5,1%** | **+43% · −4,0%** | **+43% · −4,5%** | **+42% · −3,7%** | **+34% · −3,1%** |
-| 1% por setup: ao ano · queda | +158% · −17,1% | +79% · −8,6% | +172% · −21,4% | +165% · −19,4% | +85% · −10,4% |
-| 1 contrato: ao ano · queda | +31% · −2,6% | +26% · −2,1% | +28% · −3,1% | +29% · −3,7% | +25% · −3,0% |
+| 1% por setup: ao ano · queda | +157% · −17,1% | +79% · −8,6% | +170% · −21,4% | +164% · −19,4% | +85% · −10,4% |
+| 1 contrato: ao ano · queda | +31% · −2,6% | +26% · −2,1% | +27% · −3,1% | +29% · −3,7% | +25% · −3,0% |
 | Tempo abaixo do topo (1% dividido) | 43 pregões | 68 pregões | 45 pregões | 47 pregões | 60 pregões |
 | Pior 60 dias (período todo) | +0,7% | −1,1% | +0,5% | +0,4% | −0,7% |
-| Sharpe: treino → teste | 2,34 → 2,06 | 2,24 → 1,68 | 2,29 → 1,79 | 2,43 → 1,74 | 2,40 → 1,24 |
-| Sharpe · risco/retorno (período todo) | 2,16 · 7,0 | 1,92 · 6,2 | 1,97 · 4,8 | 1,99 · 4,3 | 1,68 · 3,9 |
-| Pior ano · correlação média | +22% · 0,00 | +17% · −0,14 | +19% · 0,12 | +20% · 0,09 | +16% · 0,02 |
-| **R\$ 10.000 viraram** (1% dividido) | **R\$ 79.813** | **R\$ 60.478** | **R\$ 60.272** | **R\$ 58.018** | **R\$ 43.234** |
+| Sharpe: treino → teste | 2,34 → 2,03 | 2,24 → 1,67 | 2,29 → 1,77 | 2,43 → 1,72 | 2,40 → 1,24 |
+| Sharpe · risco/retorno (período todo) | 2,14 · 7,0 | 1,92 · 6,2 | 1,96 · 4,7 | 1,98 · 4,3 | 1,68 · 3,9 |
+| Pior ano · correlação média | +22% · 0,01 | +17% · −0,14 | +19% · 0,12 | +20% · 0,10 | +16% · 0,02 |
+| **R\$ 10.000 viraram** (1% dividido) | **R\$ 79.321** | **R\$ 60.509** | **R\$ 60.001** | **R\$ 57.758** | **R\$ 43.256** |
 
 *Referência no mesmo período: CDI +13% ao ano · Ibovespa comprado +11% ao ano com pior queda −22%. **Expectativa** = quanto cada operação rende em média (acerto × ganho médio − erro × perda média); em **R** é o mesmo em múltiplos do risco (stop + custo). **Risco/retorno** = retorno acima do CDI ÷ pior queda, no período todo. **Tempo abaixo do topo** = o maior número de pregões seguidos sem recuperar o valor mais alto já atingido — é o que de fato cansa quem opera. Operações, payoff, expectativa e lucro são das operações dos setups da combinação, com 15 pts de custo; as linhas de ao ano e queda usam o capital no CDI.*
 
@@ -187,26 +187,26 @@ A tabela acima mostra cada combinação no tamanho de posição dela. Esta aqui 
 
 | # | Combinação | Ao ano · R\$ 10.000 viram | Pior queda real · dias no vermelho | Sorteio: típica · 1 em 20 | Pior sequência |
 |---|---|---|---|---|---|
-| 1 | IFR ·TEN + Pullback ·PUL + Bollinger ·TEN ⭐ | +158% · R\$ 1.174.984 | −17,1% · 59 d | −22% · **−31%** | 15 seguidas |
-| 2 | Pullback ·PUL + Bollinger ·TEN | +79% · R\$ 187.365 | −8,6% · 68 d | −16% · **−24%** | 10 seguidas |
-| 3 | IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +172% · R\$ 1.521.806 | −21,4% · 68 d | −23% · **−33%** | 13 seguidas |
-| 4 | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Bollinger ·TEN | +165% · R\$ 1.353.767 | −19,4% · 61 d | −22% · **−32%** | 19 seguidas |
-| 5 | Fibo 50% ·FIB + Pullback ·PUL + Bollinger ·TEN | +85% · R\$ 218.954 | −10,4% · 70 d | −16% · **−24%** | 12 seguidas |
-| 6 | Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +90% · R\$ 249.342 | −16,3% · 78 d | −18% · **−27%** | 13 seguidas |
-| 7 | IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Bollinger ·TEN | +174% · R\$ 1.599.445 | −17,2% · 59 d | −22% · **−32%** | 14 seguidas |
-| 8 | IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM | +104% · R\$ 358.334 | −15,3% · 102 d | −24% · **−36%** | 15 seguidas |
-| 9 | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +179% · R\$ 1.747.995 | −23,7% · 68 d | −23% · **−34%** | 15 seguidas |
-| 10 | IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +189% · R\$ 2.067.143 | −21,5% · 61 d | −22% · **−32%** | 14 seguidas |
-| 11 | Extremos sem ·EXT + IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +207% · R\$ 2.834.612 | −25,1% · 59 d | −27% · **−38%** | 19 seguidas |
-| 12 | Pullback ·PUL + Rompe 200 ·ROM | +40% · R\$ 54.944 | −19,7% · 108 d | −18% · **−29%** | 17 seguidas |
-| 13 | IFR ·TEN + MACD ·TEN + Pullback ·PUL + Bollinger ·TEN | +207% · R\$ 2.829.490 | −25,7% · 61 d | −24% · **−36%** | 20 seguidas |
-| 14 | IFR ·TEN + Bollinger ·TEN | +120% · R\$ 532.227 | −16,6% · 61 d | −22% · **−32%** | 20 seguidas |
-| 15 | IFR ·TEN + MACD ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +222% · R\$ 3.600.178 | −29,7% · 68 d | −25% · **−36%** | 20 seguidas |
-| 16 | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM | +110% · R\$ 413.955 | −17,4% · 110 d | −24% · **−36%** | 20 seguidas |
-| 17 | Fibo 50% ·FIB + IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Bollinger ·TEN | +182% · R\$ 1.842.748 | −19,5% · 61 d | −21% · **−31%** | 15 seguidas |
-| 18 | IFR ·TEN + Pullback ·PUL | +93% · R\$ 275.067 | −12,9% · 72 d | −23% · **−35%** | 11 seguidas |
-| 19 | Fibo 50% ·FIB + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +95% · R\$ 290.462 | −16,3% · 84 d | −18% · **−27%** | 13 seguidas |
-| 20 | Pôr do sol ·POR + Pullback ·PUL + Bollinger ·TEN | +91% · R\$ 256.918 | −9,1% · 68 d | −15% · **−24%** | 10 seguidas |
+| 1 | IFR ·TEN + Pullback ·PUL + Bollinger ·TEN ⭐ | +157% · R\$ 1.152.081 | −17,1% · 59 d | −22% · **−32%** | 15 seguidas |
+| 2 | Pullback ·PUL + Bollinger ·TEN | +79% · R\$ 187.462 | −8,6% · 68 d | −16% · **−24%** | 10 seguidas |
+| 3 | IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +170% · R\$ 1.492.143 | −21,4% · 68 d | −23% · **−34%** | 13 seguidas |
+| 4 | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Bollinger ·TEN | +164% · R\$ 1.327.379 | −19,4% · 61 d | −22% · **−34%** | 19 seguidas |
+| 5 | Fibo 50% ·FIB + Pullback ·PUL + Bollinger ·TEN | +85% · R\$ 219.067 | −10,4% · 70 d | −16% · **−24%** | 12 seguidas |
+| 6 | Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +90% · R\$ 249.472 | −16,3% · 78 d | −18% · **−27%** | 13 seguidas |
+| 7 | IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Bollinger ·TEN | +173% · R\$ 1.579.939 | −17,2% · 59 d | −22% · **−31%** | 14 seguidas |
+| 8 | IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM | +103% · R\$ 351.349 | −15,3% · 102 d | −25% · **−37%** | 15 seguidas |
+| 9 | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +178% · R\$ 1.713.923 | −23,7% · 68 d | −23% · **−33%** | 15 seguidas |
+| 10 | IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +188% · R\$ 2.041.933 | −21,5% · 61 d | −22% · **−33%** | 14 seguidas |
+| 11 | Extremos sem ·EXT + IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +206% · R\$ 2.779.360 | −25,1% · 60 d | −27% · **−39%** | 19 seguidas |
+| 12 | Pullback ·PUL + Rompe 200 ·ROM | +40% · R\$ 54.973 | −19,7% · 108 d | −18% · **−29%** | 17 seguidas |
+| 13 | IFR ·TEN + MACD ·TEN + Pullback ·PUL + Bollinger ·TEN | +206% · R\$ 2.781.542 | −25,7% · 61 d | −24% · **−34%** | 20 seguidas |
+| 14 | IFR ·TEN + Bollinger ·TEN | +119% · R\$ 521.847 | −16,6% · 61 d | −21% · **−32%** | 20 seguidas |
+| 15 | IFR ·TEN + MACD ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +221% · R\$ 3.539.170 | −29,7% · 68 d | −25% · **−36%** | 20 seguidas |
+| 16 | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM | +109% · R\$ 405.886 | −17,4% · 110 d | −24% · **−36%** | 20 seguidas |
+| 17 | Fibo 50% ·FIB + IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Bollinger ·TEN | +181% · R\$ 1.820.274 | −19,5% · 61 d | −21% · **−32%** | 15 seguidas |
+| 18 | IFR ·TEN + Pullback ·PUL | +92% · R\$ 269.705 | −12,9% · 72 d | −23% · **−34%** | 11 seguidas |
+| 19 | Fibo 50% ·FIB + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +95% · R\$ 290.612 | −16,3% · 84 d | −18% · **−27%** | 13 seguidas |
+| 20 | Pôr do sol ·POR + Pullback ·PUL + Bollinger ·TEN | +91% · R\$ 258.926 | −9,1% · 68 d | −15% · **−23%** | 10 seguidas |
 
 *Todas as linhas arriscam **1% do capital em cada operação**. em cada setup — não é o tamanho recomendado (que é 1% dividido entre os setups da carteira). e sim o nivelamento que torna o risco comparável: com o mesmo risco por operação. carteira com mais setups fica com mais risco aberto ao mesmo tempo. e é isso que a coluna de queda mostra. **Pior queda real** = o que de fato aconteceu. que foi um sorteio só. **Sorteio** = as mesmas operações em outra ordem. 1.000 vezes: a típica é a mediana e a de 1 em 20 é o percentil 5 — de cada 20 histórias. uma foi pior que aquilo. **Dimensione pela coluna de 1 em 20**. não pela queda real. **Pior sequência** = o maior número de operações perdedoras seguidas.*
 
@@ -215,8 +215,8 @@ A tabela acima mostra cada combinação no tamanho de posição dela. Esta aqui 
 
 | Risco total | Por operação | Ao ano | Pior queda | Dias no vermelho | Pior 60 dias | R\$ 10.000 viraram |
 |---|---|---|---|---|---|---|
-| **1% (recomendado)** | 0,33% | +51% | −5% | 43 d | +1% | R\$ 79.813 |
-| 2% (o dobro) | 0,67% | +99% | −11% | 55 d | −2% | R\$ 319.041 |
+| **1% (recomendado)** | 0,33% | +51% | −5% | 43 d | +1% | R\$ 79.321 |
+| 2% (o dobro) | 0,67% | +98% | −11% | 55 d | −2% | R\$ 314.950 |
 
 *Dobrar o risco quase dobra o retorno e quase dobra a queda, mas **não encurta o tempo no vermelho** — esse depende da sequência de acertos e erros, não do tamanho. A validação andando para frente (recalibrando de 6 em 6 meses só com o passado) indicou que esta carteira suporta algo perto de 2%, mas com apenas 7 semestres fora da amostra e nenhum estouro observado a amostra é pequena: zero estouros em 3,5 anos é compatível com uma chance real bem maior que zero. Por isso a recomendação segue 1%.*
 ### Por que a recomendada é IFR + Pullback + Bollinger
@@ -226,10 +226,10 @@ Ela tirou a maior **nota de sobrevivência**: 7,34 de 10, contra 7,04 da segunda
 - **Eficiência:** rende 7,0 vezes ao ano o tamanho da sua pior queda. É a medida que impede uma carteira de ganhar a disputa rendendo um pouco mais e arriscando muito mais — diferença de retorno se resolve com o tamanho da posição, diferença de queda não.
 - **Margem:** cada operação rende em média +0,32 R, ou seja, 32% do que arrisca. É a gordura entre o setup e o zero: com margem curta, um custo um pouco maior ou um ano mais fraco já viram prejuízo.
 - **Sequência:** passou no máximo 34 pregões seguidos abaixo do topo anterior, e o pior trimestre de toda a série custou −1,4%.
-- **Má sorte normal:** em 1.000 histórias alternativas — as mesmas operações em outra ordem — a queda que aparece em 1 de cada 20 é de −11% no tamanho recomendado. e de −31% se cada operação arriscar 1% sozinha. É por esses números que se dimensiona a posição. não pela queda que de fato aconteceu.
-- **Fora do treino**, em dados que não participaram de escolha nenhuma, ela entregou +52% ao ano com 1% dividido (Sharpe 2,06).
+- **Má sorte normal:** em 1.000 histórias alternativas — as mesmas operações em outra ordem — a queda que aparece em 1 de cada 20 é de −12% no tamanho recomendado. e de −32% se cada operação arriscar 1% sozinha. É por esses números que se dimensiona a posição. não pela queda que de fato aconteceu.
+- **Fora do treino**, em dados que não participaram de escolha nenhuma, ela entregou +52% ao ano com 1% dividido (Sharpe 2,03).
 
-A correlação média entre os setups dela é 0,00: eles ganham e perdem em momentos diferentes, e é isso que segura a queda. Acrescentar qualquer um dos outros 14 setups aprovados piora a nota dela — a tabela das combinações mostra onde cada mistura fica. A recomendação considera só combinações de **2 ou mais setups**: diversificar protege contra um setup que pare de funcionar, coisa que o backtest não consegue prever. Setups que dependem de um **dia da semana escolhido pelo autor do vídeo** (1ª vela 80, Quinta) ficam fora dos três perfis até os dados novos confirmarem — eles aparecem na tabela abaixo, com ⚠️, mas não são recomendados.
+A correlação média entre os setups dela é 0,01: eles ganham e perdem em momentos diferentes, e é isso que segura a queda. Acrescentar qualquer um dos outros 14 setups aprovados piora a nota dela — a tabela das combinações mostra onde cada mistura fica. A recomendação considera só combinações de **2 ou mais setups**: diversificar protege contra um setup que pare de funcionar, coisa que o backtest não consegue prever. Setups que dependem de um **dia da semana escolhido pelo autor do vídeo** (1ª vela 80, Quinta) ficam fora dos três perfis até os dados novos confirmarem — eles aparecem na tabela abaixo, com ⚠️, mas não são recomendados.
 
 > [!info]- O que cada medida de risco quer dizer (clique para abrir)
 > Todas olham a mesma carteira por ângulos diferentes, e nenhuma sozinha conta a história.
@@ -264,36 +264,36 @@ Das **9.401** combinações possíveis. a tabela mostra as **30 melhores**.
 
 | # · nota | Combinação | **⭐ 1% por setup: ao ano · queda** | ⭐ 1% dividido: ao ano · queda | Sobrevivência no treino: ret÷queda · dias no vermelho · pior 60 d | Pior ano · correlação |
 |---|---|---|---|---|---|
-| 1 · **7,50** | Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+87% · −8,2%** | +34% · −2,4% | 7,0 · 57 d · −1,8% | +17% · −0,05 |
-| 2 · **7,47** | IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+170% · −17,1%** | +42% · −3,5% | 7,2 · 34 d · −0,8% | +20% · −0,01 |
-| 3 · **7,34** | IFR ·TEN + Pullback ·PUL + Bollinger ·TEN ⭐ | **+158% · −17,1%** | +51% · −5,1% | 7,0 · 34 d · −1,4% | +22% · 0,00 |
-| 4 · **7,08** | Quinta ·QUI + Pullback ·PUL + Rompe 200 ·ROM ⚠️ | **+47% · −19,8%** | +24% · −6,2% | 5,0 · 36 d · −0,5% | +13% · 0,09 |
+| 1 · **7,50** | Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+87% · −8,2%** | +34% · −2,4% | 7,0 · 57 d · −1,8% | +17% · −0,04 |
+| 2 · **7,47** | IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+169% · −17,1%** | +42% · −3,5% | 7,2 · 34 d · −0,8% | +20% · −0,01 |
+| 3 · **7,34** | IFR ·TEN + Pullback ·PUL + Bollinger ·TEN ⭐ | **+157% · −17,1%** | +51% · −5,1% | 7,0 · 34 d · −1,4% | +22% · 0,01 |
+| 4 · **7,08** | Quinta ·QUI + Pullback ·PUL + Rompe 200 ·ROM ⚠️ | **+47% · −19,8%** | +24% · −6,2% | 5,0 · 36 d · −0,5% | +13% · 0,10 |
 | 5 · **7,04** | Pullback ·PUL + Bollinger ·TEN | **+79% · −8,6%** | +43% · −4,0% | 5,7 · 57 d · −3,1% | +17% · −0,14 |
-| 6 · **7,01** | IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN ⚠️ | **+184% · −21,4%** | +38% · −3,0% | 6,1 · 34 d · −0,9% | +18% · 0,06 |
-| 7 · **6,97** | IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | **+172% · −21,4%** | +43% · −4,5% | 5,9 · 34 d · −0,9% | +19% · 0,12 |
-| 8 · **6,88** | Fibo 50% ·FIB + IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+178% · −19,4%** | +37% · −2,8% | 6,2 · 37 d · −1,0% | +19% · 0,06 |
-| 9 · **6,87** | Fibo 50% ·FIB + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+93% · −10,5%** | +30% · −2,2% | 5,5 · 38 d · −1,6% | +16% · 0,02 |
-| 10 · **6,87** | IFR ·TEN + 1ª vela 80 ·VEL + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+240% · −20,5%** | +44% · −3,3% | 6,7 · 40 d · −1,0% | +23% · −0,00 |
-| 11 · **6,83** | IFR ·TEN + Pôr do sol ·POR + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+187% · −17,3%** | +38% · −2,5% | 7,0 · 39 d · −0,9% | +20% · −0,01 |
-| 12 · **6,81** | GPS médias ·TEN + IFR ·TEN + Quinta ·QUI + Pullback ·PUL ⚠️ | **+184% · −28,0%** | +47% · −5,6% | 6,9 · 39 d · −1,8% | +20% · −0,00 |
+| 6 · **7,01** | IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN ⚠️ | **+183% · −21,4%** | +38% · −3,0% | 6,1 · 34 d · −0,9% | +18% · 0,07 |
+| 7 · **6,97** | IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | **+170% · −21,4%** | +43% · −4,5% | 5,9 · 34 d · −0,9% | +19% · 0,12 |
+| 8 · **6,88** | Fibo 50% ·FIB + IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+176% · −19,4%** | +37% · −2,8% | 6,2 · 37 d · −1,0% | +19% · 0,06 |
+| 9 · **6,87** | Fibo 50% ·FIB + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+93% · −10,5%** | +30% · −2,2% | 5,5 · 38 d · −1,6% | +16% · 0,03 |
+| 10 · **6,87** | IFR ·TEN + 1ª vela 80 ·VEL + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+243% · −20,5%** | +44% · −3,3% | 6,7 · 40 d · −1,0% | +23% · −0,00 |
+| 11 · **6,83** | IFR ·TEN + Pôr do sol ·POR + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+186% · −17,3%** | +38% · −2,5% | 7,0 · 39 d · −0,9% | +20% · −0,01 |
+| 12 · **6,81** | GPS médias ·TEN + IFR ·TEN + Quinta ·QUI + Pullback ·PUL ⚠️ | **+183% · −28,0%** | +47% · −5,6% | 6,9 · 39 d · −1,8% | +20% · 0,00 |
 | 13 · **6,80** | Quinta ·QUI + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN ⚠️ | **+98% · −16,5%** | +31% · −3,3% | 5,4 · 53 d · −1,6% | +15% · 0,04 |
-| 14 · **6,74** | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Bollinger ·TEN | **+165% · −19,4%** | +42% · −3,7% | 6,0 · 37 d · −1,4% | +20% · 0,09 |
+| 14 · **6,74** | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Bollinger ·TEN | **+164% · −19,4%** | +42% · −3,7% | 6,0 · 37 d · −1,4% | +20% · 0,10 |
 | 15 · **6,71** | Fibo 50% ·FIB + Pullback ·PUL + Bollinger ·TEN | **+85% · −10,4%** | +34% · −3,1% | 5,1 · 38 d · −2,1% | +16% · 0,02 |
 | 16 · **6,69** | Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | **+90% · −16,3%** | +35% · −4,8% | 5,1 · 57 d · −1,8% | +15% · 0,06 |
-| 17 · **6,69** | IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Rompe 200 ·ROM ⚠️ | **+113% · −15,6%** | +34% · −3,3% | 6,0 · 54 d · +0,1% | +17% · 0,08 |
-| 18 · **6,67** | IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Bollinger ·TEN | **+174% · −17,2%** | +43% · −3,5% | 6,7 · 39 d · −1,3% | +21% · −0,04 |
-| 19 · **6,67** | IFR ·TEN + Quinta ·QUI + Pullback ·PUL ⚠️ | **+102% · −12,8%** | +39% · −3,5% | 6,9 · 60 d · −1,7% | +19% · −0,06 |
-| 20 · **6,59** | IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM | **+104% · −15,3%** | +39% · −4,4% | 5,7 · 54 d · −0,2% | +17% · 0,19 |
-| 21 · **6,59** | IFR ·TEN + Quinta ·QUI + Bollinger ·TEN ⚠️ | **+131% · −17,4%** | +45% · −4,8% | 6,3 · 37 d · −2,2% | +22% · 0,06 |
-| 22 · **6,56** | GPS médias ·TEN + IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Rompe 200 ·ROM ⚠️ | **+197% · −30,6%** | +42% · −5,2% | 6,1 · 39 d · −1,5% | +18% · 0,09 |
-| 23 · **6,54** | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | **+179% · −23,7%** | +37% · −3,6% | 5,2 · 34 d · −1,2% | +18% · 0,13 |
-| 24 · **6,50** | IFR ·TEN + 1ª vela 80 ·VEL + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+225% · −20,4%** | +50% · −4,4% | 6,5 · 54 d · −1,5% | +25% · 0,05 |
-| 25 · **6,45** | IFR ·TEN + MACD ·TEN + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+221% · −25,8%** | +42% · −4,1% | 6,1 · 37 d · −1,1% | +23% · 0,07 |
-| 26 · **6,45** | Quinta ·QUI + Pullback ·PUL ⚠️ | **+39% · −9,3%** | +25% · −4,2% | 6,2 · 105 d · −2,4% | +14% · −0,04 |
-| 27 · **6,44** | IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | **+189% · −21,5%** | +38% · −3,2% | 5,7 · 34 d · −1,1% | +19% · 0,04 |
-| 28 · **6,42** | GPS médias ·TEN + IFR ·TEN + Pôr do sol ·POR + Quinta ·QUI + Pullback ·PUL ⚠️ | **+201% · −24,7%** | +42% · −4,0% | 6,5 · 39 d · −1,8% | +20% · −0,02 |
-| 29 · **6,41** | IFR ·TEN + Pôr do sol ·POR + 1ª vela 80 ·VEL + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+246% · −20,5%** | +44% · −3,2% | 6,3 · 40 d · −1,0% | +22% · 0,01 |
-| 30 · **6,41** | GPS médias ·TEN + IFR ·TEN + MACD ·TEN + Quinta ·QUI + Pullback ·PUL ⚠️ | **+229% · −32,6%** | +46% · −6,1% | 6,5 · 37 d · −1,5% | +23% · 0,06 |
+| 17 · **6,69** | IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Rompe 200 ·ROM ⚠️ | **+112% · −15,6%** | +34% · −3,3% | 6,0 · 54 d · +0,1% | +17% · 0,08 |
+| 18 · **6,67** | IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Bollinger ·TEN | **+173% · −17,2%** | +43% · −3,5% | 6,7 · 39 d · −1,3% | +21% · −0,04 |
+| 19 · **6,67** | IFR ·TEN + Quinta ·QUI + Pullback ·PUL ⚠️ | **+101% · −12,8%** | +38% · −3,5% | 6,9 · 60 d · −1,7% | +19% · −0,06 |
+| 20 · **6,59** | IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM | **+103% · −15,3%** | +39% · −4,4% | 5,7 · 54 d · −0,2% | +17% · 0,19 |
+| 21 · **6,59** | IFR ·TEN + Quinta ·QUI + Bollinger ·TEN ⚠️ | **+130% · −17,4%** | +45% · −4,8% | 6,3 · 37 d · −2,2% | +22% · 0,07 |
+| 22 · **6,56** | GPS médias ·TEN + IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Rompe 200 ·ROM ⚠️ | **+195% · −30,6%** | +42% · −5,2% | 6,1 · 39 d · −1,5% | +18% · 0,10 |
+| 23 · **6,54** | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | **+178% · −23,7%** | +37% · −3,6% | 5,2 · 34 d · −1,2% | +18% · 0,13 |
+| 24 · **6,50** | IFR ·TEN + 1ª vela 80 ·VEL + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+228% · −20,4%** | +51% · −4,4% | 6,5 · 54 d · −1,5% | +25% · 0,04 |
+| 25 · **6,45** | IFR ·TEN + MACD ·TEN + Quinta ·QUI + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+220% · −25,8%** | +42% · −4,1% | 6,1 · 37 d · −1,1% | +23% · 0,07 |
+| 26 · **6,45** | Quinta ·QUI + Pullback ·PUL ⚠️ | **+39% · −9,3%** | +25% · −4,2% | 6,2 · 105 d · −2,4% | +14% · −0,03 |
+| 27 · **6,44** | IFR ·TEN + Pôr do sol ·POR + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | **+188% · −21,5%** | +38% · −3,2% | 5,7 · 34 d · −1,1% | +19% · 0,04 |
+| 28 · **6,42** | GPS médias ·TEN + IFR ·TEN + Pôr do sol ·POR + Quinta ·QUI + Pullback ·PUL ⚠️ | **+200% · −24,7%** | +42% · −4,0% | 6,5 · 39 d · −1,8% | +20% · −0,02 |
+| 29 · **6,41** | IFR ·TEN + Pôr do sol ·POR + 1ª vela 80 ·VEL + Pullback ·PUL + Bollinger ·TEN ⚠️ | **+249% · −20,5%** | +44% · −3,2% | 6,3 · 40 d · −1,0% | +22% · 0,01 |
+| 30 · **6,41** | GPS médias ·TEN + IFR ·TEN + MACD ·TEN + Quinta ·QUI + Pullback ·PUL ⚠️ | **+227% · −32,6%** | +46% · −6,1% | 6,5 · 37 d · −1,5% | +23% · 0,06 |
 | | *CDI* | *+13% · 0%* | — | — | — |
 | | *Ibovespa comprado* | *+11% · −21,5%* | — | — | — |
 
@@ -337,12 +337,12 @@ Setups que ganham e perdem em **momentos diferentes** se completam: um segura a 
 *Dois setups caem na mesma família quando a correlação mensal entre eles passa de 0,45 (ligação por vizinhança: se A anda com B e B anda com C, os três ficam juntos). A sigla vem do setup com mais operações da família. **⚠️ família com mais de um setup = uma aposta só, não várias:** operar dois deles com 1% cada arrisca perto de 2% na mesma ideia, e eles tendem a entrar no mesmo lado nos mesmos dias. As famílias são recalculadas a cada geração — se a correlação mudar, os grupos mudam.*
 
 > [!example]- Quantas vezes operaram no mesmo dia (clique para abrir)
-> - **ADX** e **VWAP**: 64% dos dias em que pelo menos um deles operou
+> - **ADX** e **VWAP**: 63% dos dias em que pelo menos um deles operou
 > - **ADX** e **Donchian**: 67% dos dias em que pelo menos um deles operou
 > - **ADX** e **BB explosão**: 64% dos dias em que pelo menos um deles operou
 > - **ADX** e **Extremos sem**: 29% dos dias em que pelo menos um deles operou
 > - **ADX** e **Fibo 50%**: 19% dos dias em que pelo menos um deles operou
-> - **ADX** e **GPS médias**: 71% dos dias em que pelo menos um deles operou
+> - **ADX** e **GPS médias**: 70% dos dias em que pelo menos um deles operou
 > - **ADX** e **IFR**: 48% dos dias em que pelo menos um deles operou
 > - **ADX** e **MACD**: 54% dos dias em que pelo menos um deles operou
 > - **ADX** e **Pôr do sol**: 39% dos dias em que pelo menos um deles operou
@@ -358,10 +358,10 @@ Setups que ganham e perdem em **momentos diferentes** se completam: um segura a 
 > - **VWAP** e **Extremos sem**: 30% dos dias em que pelo menos um deles operou
 > - **VWAP** e **Fibo 50%**: 22% dos dias em que pelo menos um deles operou
 > - **VWAP** e **GPS médias**: 63% dos dias em que pelo menos um deles operou
-> - **VWAP** e **IFR**: 48% dos dias em que pelo menos um deles operou
+> - **VWAP** e **IFR**: 47% dos dias em que pelo menos um deles operou
 > - **VWAP** e **MACD**: 62% dos dias em que pelo menos um deles operou
 > - **VWAP** e **Pôr do sol**: 47% dos dias em que pelo menos um deles operou
-> - **VWAP** e **1ª vela 80**: 35% dos dias em que pelo menos um deles operou
+> - **VWAP** e **1ª vela 80**: 34% dos dias em que pelo menos um deles operou
 > - **VWAP** e **Quinta**: 9% dos dias em que pelo menos um deles operou
 > - **VWAP** e **Pullback**: 26% dos dias em que pelo menos um deles operou
 > - **VWAP** e **Rompe 200**: 17% dos dias em que pelo menos um deles operou
@@ -409,7 +409,7 @@ Setups que ganham e perdem em **momentos diferentes** se completam: um segura a 
 > - **Extremos sem** e **Onda**: 29% dos dias em que pelo menos um deles operou
 > - **Fibo 50%** e **GPS médias**: 19% dos dias em que pelo menos um deles operou
 > - **Fibo 50%** e **IFR**: 21% dos dias em que pelo menos um deles operou
-> - **Fibo 50%** e **MACD**: 26% dos dias em que pelo menos um deles operou
+> - **Fibo 50%** e **MACD**: 25% dos dias em que pelo menos um deles operou
 > - **Fibo 50%** e **Pôr do sol**: 20% dos dias em que pelo menos um deles operou
 > - **Fibo 50%** e **1ª vela 80**: 14% dos dias em que pelo menos um deles operou
 > - **Fibo 50%** e **Quinta**: 6% dos dias em que pelo menos um deles operou
@@ -441,9 +441,9 @@ Setups que ganham e perdem em **momentos diferentes** se completam: um segura a 
 > - **MACD** e **1ª vela 80**: 31% dos dias em que pelo menos um deles operou
 > - **MACD** e **Quinta**: 8% dos dias em que pelo menos um deles operou
 > - **MACD** e **Pullback**: 17% dos dias em que pelo menos um deles operou
-> - **MACD** e **Rompe 200**: 13% dos dias em que pelo menos um deles operou
+> - **MACD** e **Rompe 200**: 12% dos dias em que pelo menos um deles operou
 > - **MACD** e **Bollinger**: 21% dos dias em que pelo menos um deles operou
-> - **MACD** e **Tendência**: 67% dos dias em que pelo menos um deles operou
+> - **MACD** e **Tendência**: 66% dos dias em que pelo menos um deles operou
 > - **MACD** e **Onda**: 51% dos dias em que pelo menos um deles operou
 > - **Pôr do sol** e **1ª vela 80**: 27% dos dias em que pelo menos um deles operou
 > - **Pôr do sol** e **Quinta**: 9% dos dias em que pelo menos um deles operou
@@ -482,35 +482,35 @@ Setups que ganham e perdem em **momentos diferentes** se completam: um segura a 
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **⭐ Rec. 1%** | +3,6% | +258,9% | +97,7% | +105,5% | +279,5% | +105,0% | **+11649,8%** (+158,1% · R\$ 1.174.984) |
-| **⭐ 1ª · IFR + Pullback + Bollinger** | +2,6% | +38,6% | +23,8% | +21,5% | +38,7% | +32,3% | **+292,7%** (+31,3% · R\$ 39.274) |
-| **2ª · Pullback + Bollinger** | +5,7% | +32,1% | +21,4% | +16,9% | +30,6% | +23,3% | **+219,1%** (+26,0% · R\$ 31.912) |
-| **3ª · IFR + Pullback + Rompe 200 + Bollinger** | +0,8% | +34,4% | +24,6% | +18,7% | +37,8% | +23,1% | **+239,8%** (+27,5% · R\$ 33.977) |
-| **4ª · Fibo 50% + IFR + Pullback + Bollinger** | +2,8% | +40,7% | +20,3% | +19,7% | +36,3% | +26,0% | **+257,8%** (+28,9% · R\$ 35.783) |
-| **5ª · Fibo 50% + Pullback + Bollinger** | +5,0% | +36,9% | +17,6% | +16,1% | +30,1% | +18,2% | **+201,9%** (+24,6% · R\$ 30.185) |
-| **ADX** | +2,1% | +29,8% | +12,0% | +36,5% | +66,6% | +53,2% | **+417,3%** (+38,7% · R\$ 51.732) |
-| **VWAP** | +0,6% | +37,6% | +4,1% | +10,4% | +42,4% | +16,6% | **+164,2%** (+21,3% · R\$ 26.418) |
-| **Donchian** | −6,9% | +74,2% | +29,5% | +17,2% | +46,7% | +71,8% | **+520,8%** (+43,8% · R\$ 62.077) |
-| **BB explosão** | −5,6% | +20,6% | +36,6% | +3,3% | +41,4% | +57,2% | **+257,0%** (+28,8% · R\$ 35.703) |
-| **Extremos sem** | +6,1% | +28,5% | +5,7% | +29,5% | +26,8% | +30,1% | **+207,8%** (+25,1% · R\$ 30.777) |
-| **Fibo 50%** | +3,5% | +46,3% | +10,2% | +14,2% | +28,7% | +7,2% | **+163,0%** (+21,2% · R\$ 26.300) |
-| **GPS médias** | −0,6% | +40,1% | +54,4% | +22,4% | +15,5% | +67,5% | **+409,1%** (+38,2% · R\$ 50.912) |
-| **IFR** | −3,6% | +51,5% | +28,3% | +30,7% | +55,3% | +50,5% | **+472,6%** (+41,5% · R\$ 57.264) |
-| **MACD** | −2,9% | +20,7% | +25,7% | +36,6% | +40,1% | +38,4% | **+290,1%** (+31,1% · R\$ 39.014) |
-| **Pôr do sol** | +3,9% | +16,5% | +11,6% | +21,5% | +17,1% | +15,1% | **+121,1%** (+17,1% · R\$ 22.114) |
-| **1ª vela 80** | +7,7% | +9,1% | +27,7% | +37,8% | +46,7% | +27,7% | **+287,4%** (+30,9% · R\$ 38.741) |
-| **Quinta** | +4,0% | +18,1% | +15,3% | +16,4% | +21,9% | +6,9% | **+114,8%** (+16,4% · R\$ 21.484) |
-| **Pullback** | +7,5% | +47,1% | +19,7% | +10,8% | +21,2% | +23,6% | **+214,1%** (+25,6% · R\$ 31.413) |
-| **Rompe 200** | −4,6% | +22,0% | +26,7% | +10,6% | +34,6% | −1,7% | **+115,9%** (+16,5% · R\$ 21.587) |
-| **Bollinger** | +4,0% | +18,2% | +22,8% | +23,1% | +40,2% | +22,4% | **+219,0%** (+25,9% · R\$ 31.895) |
-| **Tendência** | −1,7% | +58,4% | +50,3% | +21,6% | +32,2% | +98,2% | **+645,6%** (+49,1% · R\$ 74.562) |
-| **Onda** | −3,9% | +5,0% | +26,9% | +62,1% | +22,7% | +56,4% | **+298,5%** (+31,6% · R\$ 39.849) |
-| **Todos** | −0,7% | +38,0% | +17,5% | +19,2% | +45,2% | +46,8% | **+309,2%** (+32,3% · R\$ 40.925) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,7% | **+83,3%** (+12,8% · R\$ 18.332) |
-| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +10,7% | **+69,0%** (+11,0% · R\$ 16.897) |
+| **⭐ Rec. 1%** | +3,6% | +258,9% | +97,7% | +105,5% | +279,5% | +101,0% | **+11420,8%** (+156,9% · R\$ 1.152.081) |
+| **⭐ 1ª · IFR + Pullback + Bollinger** | +2,6% | +38,6% | +23,8% | +21,5% | +38,7% | +31,7% | **+291,0%** (+31,1% · R\$ 39.102) |
+| **2ª · Pullback + Bollinger** | +5,7% | +32,1% | +21,4% | +16,9% | +30,6% | +23,3% | **+219,3%** (+26,0% · R\$ 31.928) |
+| **3ª · IFR + Pullback + Rompe 200 + Bollinger** | +0,8% | +34,4% | +24,6% | +18,7% | +37,8% | +22,7% | **+238,7%** (+27,4% · R\$ 33.870) |
+| **4ª · Fibo 50% + IFR + Pullback + Bollinger** | +2,8% | +40,7% | +20,3% | +19,7% | +36,3% | +25,6% | **+256,7%** (+28,8% · R\$ 35.670) |
+| **5ª · Fibo 50% + Pullback + Bollinger** | +5,0% | +36,9% | +17,6% | +16,1% | +30,1% | +18,3% | **+202,0%** (+24,6% · R\$ 30.201) |
+| **ADX** | +2,1% | +29,8% | +12,0% | +36,5% | +66,6% | +60,4% | **+441,4%** (+39,9% · R\$ 54.144) |
+| **VWAP** | +0,6% | +37,6% | +4,1% | +10,4% | +42,4% | +16,7% | **+164,3%** (+21,3% · R\$ 26.431) |
+| **Donchian** | −6,9% | +74,2% | +29,5% | +17,2% | +46,7% | +71,9% | **+521,1%** (+43,8% · R\$ 62.109) |
+| **BB explosão** | −5,6% | +20,6% | +36,6% | +3,3% | +41,4% | +57,3% | **+257,2%** (+28,8% · R\$ 35.721) |
+| **Extremos sem** | +6,1% | +28,5% | +5,7% | +29,5% | +26,8% | +30,2% | **+207,9%** (+25,0% · R\$ 30.793) |
+| **Fibo 50%** | +3,5% | +46,3% | +10,2% | +14,2% | +28,7% | +7,3% | **+163,1%** (+21,2% · R\$ 26.313) |
+| **GPS médias** | −0,6% | +40,1% | +54,4% | +22,4% | +15,5% | +67,6% | **+409,4%** (+38,2% · R\$ 50.938) |
+| **IFR** | −3,6% | +51,5% | +28,3% | +30,7% | +55,3% | +48,3% | **+464,5%** (+41,1% · R\$ 56.452) |
+| **MACD** | −2,9% | +20,7% | +25,7% | +36,6% | +40,1% | +39,0% | **+291,9%** (+31,2% · R\$ 39.189) |
+| **Pôr do sol** | +3,9% | +16,5% | +11,6% | +21,5% | +17,1% | +16,2% | **+123,2%** (+17,3% · R\$ 22.315) |
+| **1ª vela 80** | +7,7% | +9,1% | +27,7% | +37,8% | +46,7% | +38,6% | **+320,5%** (+33,0% · R\$ 42.048) |
+| **Quinta** | +4,0% | +18,1% | +15,3% | +16,4% | +21,9% | +6,9% | **+114,9%** (+16,4% · R\$ 21.494) |
+| **Pullback** | +7,5% | +47,1% | +19,7% | +10,8% | +21,2% | +23,6% | **+214,3%** (+25,6% · R\$ 31.429) |
+| **Rompe 200** | −4,6% | +22,0% | +26,7% | +10,6% | +34,6% | −1,6% | **+116,0%** (+16,5% · R\$ 21.598) |
+| **Bollinger** | +4,0% | +18,2% | +22,8% | +23,1% | +40,2% | +22,5% | **+219,1%** (+25,9% · R\$ 31.911) |
+| **Tendência** | −1,7% | +58,4% | +50,3% | +21,6% | +32,2% | +98,3% | **+646,0%** (+49,1% · R\$ 74.601) |
+| **Onda** | −3,9% | +5,0% | +26,9% | +62,1% | +22,7% | +68,4% | **+329,1%** (+33,6% · R\$ 42.912) |
+| **Todos** | −0,7% | +38,0% | +17,5% | +19,2% | +45,2% | +48,2% | **+313,2%** (+32,6% · R\$ 41.323) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,4%** (+12,8% · R\$ 18.341) |
+| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +8,4% | **+65,4%** (+10,5% · R\$ 16.545) |
 | *Quem ganhou* | *1ª vela 80* | *⭐ Rec. 1%* | *⭐ Rec. 1%* | *⭐ Rec. 1%* | *⭐ Rec. 1%* | *⭐ Rec. 1%* | *⭐ Rec. 1%* |
 
-\* ano parcial: os dados vão de 01/11/2021 a 30/11/2026.
+\* ano parcial: os dados vão de 01/11/2021 a 01/12/2026.
 
 ![Retorno por ano da carteira](setups/img/carteira_anos.png)
 
@@ -577,8 +577,9 @@ Setups que ganham e perdem em **momentos diferentes** se completam: um segura a 
 > | ago/2026 | +4,4% | +3,6% | +3,6% | +2,0% | +0,8% | +1,1% |
 > | set/2026 | +2,2% | +3,6% | +1,2% | +3,1% | +4,3% | +1,1% |
 > | out/2026 | +4,3% | −0,4% | +3,2% | +3,9% | +0,6% | +1,1% |
-> | nov/2026 | +0,9% | +2,7% | +0,6% | +0,1% | +1,0% | +0,9% |
-> | **Acumulado** | **+292,7%** | **+219,1%** | **+239,8%** | **+257,8%** | **+201,9%** | **+83,3%** |
+> | nov/2026 | +1,0% | +2,7% | +0,7% | +0,2% | +1,1% | +1,0% |
+> | dez/2026 | −0,5% | 0,0% | −0,4% | −0,4% | 0,0% | 0,0% |
+> | **Acumulado** | **+291,0%** | **+219,3%** | **+238,7%** | **+256,7%** | **+202,0%** | **+83,4%** |
 >
 > *As 5 melhores combinações com 1 contrato por R\$ 10 mil. Cada setup tem o mês a mês dele na própria página.*
 
@@ -590,36 +591,36 @@ Os mesmos setups e carteiras, mas com o tamanho sugerido: cada operação usa os
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **⭐ 1ª · IFR + Pullback + Bollinger** | +3,6% | +258,9% | +97,7% | +105,5% | +279,5% | +105,0% | **+11649,8%** (+158,1% · R\$ 1.174.984) |
-| **⭐ 1ª · IFR + Pullback + Bollinger ÷** | +2,2% | +68,9% | +37,8% | +37,8% | +74,2% | +39,7% | **+698,1%** (+51,2% · R\$ 79.813) |
-| **2ª · Pullback + Bollinger ÷** | +8,3% | +49,8% | +33,2% | +32,0% | +65,5% | +28,2% | **+504,8%** (+43,0% · R\$ 60.478) |
-| **3ª · IFR + Pullback + Rompe 200 + Bollinger ÷** | +0,6% | +56,6% | +35,4% | +30,9% | +65,4% | +30,5% | **+502,7%** (+42,9% · R\$ 60.272) |
-| **4ª · Fibo 50% + IFR + Pullback + Bollinger ÷** | +2,2% | +56,5% | +30,8% | +31,3% | +59,6% | +32,3% | **+480,2%** (+41,9% · R\$ 58.018) |
-| **5ª · Fibo 50% + Pullback + Bollinger ÷** | +6,2% | +40,7% | +25,6% | +25,5% | +49,7% | +22,6% | **+332,3%** (+33,8% · R\$ 43.234) |
-| **ADX** | +2,0% | +51,0% | +7,4% | +71,5% | +164,2% | +77,6% | **+1232,4%** (+67,4% · R\$ 133.242) |
-| **VWAP** | +0,3% | +41,5% | +1,5% | +10,3% | +61,5% | +22,4% | **+214,0%** (+25,6% · R\$ 31.400) |
-| **Donchian** | −14,9% | +173,6% | +51,8% | +25,9% | +129,6% | +121,3% | **+2161,2%** (+85,9% · R\$ 226.115) |
-| **BB explosão** | −12,2% | +24,2% | +66,0% | −10,9% | +100,5% | +85,4% | **+499,1%** (+42,8% · R\$ 59.913) |
-| **Extremos sem** | +5,5% | +42,6% | +0,9% | +39,3% | +35,4% | +31,5% | **+276,5%** (+30,2% · R\$ 37.647) |
-| **Fibo 50%** | +2,0% | +23,6% | +11,4% | +13,0% | +21,9% | +11,7% | **+116,2%** (+16,6% · R\$ 21.624) |
-| **GPS médias** | −4,2% | +68,9% | +118,4% | +46,2% | +29,3% | +113,6% | **+1327,1%** (+69,7% · R\$ 142.711) |
-| **IFR** | −9,3% | +108,3% | +45,0% | +48,1% | +88,9% | +62,5% | **+1144,8%** (+65,1% · R\$ 124.476) |
-| **MACD** | −2,8% | +27,8% | +30,3% | +51,6% | +60,7% | +38,7% | **+446,8%** (+40,2% · R\$ 54.685) |
-| **Pôr do sol** | +4,7% | +21,1% | +10,0% | +33,5% | +18,5% | +14,8% | **+153,2%** (+20,3% · R\$ 25.316) |
-| **1ª vela 80** | +10,2% | +7,2% | +36,6% | +73,1% | +77,3% | +34,4% | **+565,3%** (+45,8% · R\$ 66.534) |
-| **Quinta** | +4,2% | +19,1% | +16,4% | +19,2% | +23,5% | +8,9% | **+131,4%** (+18,2% · R\$ 23.136) |
-| **Pullback** | +10,2% | +70,5% | +24,7% | +9,6% | +29,0% | +23,9% | **+310,3%** (+32,4% · R\$ 41.028) |
-| **Rompe 200** | −4,1% | +23,6% | +27,6% | +11,5% | +40,2% | +5,5% | **+149,3%** (+19,9% · R\$ 24.932) |
-| **Bollinger** | +6,4% | +30,1% | +40,6% | +56,8% | +108,7% | +31,5% | **+738,0%** (+52,6% · R\$ 83.797) |
-| **Tendência** | −2,9% | +94,7% | +78,7% | +31,5% | +62,2% | +117,3% | **+1466,3%** (+72,8% · R\$ 156.630) |
-| **Onda** | −3,7% | +8,2% | +36,6% | +97,1% | +36,3% | +49,5% | **+471,6%** (+41,4% · R\$ 57.156) |
-| **Todos ÷** | −3,7% | +65,2% | +26,1% | +26,8% | +97,8% | +68,6% | **+748,4%** (+53,0% · R\$ 84.836) |
-| **Todos ⚠️** | −24,4% | +330,4% | +23,0% | +29,2% | +877,6% | +385,3% | **+24443,2%** (+198,8% · R\$ 2.454.320) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,7% | **+83,3%** (+12,8% · R\$ 18.332) |
-| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +10,7% | **+69,0%** (+11,0% · R\$ 16.897) |
+| **⭐ 1ª · IFR + Pullback + Bollinger** | +3,6% | +258,9% | +97,7% | +105,5% | +279,5% | +101,0% | **+11420,8%** (+156,9% · R\$ 1.152.081) |
+| **⭐ 1ª · IFR + Pullback + Bollinger ÷** | +2,2% | +68,9% | +37,8% | +37,8% | +74,2% | +38,9% | **+693,2%** (+50,9% · R\$ 79.321) |
+| **2ª · Pullback + Bollinger ÷** | +8,3% | +49,8% | +33,2% | +32,0% | +65,5% | +28,2% | **+505,1%** (+43,0% · R\$ 60.509) |
+| **3ª · IFR + Pullback + Rompe 200 + Bollinger ÷** | +0,6% | +56,6% | +35,4% | +30,9% | +65,4% | +29,9% | **+500,0%** (+42,8% · R\$ 60.001) |
+| **4ª · Fibo 50% + IFR + Pullback + Bollinger ÷** | +2,2% | +56,5% | +30,8% | +31,3% | +59,6% | +31,7% | **+477,6%** (+41,7% · R\$ 57.758) |
+| **5ª · Fibo 50% + Pullback + Bollinger ÷** | +6,2% | +40,7% | +25,6% | +25,5% | +49,7% | +22,6% | **+332,6%** (+33,8% · R\$ 43.256) |
+| **ADX** | +2,0% | +51,0% | +7,4% | +71,5% | +164,2% | +92,1% | **+1341,8%** (+69,9% · R\$ 144.179) |
+| **VWAP** | +0,3% | +41,5% | +1,5% | +10,3% | +61,5% | +22,4% | **+214,2%** (+25,5% · R\$ 31.416) |
+| **Donchian** | −14,9% | +173,6% | +51,8% | +25,9% | +129,6% | +121,4% | **+2162,3%** (+85,9% · R\$ 226.232) |
+| **BB explosão** | −12,2% | +24,2% | +66,0% | −10,9% | +100,5% | +85,5% | **+499,4%** (+42,7% · R\$ 59.944) |
+| **Extremos sem** | +5,5% | +42,6% | +0,9% | +39,3% | +35,4% | +31,5% | **+276,7%** (+30,2% · R\$ 37.666) |
+| **Fibo 50%** | +2,0% | +23,6% | +11,4% | +13,0% | +21,9% | +11,8% | **+116,4%** (+16,6% · R\$ 21.635) |
+| **GPS médias** | −4,2% | +68,9% | +118,4% | +46,2% | +29,3% | +113,7% | **+1327,8%** (+69,6% · R\$ 142.784) |
+| **IFR** | −9,3% | +108,3% | +45,0% | +48,1% | +88,9% | +59,4% | **+1120,5%** (+64,4% · R\$ 122.048) |
+| **MACD** | −2,8% | +27,8% | +30,3% | +51,6% | +60,7% | +39,1% | **+448,5%** (+40,3% · R\$ 54.852) |
+| **Pôr do sol** | +4,7% | +21,1% | +10,0% | +33,5% | +18,5% | +15,7% | **+155,1%** (+20,5% · R\$ 25.513) |
+| **1ª vela 80** | +10,2% | +7,2% | +36,6% | +73,1% | +77,3% | +44,2% | **+613,6%** (+47,8% · R\$ 71.361) |
+| **Quinta** | +4,2% | +19,1% | +16,4% | +19,2% | +23,5% | +8,9% | **+131,5%** (+18,2% · R\$ 23.148) |
+| **Pullback** | +10,2% | +70,5% | +24,7% | +9,6% | +29,0% | +24,0% | **+310,5%** (+32,4% · R\$ 41.049) |
+| **Rompe 200** | −4,1% | +23,6% | +27,6% | +11,5% | +40,2% | +5,6% | **+149,4%** (+19,9% · R\$ 24.944) |
+| **Bollinger** | +6,4% | +30,1% | +40,6% | +56,8% | +108,7% | +31,6% | **+738,4%** (+52,6% · R\$ 83.840) |
+| **Tendência** | −2,9% | +94,7% | +78,7% | +31,5% | +62,2% | +117,5% | **+1467,1%** (+72,8% · R\$ 156.710) |
+| **Onda** | −3,7% | +8,2% | +36,6% | +97,1% | +36,3% | +56,8% | **+499,8%** (+42,8% · R\$ 59.978) |
+| **Todos ÷** | −3,7% | +65,2% | +26,1% | +26,8% | +97,8% | +71,5% | **+762,6%** (+53,5% · R\$ 86.264) |
+| **Todos ⚠️** | −24,4% | +330,4% | +23,0% | +29,2% | +877,6% | +425,1% | **+26458,4%** (+203,2% · R\$ 2.655.843) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,4%** (+12,8% · R\$ 18.341) |
+| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +8,4% | **+65,4%** (+10,5% · R\$ 16.545) |
 | *Quem ganhou* | *Pullback* | *Todos ⚠️* | *GPS médias* | *⭐ 1ª · IFR + Pullback + Bollinger* | *Todos ⚠️* | *Todos ⚠️* | *Todos ⚠️* |
 
-\* ano parcial: os dados vão de 01/11/2021 a 30/11/2026.
+\* ano parcial: os dados vão de 01/11/2021 a 01/12/2026.
 
 > [!example]- Mês a mês arriscando 1% por operação (clique para abrir)
 > | Mês | ⭐ IFR + Pullback + Bollinger ÷ | Pullback + Bollinger ÷ | IFR + Pullback + Rompe 200 + Bollinger ÷ | Fibo 50% + IFR + Pullback + Bollinger ÷ | Fibo 50% + Pullback + Bollinger ÷ | CDI |
@@ -684,8 +685,9 @@ Os mesmos setups e carteiras, mas com o tamanho sugerido: cada operação usa os
 > | ago/2026 | +5,5% | +4,4% | +4,4% | +4,0% | +2,7% | +1,1% |
 > | set/2026 | +2,1% | +3,7% | +1,4% | +2,3% | +3,3% | +1,1% |
 > | out/2026 | +5,1% | −0,8% | +3,9% | +4,1% | −0,1% | +1,1% |
-> | nov/2026 | +1,4% | +4,2% | +1,1% | +1,1% | +2,7% | +0,9% |
-> | **Acumulado** | **+698,1%** | **+504,8%** | **+502,7%** | **+480,2%** | **+332,3%** | **+83,3%** |
+> | nov/2026 | +1,5% | +4,2% | +1,1% | +1,1% | +2,8% | +1,0% |
+> | dez/2026 | −0,7% | 0,0% | −0,5% | −0,5% | 0,0% | 0,0% |
+> | **Acumulado** | **+693,2%** | **+505,1%** | **+500,0%** | **+477,6%** | **+332,6%** | **+83,4%** |
 >
 > *As 5 melhores combinações com 1% dividido entre os setups de cada uma.*
 
@@ -696,15 +698,15 @@ Quanto colocar em cada operação da combinação recomendada (**IFR de Tendênc
 | Regra | Risco por operação | Ao ano | Pior queda (ordem real) | Queda típica (sorteio) | 1 vez em 20, pior que |
 |---|---|---|---|---|---|
 | Atual: 1 contrato por R\$ 10 mil (capital dividido) | 0,18% | +31% | −3% | −5% | −7% |
-| Risco fixo de 0,5% por operação | 0,50% | +74% | −8% | −12% | −18% |
-| **Risco fixo de 1% por operação ⭐ sugerido** | 1,00% | **+158%** | **−17%** | −22% | −32% |
-| Risco fixo de 2% por operação | 2,00% | +412% | −33% | −40% | −57% |
-| Kelly ¼ | 2,95% | +909% | −44% | −56% | −73% |
-| Kelly ½ | 5,89% | +2885% | −72% | −84% | −95% |
-| Kelly cheio | 11,79% | +1724% | −96% | −99% | −100% |
-| Larry Williams 2,5% | 1,66% | +301% | −30% | −36% | −51% |
-| Larry Williams 5% | 3,32% | +874% | −53% | −62% | −79% |
-| Larry Williams 10% | 6,65% | +2143% | −81% | −88% | −97% |
+| Risco fixo de 0,5% por operação | 0,50% | +73% | −8% | −12% | −18% |
+| **Risco fixo de 1% por operação ⭐ sugerido** | 1,00% | **+157%** | **−17%** | −22% | −33% |
+| Risco fixo de 2% por operação | 2,00% | +408% | −33% | −41% | −56% |
+| Kelly ¼ | 2,94% | +899% | −44% | −56% | −73% |
+| Kelly ½ | 5,89% | +2830% | −72% | −84% | −95% |
+| Kelly cheio | 11,78% | +1661% | −96% | −99% | −100% |
+| Larry Williams 2,5% | 1,66% | +298% | −30% | −36% | −52% |
+| Larry Williams 5% | 3,33% | +858% | −53% | −61% | −79% |
+| Larry Williams 10% | 6,65% | +2069% | −81% | −88% | −97% |
 
 *Capital no CDI, 15 pts de custo, sem imposto, contratos fracionários (com mais capital eles viram inteiros).*
 
@@ -732,25 +734,25 @@ Quanto colocar em cada operação da combinação recomendada (**IFR de Tendênc
 
 | Setup | Stop hoje · risco por contrato | R\$ 10.000 | R\$ 50.000 | R\$ 100.000 | R\$ 200.000 |
 |---|---|---|---|---|---|
-| ADX da Manhã | 270 pts · R\$ 57 | 1,8 | 8,8 | 17,6 | 35,1 |
-| Bandas de VWAP | 785 pts · R\$ 160 | 0,6 | 3,1 | 6,3 | 12,5 |
-| Donchian com Médias | 392 pts · R\$ 81 | 1,2 | 6,1 | 12,3 | 24,6 |
-| Explosão da Bollinger | 392 pts · R\$ 81 | 1,2 | 6,1 | 12,3 | 24,6 |
-| Extremos da Semana (virada de mão) | 785 pts · R\$ 160 | 0,6 | 3,1 | 6,3 | 12,5 |
-| Pullback no 50% do dia | 2.158 pts · R\$ 435 | 0,2 | 1,2 | 2,3 | 4,6 |
-| GPS de Médias | 392 pts · R\$ 81 | 1,2 | 6,1 | 12,3 | 24,6 |
-| IFR de Tendência ⭐ | 360 pts · R\$ 75 | 1,3 | 6,7 | 13,3 | 26,7 |
-| MACD na Tendência | 785 pts · R\$ 160 | 0,6 | 3,1 | 6,3 | 12,5 |
-| Pôr do Sol (17h45) | 588 pts · R\$ 121 | 0,8 | 4,1 | 8,3 | 16,6 |
-| Primeira Vela de 80 Minutos | 588 pts · R\$ 121 | 0,8 | 4,1 | 8,3 | 16,6 |
-| Primeira Vela de Quinta | 785 pts · R\$ 160 | 0,6 | 3,1 | 6,3 | 12,5 |
-| Pullback na Média ⭐ | 572 pts · R\$ 117 | 0,9 | 4,3 | 8,5 | 17,0 |
-| Rompimento da Média de 200 | 785 pts · R\$ 160 | 0,6 | 3,1 | 6,3 | 12,5 |
-| Rompimento da Bollinger ⭐ | 329 pts · R\$ 69 | 1,5 | 7,3 | 14,5 | 29,0 |
-| Tendência Forte do Dia | 572 pts · R\$ 117 | 0,9 | 4,3 | 8,5 | 17,0 |
-| Vai na Onda | 785 pts · R\$ 160 | 0,6 | 3,1 | 6,3 | 12,5 |
+| ADX da Manhã | 263 pts · R\$ 56 | 1,8 | 9,0 | 18,0 | 36,0 |
+| Bandas de VWAP | 766 pts · R\$ 156 | 0,6 | 3,2 | 6,4 | 12,8 |
+| Donchian com Médias | 383 pts · R\$ 80 | 1,3 | 6,3 | 12,6 | 25,1 |
+| Explosão da Bollinger | 383 pts · R\$ 80 | 1,3 | 6,3 | 12,6 | 25,1 |
+| Extremos da Semana (virada de mão) | 766 pts · R\$ 156 | 0,6 | 3,2 | 6,4 | 12,8 |
+| Pullback no 50% do dia | 2.107 pts · R\$ 424 | 0,2 | 1,2 | 2,4 | 4,7 |
+| GPS de Médias | 383 pts · R\$ 80 | 1,3 | 6,3 | 12,6 | 25,1 |
+| IFR de Tendência ⭐ | 350 pts · R\$ 73 | 1,4 | 6,8 | 13,7 | 27,4 |
+| MACD na Tendência | 766 pts · R\$ 156 | 0,6 | 3,2 | 6,4 | 12,8 |
+| Pôr do Sol (17h45) | 575 pts · R\$ 118 | 0,8 | 4,2 | 8,5 | 17,0 |
+| Primeira Vela de 80 Minutos | 574 pts · R\$ 118 | 0,8 | 4,2 | 8,5 | 17,0 |
+| Primeira Vela de Quinta | 766 pts · R\$ 156 | 0,6 | 3,2 | 6,4 | 12,8 |
+| Pullback na Média ⭐ | 558 pts · R\$ 115 | 0,9 | 4,4 | 8,7 | 17,4 |
+| Rompimento da Média de 200 | 766 pts · R\$ 156 | 0,6 | 3,2 | 6,4 | 12,8 |
+| Rompimento da Bollinger ⭐ | 322 pts · R\$ 67 | 1,5 | 7,4 | 14,9 | 29,7 |
+| Tendência Forte do Dia | 558 pts · R\$ 115 | 0,9 | 4,4 | 8,7 | 17,4 |
+| Vai na Onda | 766 pts · R\$ 156 | 0,6 | 3,2 | 6,4 | 12,8 |
 
-*Stops calculados com o ATR (3.812 pts) e o preço (179.780) de hoje — mudam todo dia. ⭐ = setups da combinação recomendada. Com risco de 0,5%, use a metade. Confira a margem de day trade da sua corretora para o número de contratos.*
+*Stops calculados com o ATR (3.723 pts) e o preço (175.060) de hoje — mudam todo dia. ⭐ = setups da combinação recomendada. Com risco de 0,5%, use a metade. Confira a margem de day trade da sua corretora para o número de contratos.*
 
 ## Como a carteira é montada
 

@@ -1,6 +1,6 @@
 ---
 title: 4 · Por que a carteira mais lisa rende mais
-date: 2026-11-30
+date: 2026-12-01
 description: "A ideia central do método, em um exemplo"
 tags: [entender]
 ---
@@ -17,8 +17,8 @@ Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma a
 
 | Carteira | Risco por operação para cair 40% | Virou | Por ano |
 |---|---|---|---|
-| donchian + ifr + macd + pullback + rompimento | **1,12%** | R\$ 35.427.926 | +216% |
-| gps + por + pullback + rompe + tendencia | **0,91%** | R\$ 12.437.384 | +158% |
+| donchian + ifr + macd + pullback + rompimento | **1,12%** | R\$ 35.168.107 | +216% |
+| gps + por + pullback + rompe + tendencia | **0,91%** | R\$ 12.518.024 | +158% |
 
 Mesma dor exata — as duas caem 40% — e a primeira termina com **2,8 vezes mais dinheiro**.
 
@@ -38,12 +38,12 @@ As seis melhores quando se compara a 1% fixo, e onde elas ficam quando todas sã
 
 | A 1% fixo | Carteira | Virou a 1% | Ordenando por 40% | Virou a 40% |
 |---|---|---|---|---|
-| 1º | donchian + ifr + macd + pullback + rompimento | R\$ 33.829.291 | 1º | R\$ 35.427.926 |
-| 2º | gps + ifr + macd + pullback + rompimento | R\$ 29.710.311 | 3º | R\$ 30.314.817 |
-| 3º | extremos + ifr + pullback + rompimento + tendencia | R\$ 29.402.561 | 2º | R\$ 33.227.180 |
-| 4º | donchian + por + pullback + rompimento + tendencia | R\$ 28.408.979 | 9º | R\$ 27.668.655 |
+| 1º | donchian + ifr + macd + pullback + rompimento | R\$ 33.569.471 | 1º | R\$ 35.168.107 |
+| 2º | gps + ifr + macd + pullback + rompimento | R\$ 29.443.411 | 3º | R\$ 30.054.998 |
+| 3º | extremos + ifr + pullback + rompimento + tendencia | R\$ 29.086.017 | 2º | R\$ 32.910.636 |
+| 4º | donchian + por + pullback + rompimento + tendencia | R\$ 28.569.579 | 7º | R\$ 27.829.255 |
 | 5º | donchian + pullback + rompimento + tendencia | R\$ 27.829.601 | 11º | R\$ 25.822.994 |
-| 6º | gps + ifr + pullback + rompe + tendencia | R\$ 27.475.275 | 18º | R\$ 20.479.850 |
+| 6º | gps + ifr + por + pullback + tendencia | R\$ 27.209.052 | 12º | R\$ 25.420.285 |
 
 5 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
 

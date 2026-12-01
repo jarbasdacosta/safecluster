@@ -1,6 +1,6 @@
 ---
 title: 6 · O método de escolha
-date: 2026-11-30
+date: 2026-12-01
 description: "A regra adotada, as outras testadas, e o que não funcionou"
 tags: [entender]
 ---
@@ -9,7 +9,7 @@ tags: [entender]
 > [!success] A regra
 > **Entre os 10% de combinações que mais renderam no período de treino, escolhe-se a que menos balançou.**
 >
-> Nem a que mais rendeu, nem a que menos balançou no geral: a mais lisa entre as boas. São 83 combinações no grupo de cima, de 831 que cabem no limite de perda — que por sua vez saíram de 4.928 combinações possíveis.
+> Nem a que mais rendeu, nem a que menos balançou no geral: a mais lisa entre as boas. São 83 combinações no grupo de cima, de 828 que cabem no limite de perda — que por sua vez saíram de 4.928 combinações possíveis.
 
 O resto desta página é a prova de que essa regra é melhor que as alternativas — e a medida de quanto dessa afirmação é sólida e quanto não é.
 
@@ -23,26 +23,26 @@ Entre as regras está o **sorteio**: escolher 20 ao acaso. É a régua. Uma regr
 ## O resultado das 11 regras
 | Regra | Quantas vezes o sorteio | Faixa de incerteza | Risco/op | Erro da promessa | Furaram 50% |
 |---|---|---|---|---|---|
-| **topo por retorno** | 2,70× | 1,90 a 3,07 | 1,13% | 1,22× | 8 de 20 |
-| no limite + maior retorno | 2,70× | 1,90 a 3,00 | 1,13% | 1,22× | 8 de 20 |
-| peneira 10 setups + grupo de cima + menor queda | 2,70× | 2,31 a 3,35 | 1,35% | 1,22× | 8 de 20 |
-| grupo de cima + mais rende no limite | 2,02× | 1,30 a 2,40 | 1,18% | 1,28× | 11 de 20 |
-| peneira 9 setups + grupo de cima + menor queda | 1,91× | 1,61 a 2,11 | 1,21% | 1,31× | 11 de 20 |
-| grupo de cima + menor cauda | 1,87× | 1,41 a 2,06 | 1,20% | 1,22× | 6 de 20 |
-| grupo de cima + menor queda | 1,65× | 1,35 a 2,16 | 1,30% | 1,27× | 12 de 20 |
-| peneira 12 setups + grupo de cima + menor queda | 1,65× | 1,33 a 2,30 | 1,30% | 1,27× | 12 de 20 |
-| *sorteio (a régua)* | 1,00× | 0,75 a 1,34 | 1,34% | 1,26× | 10 de 20 |
-| menor queda | 0,32× | 0,16 a 0,53 | 3,24% | 1,37× | 13 de 20 |
-| menor cauda | 0,21× | 0,14 a 1,17 | 3,56% | 1,19× | 9 de 20 |
+| peneira 10 setups + grupo de cima + menor queda | 2,50× | 2,14 a 3,10 | 1,35% | 1,22× | 8 de 20 |
+| **topo por retorno** | 2,49× | 1,76 a 2,85 | 1,13% | 1,22× | 8 de 20 |
+| no limite + maior retorno | 2,49× | 1,76 a 2,78 | 1,13% | 1,22× | 8 de 20 |
+| grupo de cima + mais rende no limite | 1,87× | 1,20 a 2,22 | 1,18% | 1,28× | 11 de 20 |
+| peneira 9 setups + grupo de cima + menor queda | 1,76× | 1,49 a 1,99 | 1,21% | 1,31× | 11 de 20 |
+| grupo de cima + menor cauda | 1,74× | 1,31 a 1,91 | 1,20% | 1,22× | 6 de 20 |
+| grupo de cima + menor queda | 1,53× | 1,24 a 2,01 | 1,30% | 1,27× | 12 de 20 |
+| peneira 12 setups + grupo de cima + menor queda | 1,53× | 1,22 a 2,14 | 1,30% | 1,27× | 12 de 20 |
+| *sorteio (a régua)* | 1,00× | 0,71 a 1,35 | 1,37% | 1,31× | 13 de 20 |
+| menor queda | 0,31× | 0,15 a 0,49 | 3,24% | 1,37× | 13 de 20 |
+| menor cauda | 0,20× | 0,13 a 1,13 | 3,56% | 1,19× | 9 de 20 |
 
 ## Escolher por um critério só — e por que isso falha
 
-### Escolher as que mais renderam: 2,70× o sorteio
+### Escolher as que mais renderam: 2,49× o sorteio
 **Foi a melhor desta rodada** — veja a ressalva abaixo. E a coluna do risco mostra o mecanismo: as carteiras que essa regra escolhe suportam 1,13% por operação antes de cair 40%, contra 1,13% das escolhidas pela regra adotada.
 
 Nesta rodada essa regra escolheu carteiras que suportam **mais** risco que as da regra adotada — o contrário do que costuma acontecer. Vale olhar a faixa de incerteza antes de tirar conclusão.
 
-### Escolher as que menos balançaram: 0,32× e 0,21× o sorteio
+### Escolher as que menos balançaram: 0,31× e 0,20× o sorteio
 **As duas perdem do sorteio.** Elas precisam de 3,24% e 3,56% por operação para chegar aos mesmos 40% — 3,2 vezes o risco da regra adotada.
 
 O motivo é desconfortável: **carteira que quase não cai é carteira que quase não faz nada.** A queda rasa delas não vem de qualidade, vem de inércia — por isso é preciso arriscar tanto mais para chegar na mesma dor, e mesmo assim o resultado não acompanha.
@@ -51,18 +51,18 @@ O motivo é desconfortável: **carteira que quase não cai é carteira que quase
 > Dos critérios isolados, 2 de 3 ficam abaixo do sorteio nesta rodada. **O que funciona é o meio**: delimitar as boas pelo retorno e, dentro delas, preferir a mais lisa.
 
 ## Quanto dessa conclusão é sólido
-A regra adotada deu **2,70× o sorteio**. Mas a faixa de incerteza desse número vai de **1,90 a 3,07** — e isso precisa ser dito com a mesma ênfase que o resultado.
+A regra adotada deu **2,49× o sorteio**. Mas a faixa de incerteza desse número vai de **1,76 a 2,85** — e isso precisa ser dito com a mesma ênfase que o resultado.
 
 Com 20 escolhas de resultados muito dispersos, não é possível afirmar com firmeza que *esta* regra rende exatamente *tantas* vezes o sorteio.
 
-> [!abstract] Então o que é sólido? Nesta rodada, menos do que o usual
-> **O padrão entre as regras é a evidência — e nesta rodada ele está fraco.**
+> [!abstract] Então o que é sólido?
+> **O padrão entre as regras, não o número de nenhuma delas.**
 >
-> As regras que combinam retorno com risco ficaram entre 2,02× e 2,70× o sorteio, e 2 das 3 regras de critério único ficaram abaixo do sorteio.
+> 3 regras diferentes que combinam retorno com uma medida de risco caem todas entre 1,74× e 2,49× o sorteio. E 2 das 3 regras que usam um critério só ficam **abaixo** do sorteio.
 >
-> Quando as regras combinadas se espalham muito, ou quando os critérios isolados não ficam claramente atrás, o que se mede deixa de separar método de acaso. **Trate o ranking desta rodada com mais reserva que o habitual** e compare com as rodadas anteriores antes de mudar de carteira.
+> Vários caminhos independentes chegando no mesmo lugar, e os extremos caindo longe, vale mais que a precisão de uma medida isolada. **O jeito de escolher importa; o tamanho exato da vantagem, não sabemos.**
 
-Entre as 3 regras que empatam em retorno, o desempate foi por **menor erro de calibração entre as indistinguíveis** — porque o limite de perda é um limite emocional, não uma preferência de rentabilidade. Entre duas regras que rendem igual, vale mais a que mente menos sobre o risco.
+Entre as 4 regras que empatam em retorno, o desempate foi por **menor erro de calibração entre as indistinguíveis** — porque o limite de perda é um limite emocional, não uma preferência de rentabilidade. Entre duas regras que rendem igual, vale mais a que mente menos sobre o risco.
 
 ## O que tentamos e não funcionou
 
@@ -76,7 +76,7 @@ Não funcionou: os cortes discordam entre si — a vencedora seria o corte sorte
 > Se você só visse as regras que funcionaram, não teria como saber quantas foram tentadas — e quanto mais regras se tenta, mais fácil uma delas parecer boa por acaso.
 
 ## O preço do método
-Nesta rodada a regra adotada **cumpriu a promessa de risco melhor que o sorteio**: erro de 1,22× contra 1,26×. Calibradas as duas para 40%, a regra entregou 49% e o sorteio 50%.
+Nesta rodada a regra adotada **cumpriu a promessa de risco melhor que o sorteio**: erro de 1,22× contra 1,31×. Calibradas as duas para 40%, a regra entregou 49% e o sorteio 53%.
 
 Não conte com isso. O efeito que costuma aparecer é o inverso — o que se escolhe por ser extremo tende a voltar para o meio, e o sorteio não escolhe extremo nenhum. Quando a regra fica à frente também no cumprimento, ela está levando as duas coisas, e levar as duas é o tipo de resultado que não se repete.
 
