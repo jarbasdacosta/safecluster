@@ -8,6 +8,9 @@ description: "A contagem de negócios do WIN no MT5 vale cerca de um terço do o
 
 *É o que o campo de volume que os setups leem entrega desde 23/10/2026. Medido em 01/12/2026 às 10h08 · 31 pregões, de 15/10 a 30/11/2026 · fonte: boletim `ConsolidatedTradesDerivatives` da B3, do acervo próprio.*
 
+> [!warning] Correção de 01/12/2026 às 10h45 — o elo que esta página afirmava estava errado
+> A primeira versão desta página, publicada às 10h18, dizia que os cinco setups que decidem por volume leem o campo quebrado. **Não leem.** O backtest lê os contratos, que é o campo oficial; quem lê o campo quebrado é o monitor ao vivo e o resumo da noite. A seção "O que isso muda para quem opera" abaixo já está corrigida, e o risco real — backtest e sinal ao vivo decidindo por grandezas diferentes — está descrito lá.
+
 > [!warning] O que está íntegro e o que não está
 > O **volume em contratos** do arquivo de minutos do WIN fecha com a B3 em **31 de 31** pregões. A **contagem de negócios** do mesmo arquivo fecha em **7 de 31** — nos outros 24 ela vale de 29% a 42% do dia.
 
@@ -38,15 +41,13 @@ Esta parte é leitura de risco, não recomendação, e quem opera é quem decide
 
 **Setup que decide por preço está sobre terreno oficial.** A barra diária do WIN reproduz o boletim da B3 campo por campo — abertura, máxima, mínima e fechamento — nos 31 pregões. Em 26/10, o dia da queda de 14,4%, os seis campos batem na unidade, volume incluído.
 
-**Setup que decide por volume não está corrompido, mas tem três dias suspeitos.** Cinco setups usam volume: dois exigem que ele esteja acima ou abaixo da média dele mesmo, dois calculam VWAP (que é uma razão) e um tem filtro opcional. Comparação com a própria média e razão são **invariantes a fator uniforme** — então, dentro do período atingido, esses filtros decidem exatamente o mesmo que decidiriam com o número certo. O problema está onde a escala pula de 3 para 9:
+**Setup que decide por volume: o backtest está sobre o campo oficial, o sinal ao vivo não.** Medido em 01/12/2026 às 10h42, lendo o código. O backtest lê a série pelo `ler()` do módulo `estudo_vdpm_vies`, cuja linha 53 **prefere os contratos** quando eles existem — o campo que fecha com a B3 em 31 de 31 pregões. Já o monitor ao vivo e o resumo da noite leem pelo `serie_win.py`, cujo volume vem da contagem de negócios, o campo que caiu a um terço. E o monitor entrega essa série ao mesmo motor de setups que o backtest usa, onde s07, s08 e s43 decidem pela média do volume.
 
-| Pregão | O que acontece na fronteira |
-|---|---|
-| 23/10/2026 | A média dos 10 períodos anteriores ainda carrega a escala antiga: o filtro de "volume acima da média" fica bloqueado e o de "volume abaixo da média" dispara sem motivo de mercado |
-| 26/11/2026 | Pregão íntegro isolado no meio do período atingido: o volume aparenta 3 vezes a vizinhança, e o filtro de "acima da média" dispara por artefato |
-| 27/11/2026 | A volta para a escala atingida, com o espelho do mesmo problema |
+Então o risco não é backtest contaminado — é **backtest e sinal ao vivo decidindo por grandezas diferentes**. E a diferença não se cancela por escala: contratos por negócio variam de barra para barra, com a razão entre o percentil 90 e o 10 em 1,3 a 1,5. Uma barra acima da média em contratos pode estar abaixo da média em negócios, e aí o sinal que aparece na tela não é o que o histórico testou.
 
-**O que não fazer:** tratar sinal de volume no WIN nesses três pregões como informação de mercado; e calibrar qualquer limiar **absoluto** de volume com série que atravesse 23/10, porque de um lado da data o número vale três vezes o do outro. Limiar **relativo** — média, percentil, razão — atravessa sem problema.
+**O que não fazer:** tratar divergência entre o sinal ao vivo e o setup testado como erro de execução, enquanto os dois lados não lerem o mesmo campo; e calibrar limiar **absoluto** de volume com série que atravesse 23/10/2026, porque de um lado da data o número vale três vezes o do outro.
+
+**O conserto, que depende de janela sem pregão:** o `serie_win.py` aplicar a mesma regra do `ler()` — preferir os contratos —, para os dois lados lerem o mesmo campo. É uma linha, e é exatamente a casa única que o `serie_win` existe para ser. Mexer nisso durante o pregão mudaria o comportamento do monitor ao vivo, então fica para depois das 18h.
 
 ## O que isso desbloqueia
 
