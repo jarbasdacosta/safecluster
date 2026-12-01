@@ -47,7 +47,15 @@ Então o risco não é backtest contaminado — é **backtest e sinal ao vivo de
 
 **O que não fazer:** tratar divergência entre o sinal ao vivo e o setup testado como erro de execução, enquanto os dois lados não lerem o mesmo campo; e calibrar limiar **absoluto** de volume com série que atravesse 23/10/2026, porque de um lado da data o número vale três vezes o do outro.
 
-**O conserto, que depende de janela sem pregão:** o `serie_win.py` aplicar a mesma regra do `ler()` — preferir os contratos —, para os dois lados lerem o mesmo campo. É uma linha, e é exatamente a casa única que o `serie_win` existe para ser. Mexer nisso durante o pregão mudaria o comportamento do monitor ao vivo, então fica para depois das 18h.
+**O conserto foi escrito em 01/12/2026 e ainda não está instalado — e não era "uma linha", como esta página dizia às 10h45.** Medir a cadeia mostrou por quê: o feed ao vivo **não tem** coluna de contratos. O cabeçalho de `WIN$N_M15.csv` é `datetime,open,high,low,close,tick_volume` e nada mais. O serviço do MT5 colhe os contratos no mesmo `CopyRates` do envio ao vivo e os descarta ao montar o JSON, enquanto o envio do histórico sempre mandou as duas colunas. São três peças, e a ordem entre elas não é detalhe:
+
+1. **o receptor** passa a aceitar barra de 6 ou 7 campos e grava os contratos no fim do arquivo — feito às 13h05;
+2. **o serviço do MT5** passa a enviá-los: `SinalB3_Feed_Service_v1.21`, escrito às 13h09 e **ainda não instalado na VM**;
+3. **o `serie_win.py`** prefere os contratos, com regra mais estreita que a do `ler()` — a coluna tem de estar **completa** no trecho emendado, senão a série misturaria as duas grandezas, que é a própria doença. Feito às 13h07.
+
+Invertida, a ordem derruba o feed: o receptor em memória ainda desempacota seis campos, e sete o fariam estourar a cada envio.
+
+**O que o sinal ao vivo mede hoje, 01/12/2026 às 13h26: ainda o número de negócios.** O código já prefere contratos, mas a coluna não existe no arquivo do feed enquanto o serviço v1.21 não subir na VM — e, sem a coluna completa, o `serie_win` fica em negócios em vez de misturar grandeza. Esta página é atualizada quando a troca estiver em produção.
 
 ## O que isso desbloqueia
 
@@ -55,7 +63,13 @@ A página [O fechamento do WIN](/auditoria/fechamento-do-win) registra que quatr
 
 A diferença está explicada, e não tem relação com leilão: é o campo de negócios que caiu a um terço em todo o acervo, a partir de 23/10. O que a reconstrução usa — contratos — **decompõe** nesses quatro dias, com 99,8% a 99,9% já no arquivo e o resíduo cabendo no minuto que falta. E o fechamento oficial dos quatro dias está no boletim: 178.360, 178.400, 173.300 e 171.050 pontos, contra erros de −95, −140, +25 e +95 pontos na última vela do arquivo.
 
-O reparo mexe no arquivo que o exportador reescreve às 20h01, então fica para depois do fechamento. A pendência está registrada na fila de trabalho, com a decisão que cabe a quem opera: apontar o volume da série para os contratos dá campo oficial e conferível, mas muda cinco anos de histórico de teste e muda o significado do filtro, que passa a ser contratos em vez de negócios.
+O reparo mexe no arquivo que o exportador reescreve às 20h01, então fica para depois do fechamento. A pendência está registrada na fila de trabalho.
+
+**A decisão que cabia a quem opera foi tomada em 01/12/2026 às 12h46: alinhar para contratos**, que é a grandeza em que o backtest aprovou os setups.
+
+E esta página precisa corrigir o que afirmava aqui às 10h18: apontar o volume da série para os contratos **não** muda cinco anos de histórico de teste, porque o backtest já lê contratos — é o `ler()` quem decide, e ele prefere a coluna oficial desde sempre. O que muda é só o sinal ao vivo, que passa a medir a mesma grandeza que o histórico mediu.
+
+**O tamanho da mudança, medido em 01/12/2026 às 11h27:** em candles de 15 minutos, que é o tempo gráfico dos três setups que usam volume, o veredito do filtro — barra acima ou abaixo da média do volume — difere entre os dois campos em **1.807 de 47.565 barras (3,80%)** com média de 10 períodos. No trecho a partir de 23/10/2026, onde a contagem de negócios vale um terço, são **4,53%** — quase o mesmo. Os dois números juntos dizem que o desacordo **não** vem da quebra do campo: vem de negócio e contrato serem grandezas diferentes, e de o filtro ser invariante a escala.
 
 ## Como conferir
 
