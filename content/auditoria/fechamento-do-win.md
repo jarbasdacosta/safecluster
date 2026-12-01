@@ -12,6 +12,9 @@ Eram **15**. Até as 17h11 de hoje, o fechamento do WIN que vem do arquivo hist�
 
 A causa é estreita e tem nome: **o leilão de fechamento**.
 
+> [!info] Atualização de 01/12/2026 às 10h20 — a falta de fonte dos quatro pregões caiu
+> O reparo de 26, 27, 28 e 29/10/2026 foi recusado porque a contagem de negócios do dia era cerca de três vezes a soma dos minutos, e reconstruir sem explicar essa diferença seria indefensável. A diferença está explicada, e não tem relação com leilão: é o campo de contagem de negócios do MT5, que caiu a cerca de um terço em todo o acervo a partir de 23/10/2026. O que a reconstrução usa — contratos — decompõe nesses quatro dias, com 99,8% a 99,9% já no arquivo, e o resíduo cabe no minuto que falta. O fechamento oficial dos quatro está no boletim da B3: 178.360, 178.400, 173.300 e 171.050 pontos. Os números e o que isso muda para quem opera estão em [O volume do WIN](/auditoria/volume-do-win).
+
 ## O que estava errado
 
 O sistema guarda o WIN em dois lugares, e os dois são o mesmo símbolo `WIN$N` — não são contratos diferentes. O ajuste de rolagem não tem nada a ver: no pregão que originou a investigação, 24/11/2026, o fator de ajuste é exatamente `1,0000000000` ao longo de todo o dia.
