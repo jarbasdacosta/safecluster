@@ -1,6 +1,6 @@
 ---
 title: 1 · O problema
-date: 2026-12-01
+date: 2026-12-02
 description: "O que incomoda em operar um setup sozinho"
 tags: [entender]
 ---
@@ -14,15 +14,15 @@ Vamos supor que você encontrou um que funciona. Ele ganha dinheiro ao longo de 
 
 | Setup | Virou | Por ano |
 |---|---|---|
-| [Donchian com Médias](../setups/donchian-com-medias) | R\$ 1.207.986 | +63% |
+| [Donchian com Médias](../setups/donchian-com-medias) | R\$ 1.195.556 | +63% |
 | [Pullback no 50% do dia](../setups/fibo-50-do-dia) | R\$ 116.895 | +3% |
 
 Mas esse número sozinho não responde à pergunta que importa. **Rendeu mais do que não fazer nada?** Com o mesmo dinheiro, no mesmo período:
 
 | Onde o dinheiro estava | Virou | Por ano | Pior queda |
 |---|---|---|---|
-| [Donchian com Médias](../setups/donchian-com-medias), arriscando 1% por operação | R\$ 1.207.986 | +63% | -26% |
-| CDI (sem operar nada) | R\$ 183.036 | +13% | praticamente nenhuma |
+| [Donchian com Médias](../setups/donchian-com-medias), arriscando 1% por operação | R\$ 1.195.556 | +63% | -26% |
+| CDI (sem operar nada) | R\$ 183.222 | +13% | praticamente nenhuma |
 | Ibovespa comprado e parado (BOVA11) | R\$ 197.252 | +14% | -21% |
 
 O **CDI** é o que o dinheiro rende parado na renda fixa, sem nenhum risco e sem nenhum trabalho. É a régua mínima: uma estratégia que rende menos que ele não vale o esforço, por mais bonitos que sejam os percentuais de acerto. O que o operar bem paga, aqui, é a diferença entre as duas primeiras linhas — e ela é grande.
@@ -30,7 +30,7 @@ O **CDI** é o que o dinheiro rende parado na renda fixa, sem nenhum risco e sem
 O **índice comprado e parado** é a alternativa de quem aceita risco mas não quer operar. Repare na coluna da direita: ele também cai, e cai 21%. Risco não é algo que só o day trade tem.
 
 > [!note] Retorno e rentabilidade não são a mesma coisa
-> **Retorno** é quanto você ganhou: R\$ 1.107.986 de lucro.
+> **Retorno** é quanto você ganhou: R\$ 1.095.556 de lucro.
 >
 > **Rentabilidade** é esse ganho em relação ao que você tinha e ao tempo que levou: +63% por ano. É ela que permite comparar duas coisas de tamanhos e durações diferentes — ganhar mil reais em um mês com cem reais é melhor do que ganhar mil reais em dez anos com um milhão.
 >
@@ -41,7 +41,7 @@ O **[pior queda](glossario#pior-queda)** — em inglês *drawdown*. Não é quan
 
 Suponha que a conta subiu de R\$ 100.000 para R\$ 180.000 e depois voltou para R\$ 120.000. Você está R\$ 20.000 acima do que começou — mas devolveu R\$ 60.000 de um dinheiro que já era seu. A pior queda aí foi de 33%. **É esse número que faz as pessoas desistirem**, porque o ponto mais alto você já considerava conquistado.
 
-Nos nossos 17 setups, operando um sozinho a 1% por operação:
+Nos nossos 18 setups, operando um sozinho a 1% por operação:
 
 |  |  |
 |---|---|

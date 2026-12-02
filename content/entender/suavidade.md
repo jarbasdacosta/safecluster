@@ -1,6 +1,6 @@
 ---
 title: 4 · Por que a carteira mais lisa rende mais
-date: 2026-12-01
+date: 2026-12-02
 description: "A ideia central do método, em um exemplo"
 tags: [entender]
 ---
@@ -17,12 +17,12 @@ Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma a
 
 | Carteira | Risco por operação para cair 40% | Virou | Por ano |
 |---|---|---|---|
-| donchian + ifr + macd + pullback + rompimento | **1,12%** | R\$ 35.168.107 | +216% |
-| gps + por + pullback + rompe + tendencia | **0,91%** | R\$ 12.518.024 | +158% |
+| ifr + pullback + reversao + rompimento + tendencia | **1,24%** | R\$ 33.298.427 | +212% |
+| gps + por + pullback + reversao + rompimento | **1,63%** | R\$ 18.652.304 | +179% |
 
-Mesma dor exata — as duas caem 40% — e a primeira termina com **2,8 vezes mais dinheiro**.
+Mesma dor exata — as duas caem 40% — e a primeira termina com **1,8 vezes mais dinheiro**.
 
-A explicação está na coluna do meio: a primeira **suporta 1,2 vezes mais risco por operação** antes de chegar na mesma queda. Ela é mais lisa, e ser mais lisa é uma licença para apostar mais alto.
+Nesta rodada as duas suportam risco parecido (1,24% e 1,63%), então a diferença de resultado vem mais da qualidade das operações que da suavidade. O mecanismo descrito abaixo continua valendo, mas neste conjunto de carteiras ele está menos visível.
 
 > [!note] Por que uma suporta mais que a outra
 > Porque a pior queda não vem do tamanho da aposta sozinho — vem do tamanho da aposta **multiplicado pelo quanto a carteira tropeça**. Uma carteira cujos erros vêm espalhados pode apostar alto e ainda assim nunca acumular uma sequência funda. Uma cujos erros vêm agrupados chega na mesma queda apostando muito menos.
@@ -38,19 +38,19 @@ As seis melhores quando se compara a 1% fixo, e onde elas ficam quando todas sã
 
 | A 1% fixo | Carteira | Virou a 1% | Ordenando por 40% | Virou a 40% |
 |---|---|---|---|---|
-| 1º | donchian + ifr + macd + pullback + rompimento | R\$ 33.569.471 | 1º | R\$ 35.168.107 |
-| 2º | gps + ifr + macd + pullback + rompimento | R\$ 29.443.411 | 3º | R\$ 30.054.998 |
-| 3º | extremos + ifr + pullback + rompimento + tendencia | R\$ 29.086.017 | 2º | R\$ 32.910.636 |
-| 4º | donchian + por + pullback + rompimento + tendencia | R\$ 28.569.579 | 7º | R\$ 27.829.255 |
-| 5º | donchian + pullback + rompimento + tendencia | R\$ 27.829.601 | 11º | R\$ 25.822.994 |
-| 6º | gps + ifr + por + pullback + tendencia | R\$ 27.209.052 | 12º | R\$ 25.420.285 |
+| 1º | ifr + pullback + reversao + rompimento + tendencia | R\$ 31.730.675 | 1º | R\$ 33.298.427 |
+| 2º | ifr + reversao + rompe + rompimento + tendencia | R\$ 28.131.438 | 4º | R\$ 29.380.509 |
+| 3º | fibo + ifr + reversao + rompimento + tendencia | R\$ 28.061.675 | 2º | R\$ 29.952.167 |
+| 4º | ifr + reversao + rompimento + tendencia | R\$ 27.407.374 | 3º | R\$ 29.934.834 |
+| 5º | ifr + macd + por + reversao + tendencia | R\$ 26.636.224 | 5º | R\$ 28.788.937 |
+| 6º | macd + pullback + reversao + rompimento + tendencia | R\$ 26.266.805 | 6º | R\$ 27.643.919 |
 
-5 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
+3 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
 
 ## Como você usa isso na prática
 Cada carteira do [ranking](o-ranking) traz a linha **no limite**: o risco por operação que põe aquela carteira na sua tolerância de 40%, e quanto ela rende assim. Em vez de escolher 1% ou 2% no escuro e descobrir depois quanto dói, você parte da dor que aceita e lê o risco que corresponde.
 
-Com um aviso importante, que a etapa [10 · O que pode dar errado](limites) detalha: esse número foi calibrado no passado, e o passado foi mais gentil que o futuro. Calibrar para 40% entregou 49% quando testado de verdade — então **calibra-se para 33% para viver 40%**.
+Com um aviso importante, que a etapa [10 · O que pode dar errado](limites) detalha: esse número foi calibrado no passado, e o passado foi mais gentil que o futuro. Calibrar para 40% entregou 48% quando testado de verdade — então **calibra-se para 33% para viver 40%**.
 
 ---
 

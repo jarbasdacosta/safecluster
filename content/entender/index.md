@@ -1,6 +1,6 @@
 ---
 title: Entender o método
-date: 2026-12-01
+date: 2026-12-02
 description: "Do problema à carteira escolhida, uma etapa por vez"
 tags: [entender]
 ---
@@ -24,7 +24,7 @@ Abaixo está o raciocínio completo: **por que juntar setups, como escolher quai
 | Etapa | O que ela responde |
 |---|---|
 | [1 · O problema](o-problema) | O que incomoda em operar um setup sozinho |
-| [2 · Os setups, um por um](os-setups) | Os 17 setups testados, as regras de cada um e a ficha completa |
+| [2 · Os setups, um por um](os-setups) | Os 18 setups testados, as regras de cada um e a ficha completa |
 | [3 · Por que combinar](por-que-combinar) | O que se ganha juntando — e não é retorno |
 | [4 · Por que a carteira mais lisa rende mais](suavidade) | A ideia central: suavidade vira dinheiro |
 | [5 · O que o passado consegue prever](o-que-o-passado-preve) | O que se repete do passado para o futuro e o que não |
@@ -39,17 +39,17 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 ## O que está em jogo
 |  |  |
 |---|---|
-| Período estudado | 26/10/2021 a 01/12/2026 (5,1 anos, 1.266 dias de bolsa) |
-| Setups testados | 17 — 15 entram nas combinações |
-| Combinações avaliadas | 4.928 (de 2 a 5 setups cada) — 828 cabem no limite de perda |
+| Período estudado | 26/10/2021 a 02/12/2026 (5,1 anos, 1.267 dias de bolsa) |
+| Setups testados | 18 — 16 entram nas combinações |
+| Combinações avaliadas | 6.868 (de 2 a 5 setups cada) — 1.625 cabem no limite de perda |
 | Capital de partida | R\$ 100.000 |
 | Custo por operação | 15 pontos, já descontados de todo resultado |
 | Alvo de calibração da queda | 40% do patrimônio (50% no extremo) |
-| Queda esperada operando à frente | **49%** — o alvo vezes a degradação medida (1,22×) |
+| Queda esperada operando à frente | **48%** — o alvo vezes a degradação medida (1,20×) |
 
 > [!warning] O alvo de queda não é uma promessa
 > 40% é o número para o qual o risco de cada carteira é calibrado **usando o passado**. Quando esse mesmo procedimento é testado de verdade — calibrar só com os dados antigos e aplicar adiante — a queda que vem é maior.
 >
 > Por isso as duas linhas acima são diferentes, e é a segunda que vale para quem vai operar. A [etapa 10](entender/limites) mostra a medição.
 
-*Gerado em 01/12/2026 20:25 a partir dos dados de 01/12/2026.*
+*Gerado em 02/12/2026 17:21 a partir dos dados de 02/12/2026.*

@@ -1,6 +1,6 @@
 ---
 title: 3 · Por que combinar
-date: 2026-12-01
+date: 2026-12-02
 description: "O que se ganha juntando setups — e não é retorno"
 tags: [entender]
 ---
@@ -22,7 +22,7 @@ Nos nossos dados, a 1% por operação:
 |---|---|
 | Setup sozinho, o que cai mais | -37% |
 | Setup sozinho, o do meio da lista | -18% |
-| Carteira de vários setups, a do meio das 20 escolhidas | -37% |
+| Carteira de vários setups, a do meio das 20 escolhidas | -33% |
 
 > [!note] Isso tem nome, e o nome não importa muito
 > O efeito se chama **diversificação**, e a palavra costuma vir junto com a promessa de que ela reduz risco de graça. Não é de graça e não é mágica: ela funciona na medida em que os setups são diferentes entre si de verdade.
@@ -35,7 +35,7 @@ Vale ser explícito, porque é contraintuitivo: o melhor setup sozinho (Donchian
 O que a combinação compra é **suavidade**. E a etapa seguinte mostra por que suavidade, no fim, vira mais dinheiro do que retorno bruto — o que faz toda a diferença e é a ideia menos óbvia deste site.
 
 ## Quantos setups juntar
-Testamos combinações de 2 a 5 setups — 4.928 no total. Mais do que isso tem dois problemas: cada setup novo acrescenta menos suavidade que o anterior (os períodos ruins começam a se sobrepor), e na prática você precisa acompanhar todos eles todos os dias.
+Testamos combinações de 2 a 5 setups — 6.868 no total. Mais do que isso tem dois problemas: cada setup novo acrescenta menos suavidade que o anterior (os períodos ruins começam a se sobrepor), e na prática você precisa acompanhar todos eles todos os dias.
 
 | Setups na carteira | Quantas entre as escolhidas |
 |---|---|

@@ -1,6 +1,6 @@
 ---
 title: Setups testados
-date: 2026-12-01
+date: 2026-12-02
 tags: [setup]
 ---
 
@@ -16,6 +16,7 @@ tags: [setup]
 
 | Setup | Resultado | R por operação: treino → teste | Acaso (p no teste) | Vizinhança | Testado em |
 |---|---|---|---|---|---|
+| [**Reversão com as Duas Médias**](reversao-duas-medias) · [vídeo](https://youtu.be/yRx4xexriLY) | ✅ aprovado | +0,95 → +0,90 | 0,000 | 16/16 | 02/12/2026 |
 | [**Rompimento da Bollinger**](rompimento-da-bollinger) · [vídeo](https://youtu.be/2l5k3OyC7eQ) | ✅ aprovado | +0,43 → +0,85 | 0,000 | 16/16 | 28/11/2026 |
 | [**IFR de Tendência**](ifr-de-tendencia) · [vídeo](https://youtu.be/sswleA6JTvY) | ✅ aprovado | +0,25 → +0,30 | 0,000 | 9/9 | 28/11/2026 |
 | [**GPS de Médias**](gps-de-medias) · [vídeo](https://youtu.be/g0FJNSNubW8) | ✅ aprovado | +0,25 → +0,19 | 0,003 | 9/12 | 28/11/2026 |

@@ -1,12 +1,12 @@
 ---
 title: "Auditoria dos dados"
-date: 2026-12-01
+date: 2026-12-02
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ⚠ 7 ponto(s) de atenção
+# ⚠ 4 ponto(s) de atenção
 
-*Medido em 01/12/2026 às 20:25 · último pregão no acervo: 01/12/2026*
+*Medido em 02/12/2026 às 17:22 · último pregão no acervo: 01/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -20,10 +20,10 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 563 | 565 | 09:03 ⚠ | 18:31 | 1 min | **não** ⚠ |
-| WDOSN | 534 ⚠ | 570 | 09:00 | 18:29 | 4 min ⚠ | **não** ⚠ |
-| DI1SN | 533 | 532 | 09:00 | 17:59 | 3 min | **não** ⚠ |
-| IBOV | 494 | 492 | 10:01 | 18:19 | 1 min | **não** ⚠ |
+| WINSN | 563 | 565 | 09:03 ⚠ | 18:31 | 1 min | sim |
+| WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | sim |
+| DI1SN | 533 | 532 | 09:00 | 17:59 | 3 min | sim |
+| IBOV | 494 | 492 | 10:01 | 18:19 | 1 min | sim |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
@@ -33,9 +33,7 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 ### O que não está certo
 
-- WDOSN: 534 candles em 2026.11.30, mediana dos últimos 10 pregões é 570 — faltam 36
-- WDOSN: vão de 4 min dentro do pregão de 2026.11.30 (16:30 -> 16:34)
-- WDOSN: D1 de 2026.11.30 não bate com os M1 — D1 5560/5570/5520/5550 contra M1 5560/5609/5520/5608
+- BBDC4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.11.30) — conferir QUAL DOS DOIS lados esta errado antes de mexer
 - CPLE3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.11.30) — CAUSA: ajuste PARCIAL, o trecho ANTES das 18:00 esta multiplicado por 0.9855 e o resto do dia nao
 - ITSA4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.11.30) — conferir QUAL DOS DOIS lados esta errado antes de mexer
 - ITUB4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.11.30) — conferir QUAL DOS DOIS lados esta errado antes de mexer
@@ -56,14 +54,14 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | AXIA3 | B3 | 31 | 6 | 0 | 2026.11.30: bate |
 | B3SA3 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
 | BBAS3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
-| BBDC4 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
+| BBDC4 | B3 | 30 | 21 | 9 | 2026.11.30: **DIVERGE** — abertura -0.02, maxima -0.02, minima -0.02 |
 | BPAC11 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
 | CPLE3 | B3 | 30 | 17 | 13 | 2026.11.30: **DIVERGE** — abertura -0.24, maxima -0.02, minima -0.24 |
 | EMBJ3 | B3 | 31 | 6 | 0 | 2026.11.30: bate |
 | ENEV3 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
 | EQTL3 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
 | GGBR4 | B3 | 30 | 5 | 12 | 2026.11.30: bate |
-| IBOV | MT5 · IBOV | 126 | 3 | 0 | 2026.11.30: bate |
+| IBOV | MT5 · IBOV | 127 | 3 | 0 | 2026.12.01: bate |
 | ITSA4 | B3 | 30 | 30 | 0 | 2026.11.30: **DIVERGE** — abertura -0.02, minima -0.02 |
 | ITUB4 | B3 | 30 | 30 | 0 | 2026.11.30: **DIVERGE** — abertura -0.01, minima -0.01 |
 | PETR3 | B3 | 30 | 4 | 0 | 2026.11.30: bate |
@@ -79,7 +77,7 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | VBBR3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
 | VIVT3 | B3 | 30 | 0 | 1 | 2026.11.30: bate |
 | WEGE3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
-| WIN$N | MT5 · WINSN | 95 | 1 | 0 | 2026.11.30: bate |
+| WIN$N | MT5 · WINSN | 96 | 1 | 0 | 2026.12.01: bate |
 
 Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondamento — aconteceu em 04, 05 e 06/11/2026 e em mais nenhum dos 125 pregões comparáveis. No WIN, onde o tick vale 5 pontos, qualquer diferença conta.
 
@@ -96,15 +94,17 @@ Medido em **01/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **87 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 01/12/2026 às 20:25.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 02/12/2026 às 17:22.
 
-**Mudança em pregão anterior é o alarme desta página:** o site vai publicar hoje um número diferente do que publicou antes, e quem leu antes leu outra coisa.
+### 7 variantes entraram na conferência nesta rodada
 
-### Série do WDOSN, pregão de 2026.11.30
+Elas **não** são número publicado que mudou: já estavam no site e só não eram conferidas, porque a varredura olhava apenas a variante principal de cada setup. A partir desta rodada, alteração em qualquer uma delas aparece nesta página.
 
-- Candles: **533 → 534**
-- Abertura do dia: **5.560 → 5.560**
-- Máxima: 5.570 → 5.609 · Mínima: **5.520 → 5.520** · Fechamento: 5.550,5 → 5.607,5
+| Setup | Variantes que entraram | Operações no histórico |
+|---|---|---|
+| reversao-duas-medias | principal, #1, #2, #3, #4, #5, #6 | 1.908 |
+
+Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
 ## Conta real × sinal
 
@@ -153,6 +153,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 01/12/2026 20:25 | 2026.12.01 | 6 | 1 |
 | 30/11/2026 20:25 | 2026.11.30 | 2 | 3 |
 | 30/11/2026 16:57 | 2026.11.27 | 0 | 0 |
 | 30/11/2026 10:43 | 2026.11.27 | 0 | 0 |
@@ -172,7 +173,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 27/11/2026 13:09 | 2026.11.26 | 1 | 0 |
 | 27/11/2026 12:24 | 2026.11.26 | 1 | 5 |
 | 27/11/2026 12:19 | 2026.11.26 | 1 | 5 |
-| 27/11/2026 12:13 | 2026.11.26 | 1 | 0 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
