@@ -8,7 +8,7 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · velas das 10h00 às 11h00 e das 14h00 às 16h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "só precisei de 1 indicador no mini índice"](https://youtu.be/sswleA6JTvY) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 17:17 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "só precisei de 1 indicador no mini índice"](https://youtu.be/sswleA6JTvY) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 20:33 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 651.211** arriscando **1% do capital** por operação (+44% ao ano · pior queda −12% · cauda −24%)
@@ -39,11 +39,11 @@ tags: [setup, win]
 | **2. Vela a favor** | a vela é **positiva** (fecha acima da abertura) | a vela é **negativa** (fecha abaixo da abertura) |
 | **3. IFR(14)** | o IFR está **acima de 70** | o IFR está **abaixo de 30** |
 | **Entrada** | compra **a mercado** na abertura da vela seguinte | vende a mercado na abertura da vela seguinte |
-| **Stop** | **0,20%** abaixo da entrada (≈ 350 pts hoje) | 0,20% acima da entrada |
-| **Alvo** | **1%** acima da entrada (≈ 1.748 pts hoje) | 1% abaixo da entrada |
+| **Stop** | **0,20%** abaixo da entrada (≈ 347 pts hoje) | 0,20% acima da entrada |
+| **Alvo** | **1%** acima da entrada (≈ 1.736 pts hoje) | 1% abaixo da entrada |
 | **Fim do dia** | se não bateu stop nem alvo, zera às 18h20 | igual |
 
-- **Versão principal (escolhida só pelo treino): manhã + tarde** — stop 0,20% · alvo 1,00% do preço; hoje ≈ 350 pts de stop e 1.748 pts de alvo.
+- **Versão principal (escolhida só pelo treino): manhã + tarde** — stop 0,20% · alvo 1,00% do preço; hoje ≈ 347 pts de stop e 1.736 pts de alvo.
 - **IFR (Índice de Força Relativa)** mede se as últimas 14 velas subiram muito mais do que caíram (acima de 70) ou caíram muito mais do que subiram (abaixo de 30). Aqui ele é usado a favor da força, não para vender "caro" ou comprar "barato".
 - **Sem nenhuma outra condição:** o tamanho da vela e as sombras não importam.
 - **Uma operação de cada vez.**
@@ -166,7 +166,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **risco 1%** | **R\$ 122.112** · +64,4% | −11,2% | 26,9% · 1,53 | 66% · 65% | −6,4% · +24,8% |
 | **pura** | **R\$ 30.795** · +25,0% | −8,5% | 15,5% · 0,74 | 50% · 53% | −4,7% · +13,3% |
 | **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
-| **Ibovespa** | **R\$ 16.490** · +10,4% | −21,5% | 18,8% · −0,02 | 55% · — | −11,5% · +12,6% |
+| **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/ifr-de-tendencia_queda.png)
 
@@ -180,7 +180,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **ATR 0,12 / 0,58** | −0,3% | +51,8% | +22,1% | +27,1% | +39,9% | +48,2% | **+386,7%** (+36,9% · R\$ 48.673) |
 | **risco 1%** | −9,3% | +108,3% | +45,0% | +48,1% | +88,9% | +59,4% | **+1121,1%** (+64,4% · R\$ 122.112) |
 | **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
-| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +8,0% | **+64,9%** (+10,4% · R\$ 16.490) |
+| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *CDI* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* |
 
 \* ano parcial: os dados vão de 01/11/2021 a 02/12/2026.
@@ -251,8 +251,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | −0,6% | −1,1% | +1,1% | +5,0% |
 > | out/2026 | +14,1% | +17,6% | +1,1% | −9,9% |
 > | nov/2026 | −2,4% | −3,8% | +1,0% | +6,2% |
-> | dez/2026 | −1,4% | −1,9% | +0,1% | −2,4% |
-> | **Acumulado** | **+464,8%** | **+1121,1%** | **+83,5%** | **+64,9%** |
+> | dez/2026 | −1,4% | −1,9% | +0,1% | −3,2% |
+> | **Acumulado** | **+464,8%** | **+1121,1%** | **+83,5%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 

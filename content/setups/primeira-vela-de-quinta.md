@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · dia escolhido pelo autor · Mini índice (WIN) · gráfico de 15 minutos · só a primeira vela do dia
 
-🎬 **Vídeo de origem:** [Arthur 777 – "descobri um padrão bizarro no mini índice"](https://youtu.be/5pmW0UMnXwE) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 17:17 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "descobri um padrão bizarro no mini índice"](https://youtu.be/5pmW0UMnXwE) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 20:33 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 125.274** arriscando **1% do capital** por operação (+5% ao ano · pior queda −6% · cauda −7%)
@@ -202,7 +202,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **risco 1%** | **R\$ 23.159** · +18,1% | −2,6% | 4,5% · 1,06 | 47% · 50% | −1,0% · +3,9% |
 | **pura** | **R\$ 11.720** · +3,2% | −8,0% | 4,2% · −2,08 | 21% · 42% | −3,1% · +2,4% |
 | **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
-| **Ibovespa** | **R\$ 16.490** · +10,4% | −21,5% | 18,8% · −0,02 | 55% · — | −11,5% · +12,6% |
+| **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/primeira-vela-de-quinta_queda.png)
 
@@ -218,7 +218,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **todos os dias, entrada a mercado** | +5,7% | −0,6% | +33,5% | +2,5% | +22,5% | +31,0% | **+130,5%** (+18,0% · R\$ 23.051) |
 | **risco 1%** | +4,2% | +19,1% | +16,4% | +19,2% | +23,5% | +9,0% | **+131,6%** (+18,1% · R\$ 23.159) |
 | **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
-| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +8,0% | **+64,9%** (+10,4% · R\$ 16.490) |
+| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *todos os dias, entrada a mercado* | *só quinta, entrada a mercado (vídeo)* | *todos os dias, entrada a mercado* | *só quinta, entrada a mercado (vídeo)* | *Ibovespa* | *todos os dias, entrada a mercado* | *só quinta, entrada a mercado (vídeo)* |
 
 \* ano parcial: os dados vão de 01/11/2021 a 02/12/2026.
@@ -289,8 +289,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | +1,1% | +1,1% | +1,1% | +5,0% |
 > | out/2026 | +2,7% | +2,0% | +1,1% | −9,9% |
 > | nov/2026 | −0,7% | −0,1% | +1,0% | +6,2% |
-> | dez/2026 | +0,1% | +0,1% | +0,1% | −2,4% |
-> | **Acumulado** | **+115,1%** | **+131,6%** | **+83,5%** | **+64,9%** |
+> | dez/2026 | +0,1% | +0,1% | +0,1% | −3,2% |
+> | **Acumulado** | **+115,1%** | **+131,6%** | **+83,5%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 

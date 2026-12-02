@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · das 9h às 16h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "95% de acerto, vários testes (500 trades)"](https://youtu.be/GGi3PKhC0Jo) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 17:17 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "95% de acerto, vários testes (500 trades)"](https://youtu.be/GGi3PKhC0Jo) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 20:33 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 134.329** arriscando **1% do capital** por operação (+6% ao ano · pior queda −11% · cauda −14%)
@@ -203,7 +203,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **risco 1%** | **R\$ 24.957** · +19,9% | −10,4% | 10,6% · 0,63 | 44% · 50% | −6,9% · +10,6% |
 | **pura** | **R\$ 11.776** · +3,3% | −16,6% | 9,1% · −0,92 | 27% · 37% | −5,2% · +7,9% |
 | **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
-| **Ibovespa** | **R\$ 16.490** · +10,4% | −21,5% | 18,8% · −0,02 | 55% · — | −11,5% · +12,6% |
+| **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/rompe-media-200_queda.png)
 
@@ -219,7 +219,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **com break even a 400 pts** | −4,2% | +29,8% | +25,6% | +11,5% | +28,8% | +13,9% | **+155,5%** (+20,5% · R\$ 25.549) |
 | **risco 1%** | −4,1% | +23,6% | +27,6% | +11,5% | +40,2% | +5,6% | **+149,6%** (+19,9% · R\$ 24.957) |
 | **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
-| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +8,0% | **+64,9%** (+10,4% · R\$ 16.490) |
+| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *CDI* | *entrada a mercado* | *como no vídeo (alvo 2.000)* | *como no vídeo (alvo 2.000)* | *risco 1%* | *com break even a 400 pts* | *como no vídeo (alvo 2.000)* |
 
 \* ano parcial: os dados vão de 01/11/2021 a 02/12/2026.
@@ -290,8 +290,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | −2,1% | −1,0% | +1,1% | +5,0% |
 > | out/2026 | 0,0% | +0,4% | +1,1% | −9,9% |
 > | nov/2026 | −0,3% | −0,0% | +1,0% | +6,2% |
-> | dez/2026 | +0,1% | +0,1% | +0,1% | −2,4% |
-> | **Acumulado** | **+116,1%** | **+149,6%** | **+83,5%** | **+64,9%** |
+> | dez/2026 | +0,1% | +0,1% | +0,1% | −3,2% |
+> | **Acumulado** | **+116,1%** | **+149,6%** | **+83,5%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 

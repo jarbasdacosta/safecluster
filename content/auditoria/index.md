@@ -4,9 +4,9 @@ date: 2026-12-02
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ⚠ 4 ponto(s) de atenção
+# ⚠ 8 ponto(s) de atenção
 
-*Medido em 02/12/2026 às 17:22 · último pregão no acervo: 01/12/2026*
+*Medido em 02/12/2026 às 20:42 · último pregão no acervo: 02/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -20,10 +20,10 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 563 | 565 | 09:03 ⚠ | 18:31 | 1 min | sim |
-| WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | sim |
-| DI1SN | 533 | 532 | 09:00 | 17:59 | 3 min | sim |
-| IBOV | 494 | 492 | 10:01 | 18:19 | 1 min | sim |
+| WINSN | 564 | 564 | 09:02 | 18:31 | 1 min | **não** ⚠ |
+| WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | **não** ⚠ |
+| DI1SN | 484 ⚠ | 532 | 09:00 | 17:59 | 4 min ⚠ | **não** ⚠ |
+| IBOV | 492 | 494 | 10:01 | 18:17 | 1 min | **não** ⚠ |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
@@ -33,10 +33,9 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 ### O que não está certo
 
-- BBDC4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.11.30) — conferir QUAL DOS DOIS lados esta errado antes de mexer
-- CPLE3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.11.30) — CAUSA: ajuste PARCIAL, o trecho ANTES das 18:00 esta multiplicado por 0.9855 e o resto do dia nao
-- ITSA4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.11.30) — conferir QUAL DOS DOIS lados esta errado antes de mexer
-- ITUB4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.11.30) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- DI1SN: 484 candles em 2026.12.02, mediana dos últimos 10 pregões é 532 — faltam 48
+- DI1SN: vão de 4 min dentro do pregão de 2026.12.02 (17:19 -> 17:23)
+- BBDC4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.01) — conferir QUAL DOS DOIS lados esta errado antes de mexer
 
 ## O feed concorda com a barra diária?
 
@@ -50,33 +49,33 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 
 | Ativo | Referência | Pregões comparáveis | Divergentes | Ajustados | Último pregão |
 |---|---|---:|---:|---:|---|
-| ABEV3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
-| AXIA3 | B3 | 31 | 6 | 0 | 2026.11.30: bate |
-| B3SA3 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
-| BBAS3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
-| BBDC4 | B3 | 30 | 21 | 9 | 2026.11.30: **DIVERGE** — abertura -0.02, maxima -0.02, minima -0.02 |
-| BPAC11 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
-| CPLE3 | B3 | 30 | 17 | 13 | 2026.11.30: **DIVERGE** — abertura -0.24, maxima -0.02, minima -0.24 |
-| EMBJ3 | B3 | 31 | 6 | 0 | 2026.11.30: bate |
-| ENEV3 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
-| EQTL3 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
-| GGBR4 | B3 | 30 | 5 | 12 | 2026.11.30: bate |
+| ABEV3 | B3 | 31 | 6 | 0 | 2026.12.01: bate |
+| AXIA3 | B3 | 32 | 6 | 0 | 2026.12.01: bate |
+| B3SA3 | B3 | 31 | 5 | 0 | 2026.12.01: bate |
+| BBAS3 | B3 | 31 | 6 | 0 | 2026.12.01: bate |
+| BBDC4 | B3 | 31 | 22 | 9 | 2026.12.01: **DIVERGE** — abertura -0.02, maxima -0.02, minima -0.02 |
+| BPAC11 | B3 | 31 | 5 | 0 | 2026.12.01: bate |
+| CPLE3 | B3 | 31 | 17 | 13 | 2026.12.01: bate |
+| EMBJ3 | B3 | 32 | 6 | 0 | 2026.12.01: bate |
+| ENEV3 | B3 | 31 | 5 | 0 | 2026.12.01: bate |
+| EQTL3 | B3 | 31 | 5 | 0 | 2026.12.01: bate |
+| GGBR4 | B3 | 31 | 5 | 12 | 2026.12.01: bate |
 | IBOV | MT5 · IBOV | 127 | 3 | 0 | 2026.12.01: bate |
-| ITSA4 | B3 | 30 | 30 | 0 | 2026.11.30: **DIVERGE** — abertura -0.02, minima -0.02 |
-| ITUB4 | B3 | 30 | 30 | 0 | 2026.11.30: **DIVERGE** — abertura -0.01, minima -0.01 |
-| PETR3 | B3 | 30 | 4 | 0 | 2026.11.30: bate |
-| PETR4 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
-| PRIO3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
-| RAIL3 | B3 | 30 | 0 | 0 | 2026.11.30: bate |
-| RDOR3 | B3 | 31 | 5 | 0 | 2026.11.30: bate |
-| RENT3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
-| SBSP3 | B3 | 30 | 11 | 7 | 2026.11.30: bate |
-| SUZB3 | B3 | 30 | 5 | 0 | 2026.11.30: bate |
-| UGPA3 | B3 | 30 | 15 | 10 | 2026.11.30: bate |
-| VALE3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
-| VBBR3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
-| VIVT3 | B3 | 30 | 0 | 1 | 2026.11.30: bate |
-| WEGE3 | B3 | 30 | 6 | 0 | 2026.11.30: bate |
+| ITSA4 | B3 | 31 | 30 | 0 | 2026.12.01: bate |
+| ITUB4 | B3 | 31 | 30 | 0 | 2026.12.01: bate |
+| PETR3 | B3 | 31 | 4 | 0 | 2026.12.01: bate |
+| PETR4 | B3 | 31 | 6 | 0 | 2026.12.01: bate |
+| PRIO3 | B3 | 31 | 6 | 0 | 2026.12.01: bate |
+| RAIL3 | B3 | 31 | 0 | 0 | 2026.12.01: bate |
+| RDOR3 | B3 | 32 | 5 | 0 | 2026.12.01: bate |
+| RENT3 | B3 | 31 | 6 | 0 | 2026.12.01: bate |
+| SBSP3 | B3 | 31 | 11 | 7 | 2026.12.01: bate |
+| SUZB3 | B3 | 31 | 5 | 0 | 2026.12.01: bate |
+| UGPA3 | B3 | 31 | 15 | 10 | 2026.12.01: bate |
+| VALE3 | B3 | 31 | 6 | 0 | 2026.12.01: bate |
+| VBBR3 | B3 | 31 | 6 | 0 | 2026.12.01: bate |
+| VIVT3 | B3 | 31 | 0 | 1 | 2026.12.01: bate |
+| WEGE3 | B3 | 31 | 6 | 0 | 2026.12.01: bate |
 | WIN$N | MT5 · WINSN | 96 | 1 | 0 | 2026.12.01: bate |
 
 Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondamento — aconteceu em 04, 05 e 06/11/2026 e em mais nenhum dos 125 pregões comparáveis. No WIN, onde o tick vale 5 pontos, qualquer diferença conta.
@@ -87,39 +86,76 @@ O site publica por um workflow do GitHub que tenta o deploy até três vezes, po
 
 | Site | Rodadas olhadas | Janela | Precisaram de retry |
 |---|---:|---|---:|
-| pendulodemercado | 10 | 01/12 16:30 a 01/12 18:30 | **0** |
-| safecluster | 10 | 29/11 19:49 a 01/12 13:29 | **0** |
+| pendulodemercado | 10 | 02/12 16:45 a 02/12 18:31 | **0** |
+| safecluster | 10 | 30/11 10:47 a 02/12 17:22 | **0** |
 
-Medido em **01/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
+Medido em **02/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 02/12/2026 às 17:22.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 02/12/2026 às 20:42.
 
-### 7 variantes entraram na conferência nesta rodada
+**Mudança em pregão anterior é o alarme desta página:** o site vai publicar hoje um número diferente do que publicou antes, e quem leu antes leu outra coisa.
 
-Elas **não** são número publicado que mudou: já estavam no site e só não eram conferidas, porque a varredura olhava apenas a variante principal de cada setup. A partir desta rodada, alteração em qualquer uma delas aparece nesta página.
+### Série do DI1SN, pregão de 2026.12.02
 
-| Setup | Variantes que entraram | Operações no histórico |
-|---|---|---|
-| reversao-duas-medias | principal, #1, #2, #3, #4, #5, #6 | 1.908 |
+- Candles: **260 → 484**
+- Abertura do dia: **13,815 → 13,815**
+- Máxima: 14 → 14 · Mínima: **13,79 → 13,79** · Fechamento: 13,895 → 13,885
 
-Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
+### Série do IBOV, pregão de 2026.12.02
+
+- Candles: **221 → 492**
+- Abertura do dia: **174.637 → 174.637**
+- Máxima: 174.985 → 174.985 · Mínima: **172.700 → 172.625** · Fechamento: 174.058 → 172.625
+
+### Série do WDOSN, pregão de 2026.12.02
+
+- Candles: **282 → 570**
+- Abertura do dia: **5.613 → 5.613**
+- Máxima: 5.641,5 → 5.641,5 · Mínima: **5.595 → 5.595** · Fechamento: 5.614,5 → 5.623,5
+
+### Série do WINSN, pregão de 2026.12.02
+
+- Candles: **280 → 564**
+- Abertura do dia: **175.760 → 175.760**
+- Máxima: 176.170 → 176.170 · Mínima: **173.440 → 173.435** · Fechamento: 174.835 → 173.650
+
+### Operações do pregão de 02/12/2026
+
+| Setup | Antes | Agora | Diferença |
+|---|---|---|---:|
+| bandas-de-vwap#5 | 2 op · -430 pts líq | 4 op · -860 pts líq | -430 pts |
+| gps-de-medias#5 | 2 op · -630 pts líq | 3 op · -355 pts líq | +275 pts |
+| por-do-sol | não havia | 1 op · 10 pts líq | +10 pts |
+| por-do-sol#1 | não havia | 1 op · 35 pts líq | +35 pts |
+| por-do-sol#2 | não havia | 1 op · 10 pts líq | +10 pts |
+| por-do-sol#3 | não havia | 1 op · 10 pts líq | +10 pts |
+| por-do-sol#4 | não havia | 1 op · 10 pts líq | +10 pts |
+| por-do-sol#5 | não havia | 1 op · 35 pts líq | +35 pts |
+| primeira-vela-80-min | 1 op · 655 pts líq | 1 op · 1.815 pts líq | +1.160 pts |
+| primeira-vela-80-min#2 | 1 op · 655 pts líq | 1 op · 1.815 pts líq | +1.160 pts |
+| primeira-vela-80-min#3 | 1 op · 655 pts líq | 1 op · 1.815 pts líq | +1.160 pts |
+| primeira-vela-80-min#4 | 1 op · 655 pts líq | 1 op · 1.815 pts líq | +1.160 pts |
+| reversao-duas-medias#1 | 1 op · 370 pts líq | 1 op · -415 pts líq | -785 pts |
+| reversao-duas-medias#5 | 2 op · 235 pts líq | 2 op · -430 pts líq | -665 pts |
+| tendencia-forte-do-dia | 1 op · -609,38 pts líq | 3 op · -703,75 pts líq | -94,38 pts |
+| tendencia-forte-do-dia#1 | 1 op · -847,12 pts líq | 2 op · -30 pts líq | +817,12 pts |
+| tendencia-forte-do-dia#2 | 3 op · -445 pts líq | 6 op · -90 pts líq | +355 pts |
+
+**Por que uma operação aparece ou some quando a série muda:** as regras de cada setup estão na página dele. As que dependem da **abertura do dia**, dos **extremos do dia**, da **VWAP acumulada** ou da **primeira vela** mudam de resposta quando esses números mudam — e são exatamente os números que a tabela da série acima mostra.
 
 ## Conta real × sinal
 
-Pregão de 01/12/2026 · **2** sinal(is) da regra · **2** posição(ões) na conta.
+Pregão de 02/12/2026 · **1** sinal(is) da regra · **0** posição(ões) na conta.
 
-### Operações que bateram
+### Sinal sem negócio — a regra mandou e a conta não operou
 
-| Horário | Setup | Sinal (pts líq) | Conta (pts) | Contratos | Saída | Resultado |
-|---|---|---:|---:|---:|---|---:|
-| 14:30 | IFR de Tendência | -367,55 | -355 | 2 | stop | R$ -142,00 |
-| 15:30 | IFR de Tendência | -366,81 | -350 | 2 | stop | R$ -140,00 |
+Perda silenciosa: não aparece em nenhum outro lugar do site.
 
-A coluna do sinal é a simulação do site, com 2.000 contratos e preenchimento ideal; a da conta é o que aconteceu. Comparar reais seria comparar coisas diferentes — o que vale conferir é existência, horário e pontos por contrato.
-
-**Tudo que a regra mandou foi feito, e o robô não operou nada além disso.**
+| Horário | Setup | Lado | Resultado que a regra previa |
+|---|---|---|---:|
+| 10:45 | Rompimento da Bollinger | venda | -357,28 pts |
 
 ## Incidentes registrados
 
@@ -127,21 +163,21 @@ Cada vez que um pregão já publicado mudou, fica registrado aqui — mesmo depo
 
 | Registrado em | Pregão | O que mudou | Antes | Depois | Diferença |
 |---|---|---|---|---|---:|
-| 01/12/2026 20:25 | 2026.11.30 | serie WDOSN | 533 candles · máxima 5.570 · fechamento 5.550,5 | 534 candles · máxima 5.609 · fechamento 5.607,5 | +1 candles |
-| 30/11/2026 20:25 | 2026.11.30 | serie WINSN | 29 candles · máxima 178.710 · fechamento 178.655 | 564 candles · máxima 179.975 · fechamento 179.780 | +535 candles |
-| 30/11/2026 20:25 | 2026.11.30 | serie WDOSN | 31 candles · máxima 5.563 · mínima 5.523 · fechamento 5.525,5 | 533 candles · máxima 5.570 · mínima 5.520 · fechamento 5.550,5 | +502 candles |
-| 30/11/2026 20:25 | 2026.11.30 | serie DI1SN | 30 candles · mínima 13,805 · fechamento 13,82 | 537 candles · mínima 13,735 · fechamento 13,8 | +507 candles |
-| 29/11/2026 17:13 | 2026.11.18 | serie WINSN | 565 candles · fechamento 168.805 | 566 candles · fechamento 168.970 | +1 candles |
-| 29/11/2026 17:13 | 2026.11.17 | serie WINSN | 565 candles · fechamento 171.565 | 566 candles · fechamento 171.540 | +1 candles |
-| 29/11/2026 17:13 | 2026.11.16 | serie WINSN | 565 candles · fechamento 170.935 | 566 candles · fechamento 171.000 | +1 candles |
-| 29/11/2026 17:13 | 2026.11.13 | serie WINSN | 565 candles · fechamento 174.230 | 566 candles · fechamento 174.360 | +1 candles |
-| 27/11/2026 20:25 | 27/11/2026 | operações vai-na-onda | 1 op · -723,27 pts líq | 2 op · 1.776,73 pts líq | +2.500 pts |
-| 27/11/2026 20:25 | 27/11/2026 | operações por-do-sol | não havia | 1 op · 15 pts líq | +15 pts |
-| 27/11/2026 20:25 | 27/11/2026 | operações adx-da-manha | 1 op · 2.200 pts líq | 1 op · 2.379,14 pts líq | +179,14 pts |
-| 27/11/2026 20:25 | 2026.11.27 | serie WINSN | 141 candles · mínima 181.910 · fechamento 181.950 | 563 candles · mínima 177.050 · fechamento 177.600 | +422 candles |
-| 27/11/2026 20:25 | 2026.11.27 | serie WDOSN | 141 candles · máxima 5.562,5 · fechamento 5.536 | 567 candles · máxima 5.591,5 · fechamento 5.576,5 | +426 candles |
-| 27/11/2026 20:25 | 2026.11.27 | serie IBOV | 82 candles · mínima 176.814 · fechamento 180.825 | 492 candles · mínima 175.899 · fechamento 176.573 | +410 candles |
-| 27/11/2026 20:25 | 2026.11.27 | serie DI1SN | 141 candles · máxima 13,95 · fechamento 13,89 | 534 candles · máxima 13,97 · fechamento 13,93 | +393 candles |
+| 02/12/2026 20:42 | 02/12/2026 | operações tendencia-forte-do-dia#2 | 3 op · -445 pts líq | 6 op · -90 pts líq | +355 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações tendencia-forte-do-dia#1 | 1 op · -847,12 pts líq | 2 op · -30 pts líq | +817,12 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações tendencia-forte-do-dia | 1 op · -609,38 pts líq | 3 op · -703,75 pts líq | -94,38 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações reversao-duas-medias#5 | 2 op · 235 pts líq | 2 op · -430 pts líq | -665 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações reversao-duas-medias#1 | 1 op · 370 pts líq | 1 op · -415 pts líq | -785 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações primeira-vela-80-min#4 | 1 op · 655 pts líq | 1 op · 1.815 pts líq | +1.160 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações primeira-vela-80-min#3 | 1 op · 655 pts líq | 1 op · 1.815 pts líq | +1.160 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações primeira-vela-80-min#2 | 1 op · 655 pts líq | 1 op · 1.815 pts líq | +1.160 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações primeira-vela-80-min | 1 op · 655 pts líq | 1 op · 1.815 pts líq | +1.160 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações por-do-sol#5 | não havia | 1 op · 35 pts líq | +35 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações por-do-sol#4 | não havia | 1 op · 10 pts líq | +10 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações por-do-sol#3 | não havia | 1 op · 10 pts líq | +10 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações por-do-sol#2 | não havia | 1 op · 10 pts líq | +10 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações por-do-sol#1 | não havia | 1 op · 35 pts líq | +35 pts |
+| 02/12/2026 20:42 | 02/12/2026 | operações por-do-sol | não havia | 1 op · 10 pts líq | +10 pts |
 
 Os 15 mais recentes. A lista completa está em [incidentes.csv](auditoria/incidentes.csv).
 
@@ -153,6 +189,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 02/12/2026 17:22 | 2026.12.01 | 4 | 0 |
 | 01/12/2026 20:25 | 2026.12.01 | 6 | 1 |
 | 30/11/2026 20:25 | 2026.11.30 | 2 | 3 |
 | 30/11/2026 16:57 | 2026.11.27 | 0 | 0 |
@@ -172,7 +209,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 27/11/2026 13:32 | 2026.11.26 | 1 | 0 |
 | 27/11/2026 13:09 | 2026.11.26 | 1 | 0 |
 | 27/11/2026 12:24 | 2026.11.26 | 1 | 5 |
-| 27/11/2026 12:19 | 2026.11.26 | 1 | 5 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 

@@ -15,7 +15,7 @@ No primeiro pedaço (2,2 anos), fazemos uma lista das combinações em ordem. No
 | Característica | As listas se parecem? | Quanto |
 |---|---|---|
 | A pior queda | **muito** | 0,80 de 1,00 |
-| A cauda | **muito** | 0,78 de 1,00 |
+| A cauda | **muito** | 0,77 de 1,00 |
 | O retorno | em parte | 0,55 de 1,00 |
 
 > [!note] Como ler esse número

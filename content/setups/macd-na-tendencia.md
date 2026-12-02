@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · velas das 9h00 às 11h30 e das 14h00 às 16h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "parecia uma coincidência, mas não era"](https://youtu.be/eHvY4bvS95c) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 17:17 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "parecia uma coincidência, mas não era"](https://youtu.be/eHvY4bvS95c) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 20:33 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 287.932** arriscando **1% do capital** por operação (+23% ao ano · pior queda −12% · cauda −21%)
@@ -178,13 +178,13 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 |---|---|---|---|---|---|
 | **ATR 0,21 / 1,03** | **R\$ 38.557** · +30,7% | −16,7% | 17,5% · 0,93 | 63% · 55% | −7,1% · +13,1% |
 | **como no vídeo: pontos fixos, com stop móvel** | **R\$ 36.494** · +29,3% | −13,0% | 14,8% · 1,00 | 55% · 56% | −3,1% · +13,6% |
-| **distância em ATR, sem stop móvel** | **R\$ 41.497** · +32,7% | −11,7% | 16,4% · 1,07 | 66% · 56% | −4,8% · +13,8% |
+| **distância em ATR, sem stop móvel** | **R\$ 41.497** · +32,7% | −11,7% | 16,4% · 1,07 | 66% · 58% | −4,8% · +13,8% |
 | **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | **R\$ 29.358** · +23,8% | −10,4% | 12,0% · 0,84 | 63% · 58% | −5,2% · +11,2% |
-| **alvo 2.000 (vídeo), ATR, sem stop móvel** | **R\$ 40.816** · +32,2% | −13,1% | 16,8% · 1,03 | 68% · 58% | −6,8% · +13,9% |
+| **alvo 2.000 (vídeo), ATR, sem stop móvel** | **R\$ 40.816** · +32,2% | −13,1% | 16,8% · 1,03 | 68% · 60% | −6,8% · +13,9% |
 | **risco 1%** | **R\$ 54.331** · +39,9% | −10,5% | 18,8% · 1,24 | 65% · 60% | −5,3% · +15,3% |
 | **pura** | **R\$ 21.019** · +15,9% | −18,2% | 17,5% · 0,24 | 50% · 50% | −8,1% · +11,8% |
 | **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
-| **Ibovespa** | **R\$ 16.490** · +10,4% | −21,5% | 18,8% · −0,02 | 55% · — | −11,5% · +12,6% |
+| **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/macd-na-tendencia_queda.png)
 
@@ -199,7 +199,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **alvo 2.000 (vídeo), ATR, sem stop móvel** | −3,1% | +23,9% | +28,3% | +35,8% | +48,9% | +31,1% | **+308,2%** (+32,2% · R\$ 40.816) |
 | **risco 1%** | −2,8% | +27,8% | +30,3% | +51,6% | +60,7% | +37,8% | **+443,3%** (+39,9% · R\$ 54.331) |
 | **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
-| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +8,0% | **+64,9%** (+10,4% · R\$ 16.490) |
+| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *como no vídeo: pontos fixos, com stop móvel* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* |
 
 \* ano parcial: os dados vão de 01/11/2021 a 02/12/2026.
@@ -270,8 +270,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | −2,3% | −0,4% | +1,1% | +5,0% |
 > | out/2026 | −2,4% | −0,5% | +1,1% | −9,9% |
 > | nov/2026 | +2,9% | +1,7% | +1,0% | +6,2% |
-> | dez/2026 | −1,2% | −0,7% | +0,1% | −2,4% |
-> | **Acumulado** | **+285,6%** | **+443,3%** | **+83,5%** | **+64,9%** |
+> | dez/2026 | −1,2% | −0,7% | +0,1% | −3,2% |
+> | **Acumulado** | **+285,6%** | **+443,3%** | **+83,5%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 

@@ -8,7 +8,7 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · 10h–11h e 14h–16h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "criei um GPS BRUTAL de médias"](https://youtu.be/g0FJNSNubW8) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 17:17 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "criei um GPS BRUTAL de médias"](https://youtu.be/g0FJNSNubW8) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 20:33 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 750.046** arriscando **1% do capital** por operação (+48% ao ano · pior queda −25% · cauda −42%)
@@ -56,7 +56,7 @@ tags: [setup, win]
 | **alvo 1.000** | stop 300 · alvo 1.000 pts | 31% · 2,33 | +15,8 → +12,4 | +19,2% | −12,0% |
 | **alvo 2.500, stop 200** | stop 200 · alvo 2.500 pts | 22% · 4,22 | +44,2 → +18,2 | +28,8% | −14,1% |
 | **com break even a 300 pts** | stop 300 · alvo 1.800 pts | 24% · 3,79 | +26,9 → +33,4 | +28,4% | −8,7% |
-| **o dia todo (9h–17h)** | stop 300 · alvo 1.800 pts | 27% · 2,86 | +12,7 → +3,2 | +16,0% | −20,8% |
+| **o dia todo (9h–17h)** | stop 300 · alvo 1.800 pts | 27% · 2,85 | +12,7 → +3,4 | +16,2% | −20,8% |
 
 ## Estatísticas da operação (1 contrato, em pontos)
 
@@ -161,20 +161,20 @@ Cada operação já desconta **15 pontos de custo** (corretagem, emolumentos e e
 
 | | Treino | Teste | Total |
 |---|---|---|---|
-| Operações | 930 | 1.346 | 2.276 |
+| Operações | 930 | 1.347 | 2.277 |
 | Operações por mês | 34,4 | 37,4 | 36,1 |
-| Taxa de acerto | 28,3% | 25,3% | 26,5% |
+| Taxa de acerto | 28,3% | 25,4% | 26,6% |
 | Bateram o alvo / o stop / zeraram no fim do dia | 5% / 68% / 27% | 6% / 71% / 22% | 6% / 70% / 24% |
 | Stop típico | 300 pts | 300 pts | 300 pts |
-| Ganho médio · perda média | +822 · −307 pts | +914 · −306 pts | +874 · −306 pts |
-| Payoff (ganho médio ÷ perda média) | 2,68 | 2,99 | 2,86 |
+| Ganho médio · perda média | +822 · −307 pts | +912 · −306 pts | +873 · −306 pts |
+| Payoff (ganho médio ÷ perda média) | 2,68 | 2,98 | 2,85 |
 | Fator de lucro (total ganho ÷ total perdido) | 1,06 | 1,01 | 1,03 |
-| Resultado médio por operação | +12,7 pts (+27,7 sem custo) | +3,2 pts (+18,2 sem custo) | +7,1 pts (+22,1 sem custo) |
-| **Lucro líquido** | **+11.785 pts · R\$ 2.357** | **+4.290 pts · R\$ 858** | **+16.075 pts · R\$ 3.215** |
+| Resultado médio por operação | +12,7 pts (+27,7 sem custo) | +3,4 pts (+18,4 sem custo) | +7,2 pts (+22,2 sem custo) |
+| **Lucro líquido** | **+11.785 pts · R\$ 2.357** | **+4.565 pts · R\$ 913** | **+16.350 pts · R\$ 3.270** |
 | Pior queda (drawdown) | −12.130 pts · −R\$ 2.426 | −13.955 pts · −R\$ 2.791 | −13.955 pts · −R\$ 2.791 |
 | Maior sequência de perdas | 17 seguidas | 19 seguidas | 19 seguidas |
 | Compras: acerto · lucro | 30% · +12.590 pts | 28% · +22.515 pts | 29% · +35.105 pts |
-| Vendas: acerto · lucro | 26% · −805 pts | 23% · −18.225 pts | 24% · −19.030 pts |
+| Vendas: acerto · lucro | 26% · −805 pts | 23% · −17.950 pts | 24% · −18.755 pts |
 
 ![Pontos acumulados com 1 contrato](setups/img/gps-de-medias_pontos.png)
 
@@ -200,11 +200,11 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **alvo 1.000** | **R\$ 24.260** · +19,2% | −12,0% | 16,6% · 0,42 | 52% · 47% | −4,1% · +12,0% |
 | **alvo 2.500, stop 200** | **R\$ 35.806** · +28,8% | −14,1% | 17,9% · 0,83 | 55% · 53% | −4,8% · +10,8% |
 | **com break even a 300 pts** | **R\$ 35.241** · +28,4% | −8,7% | 18,0% · 0,81 | 60% · 60% | −3,8% · +10,4% |
-| **o dia todo (9h–17h)** | **R\$ 21.156** · +16,0% | −20,8% | 26,9% · 0,24 | 48% · 44% | −9,4% · +17,3% |
+| **o dia todo (9h–17h)** | **R\$ 21.274** · +16,2% | −20,8% | 26,9% · 0,24 | 48% · 45% | −9,4% · +17,3% |
 | **risco 1%** | **R\$ 141.428** · +69,2% | −23,3% | 41,1% · 1,18 | 65% · 65% | −11,4% · +26,2% |
 | **pura** | **R\$ 27.551** · +22,3% | −16,5% | 19,7% · 0,51 | 56% · 52% | −7,9% · +11,3% |
 | **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
-| **Ibovespa** | **R\$ 16.490** · +10,4% | −21,5% | 18,8% · −0,02 | 55% · — | −11,5% · +12,6% |
+| **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/gps-de-medias_queda.png)
 
@@ -217,10 +217,10 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **alvo 1.000** | +0,3% | +7,3% | +36,8% | +15,2% | +29,6% | +10,5% | **+142,6%** (+19,2% · R\$ 24.260) |
 | **alvo 2.500, stop 200** | −5,0% | +33,7% | +56,5% | +16,5% | +16,2% | +33,1% | **+258,1%** (+28,8% · R\$ 35.806) |
 | **com break even a 300 pts** | −1,3% | +29,9% | +26,4% | +24,5% | +32,3% | +32,0% | **+252,4%** (+28,4% · R\$ 35.241) |
-| **o dia todo (9h–17h)** | −12,1% | +17,0% | +48,0% | +14,2% | +2,2% | +19,1% | **+111,6%** (+16,0% · R\$ 21.156) |
+| **o dia todo (9h–17h)** | −12,1% | +17,0% | +48,0% | +14,2% | +2,2% | +19,7% | **+112,7%** (+16,2% · R\$ 21.274) |
 | **risco 1%** | −4,2% | +68,9% | +118,4% | +46,2% | +29,3% | +111,7% | **+1314,3%** (+69,2% · R\$ 141.428) |
 | **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
-| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +8,0% | **+64,9%** (+10,4% · R\$ 16.490) |
+| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *CDI* | *risco 1%* | *risco 1%* | *risco 1%* | *Ibovespa* | *risco 1%* | *risco 1%* |
 
 \* ano parcial: os dados vão de 01/11/2021 a 02/12/2026.
@@ -291,8 +291,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | +1,8% | +3,2% | +1,1% | +5,0% |
 > | out/2026 | +3,0% | +1,8% | +1,1% | −9,9% |
 > | nov/2026 | +10,1% | +13,2% | +1,0% | +6,2% |
-> | dez/2026 | −0,8% | −0,9% | +0,1% | −2,4% |
-> | **Acumulado** | **+405,3%** | **+1314,3%** | **+83,5%** | **+64,9%** |
+> | dez/2026 | −0,8% | −0,9% | +0,1% | −3,2% |
+> | **Acumulado** | **+405,3%** | **+1314,3%** | **+83,5%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -305,7 +305,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **alvo 1.000** | +23% ao ano · queda −28% | +19% ao ano · queda −12% | +16% ao ano · queda −5% | +15% ao ano · queda −2% |
 | **alvo 2.500, stop 200** | +43% ao ano · queda −29% | +29% ao ano · queda −14% | +21% ao ano · queda −6% | +17% ao ano · queda −2% |
 | **com break even a 300 pts** | +42% ao ano · queda −19% | +28% ao ano · queda −9% | +21% ao ano · queda −4% | +17% ao ano · queda −2% |
-| **o dia todo (9h–17h)** | +11% ao ano · queda −43% | +16% ao ano · queda −21% | +15% ao ano · queda −9% | +14% ao ano · queda −4% |
+| **o dia todo (9h–17h)** | +12% ao ano · queda −43% | +16% ao ano · queda −21% | +15% ao ano · queda −9% | +14% ao ano · queda −4% |
 
 *Referência: CDI +13% ao ano · Ibovespa +10% ao ano, pior queda −22%.*
 

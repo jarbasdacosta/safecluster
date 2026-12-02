@@ -6,7 +6,7 @@ tags: [setup]
 
 **Setups de day trade no mini índice que passaram nos nossos testes, cada um com as estatísticas completas e comparado com o CDI e com o Ibovespa comprado.**
 
-*Atualizado em 02/12/2026 17:17 BRT · dados de 01/11/2021 a 02/12/2026 · resultados com 15 pts de custo por operação e R\$ 10.000 por contrato, capital no CDI.*
+*Atualizado em 02/12/2026 20:33 BRT · dados de 01/11/2021 a 02/12/2026 · resultados com 15 pts de custo por operação e R\$ 10.000 por contrato, capital no CDI.*
 
 | Setup | Em uma frase | 1 contrato: ao ano · queda | Risco 1%: ao ano · queda | Treino → teste (pts/op) | Vídeo |
 |---|---|---|---|---|---|
@@ -20,13 +20,13 @@ tags: [setup]
 | ✅ aprovado [**IFR de Tendência**](ifr-de-tendencia) | Entra quando o IFR mostra força nos horários de tendência do dia (10h–11h e 14h–16h): vela a favor com o IFR acima de 70 ou abaixo de 30, stop curto e alvo longo. | +41% · −7% | **+64% · −11%** | +56 → +90 | [assistir](https://youtu.be/sswleA6JTvY) |
 | 🟡 promissor [**MACD na Tendência**](macd-na-tendencia) | Dia já forte (longe da abertura e além do extremo de ontem) com o MACD subindo a favor: entra com break even. | +31% · −17% | **+40% · −11%** | +22 → +58 | [assistir](https://youtu.be/eHvY4bvS95c) |
 | 🟡 promissor [**Pôr do Sol (17h45)**](por-do-sol) | Se às 17h50 o dia inteiro andou forte para um lado, entra a favor desse movimento e sai em poucos minutos, no máximo às 18h10. | +17% · −3% | **+20% · −3%** | +12 → +25 | [assistir](https://youtu.be/HswLyQd9rm8) |
-| 🟡 promissor · dia escolhido pelo autor [**Primeira Vela de 80 Minutos**](primeira-vela-80-min) | Se a primeira vela de 80 minutos do dia fecha forte (quase sem sombra contra), entra a favor às 10h20 com alvo longo, break even e stop móvel. | +33% · −13% | **+48% · −14%** | +42 → +132 | [assistir](https://youtu.be/UFLCVkzcghU) |
+| 🟡 promissor · dia escolhido pelo autor [**Primeira Vela de 80 Minutos**](primeira-vela-80-min) | Se a primeira vela de 80 minutos do dia fecha forte (quase sem sombra contra), entra a favor às 10h20 com alvo longo, break even e stop móvel. | +34% · −13% | **+49% · −14%** | +42 → +137 | [assistir](https://youtu.be/UFLCVkzcghU) |
 | 🟡 promissor · dia escolhido pelo autor [**Primeira Vela de Quinta**](primeira-vela-de-quinta) | Na quinta-feira, entra no rompimento da primeira vela de 15 minutos do dia, na direção da cor dela, com stop e alvo iguais. | +16% · −4% | **+18% · −3%** | +107 → +50 | [assistir](https://youtu.be/5pmW0UMnXwE) |
 | 🟡 promissor [**Pullback na Média**](pullback-na-media) | Compra a volta da correção: em dia já a favor, o preço encosta na média de 45, retoma e rompe a vela anterior. | +26% · −5% | **+32% · −9%** | +155 → +45 | [assistir](https://youtu.be/iIaJDFRbNpI) |
 | ✅ aprovado [**Reversão com as Duas Médias**](reversao-duas-medias) | Com as médias de 50 e 200 dizendo qual é a tendência de fundo, entra CONTRA o movimento do momento: vende a vela negativa que fechou acima da máxima de ontem, esperando a reversão. | +26% · −2% | **+45% · −8%** | +190 → +181 | [assistir](https://youtu.be/yRx4xexriLY) |
 | 🟡 promissor [**Rompimento da Média de 200**](rompe-media-200) | O dia abre de um lado da média de 200 e, quando o preço atravessa a média a favor da de 300, entra no rompimento atrás de um alvo longo. | +17% · −11% | **+20% · −10%** | +92 → +15 | [assistir](https://youtu.be/GGi3PKhC0Jo) |
 | ✅ aprovado [**Rompimento da Bollinger**](rompimento-da-bollinger) | Três velas (a favor, contra, a favor) e a última rompe a banda de Bollinger a favor das médias de 50 e 200: stop curto e alvo 6× maior. | +26% · −4% | **+52% · −7%** | +73 → +132 | [assistir](https://youtu.be/2l5k3OyC7eQ) |
-| ✅ aprovado [**Tendência Forte do Dia**](tendencia-forte-do-dia) | Entra a favor do dia que já mostrou força: preço do lado certo das 3 médias, bem longe da abertura e uma vela confirmando. | +49% · −16% | **+72% · −24%** | +45 → +42 | [assistir](https://youtu.be/N4CJ9Yv8To8) |
+| ✅ aprovado [**Tendência Forte do Dia**](tendencia-forte-do-dia) | Entra a favor do dia que já mostrou força: preço do lado certo das 3 médias, bem longe da abertura e uma vela confirmando. | +49% · −16% | **+72% · −24%** | +45 → +41 | [assistir](https://youtu.be/N4CJ9Yv8To8) |
 | 🟡 promissor [**Vai na Onda**](vai-na-onda) | Três velas seguidas para o mesmo lado, renovando a máxima (ou a mínima) do dia com volume acima da média: entra a favor da onda. | +34% · −19% | **+43% · −20%** | +5 → +73 | [assistir](https://youtu.be/5JZC82O-0Nc) |
 | *CDI* | | *+13% · 0%* | | | |
 | *Ibovespa comprado* | | *+10% · −22%* | | | |
@@ -40,10 +40,10 @@ tags: [setup]
 | **1º** [IFR](ifr-de-tendencia) ·TEN | 1,52 | 2,9 | 69 d | 150% · 69% | 0,23 · 12,5 |
 | **2º** [Bollinger](rompimento-da-bollinger) ·TEN | 1,62 | 2,1 | 84 d | 150% · 65% | 0,23 · 4,2 |
 | **3º** [Donchian](donchian-com-medias) ·TEN | 1,35 | 2,2 | 188 d | 113% · 66% | 0,27 · 21,2 |
-| **4º** [Pôr do sol](por-do-sol) ·POR | 1,29 | 0,7 | 328 d | 150% · 66% | −0,06 · 8,0 |
+| **4º** [Pôr do sol](por-do-sol) ·POR | 1,29 | 0,7 | 328 d | 150% · 66% | −0,06 · 8,1 |
 | **5º** [ADX](adx-da-manha) ·ADX | 1,09 | 1,4 | 198 d | 150% · 65% | 0,20 · 28,9 |
-| **6º** [1ª vela 80](primeira-vela-80-min) ·VEL | 1,15 | 1,2 | 298 d | 150% · 63% | 0,13 · 7,7 |
-| **7º** [Duas Médias](reversao-duas-medias) ·DUA | 1,57 | 2,6 | 217 d | 95% · 48% | −0,00 · 2,5 |
+| **6º** [1ª vela 80](primeira-vela-80-min) ·VEL | 1,18 | 1,2 | 298 d | 150% · 63% | 0,13 · 7,7 |
+| **7º** [Duas Médias](reversao-duas-medias) ·DUA | 1,57 | 2,6 | 217 d | 95% · 48% | −0,01 · 2,5 |
 | **8º** [MACD](macd-na-tendencia) ·TEN | 0,93 | 0,9 | 256 d | 150% · 63% | 0,25 · 14,6 |
 | **9º** [Tendência](tendencia-forte-do-dia) ·TEN | 1,33 | 1,8 | 206 d | 93% · 60% | 0,30 · 28,2 |
 | **10º** [GPS médias](gps-de-medias) ·TEN | 1,12 | 1,3 | 205 d | 71% · 65% | 0,24 · 19,8 |
@@ -63,12 +63,12 @@ tags: [setup]
 | **1º** [IFR](ifr-de-tendencia) | +41% | **+64%** | −9% | **−11%** | 22 op · −0,24R |
 | **2º** [Bollinger](rompimento-da-bollinger) | +26% | **+52%** | −6% | **−7%** | 3 op · +1,28R |
 | **3º** [Donchian](donchian-com-medias) | +43% | **+85%** | −12% | **−24%** | 24 op · +0,77R |
-| **4º** [Pôr do sol](por-do-sol) | +17% | **+20%** | −6% | **−3%** | 10 op · +0,33R |
+| **4º** [Pôr do sol](por-do-sol) | +17% | **+20%** | −6% | **−3%** | 11 op · +0,30R |
 | **5º** [ADX](adx-da-manha) | +40% | **+69%** | −17% | **−31%** | 37 op · +0,47R |
-| **6º** [1ª vela 80](primeira-vela-80-min) | +33% | **+48%** | −16% | **−14%** | 11 op · +0,73R |
+| **6º** [1ª vela 80](primeira-vela-80-min) | +34% | **+49%** | −16% | **−14%** | 11 op · +0,90R |
 | **7º** [Duas Médias](reversao-duas-medias) | +26% | **+45%** | −5% | **−8%** | 6 op · +1,76R |
 | **8º** [MACD](macd-na-tendencia) | +31% | **+40%** | −18% | **−11%** | 23 op · +0,09R |
-| **9º** [Tendência](tendencia-forte-do-dia) | +49% | **+72%** | −18% | **−24%** | 23 op · +0,55R |
+| **9º** [Tendência](tendencia-forte-do-dia) | +49% | **+72%** | −18% | **−24%** | 25 op · +0,50R |
 | **10º** [GPS médias](gps-de-medias) | +38% | **+69%** | −17% | **−23%** | 24 op · +0,90R |
 | **11º** [Pullback](pullback-na-media) | +26% | **+32%** | −6% | **−9%** | 4 op · +0,49R |
 | **12º** [BB explosão](explosao-da-bollinger) | +28% | **+42%** | −20% | **−33%** | 19 op · +1,19R |

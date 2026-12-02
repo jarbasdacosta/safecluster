@@ -17,8 +17,8 @@ Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma a
 
 | Carteira | Risco por operação para cair 40% | Virou | Por ano |
 |---|---|---|---|
-| ifr + pullback + reversao + rompimento + tendencia | **1,24%** | R\$ 33.298.427 | +212% |
-| gps + por + pullback + reversao + rompimento | **1,63%** | R\$ 18.652.304 | +179% |
+| ifr + pullback + reversao + rompimento + tendencia | **1,24%** | R\$ 33.237.877 | +212% |
+| gps + por + pullback + reversao + rompimento | **1,63%** | R\$ 18.644.904 | +179% |
 
 Mesma dor exata — as duas caem 40% — e a primeira termina com **1,8 vezes mais dinheiro**.
 
@@ -38,12 +38,12 @@ As seis melhores quando se compara a 1% fixo, e onde elas ficam quando todas sã
 
 | A 1% fixo | Carteira | Virou a 1% | Ordenando por 40% | Virou a 40% |
 |---|---|---|---|---|
-| 1º | ifr + pullback + reversao + rompimento + tendencia | R\$ 31.730.675 | 1º | R\$ 33.298.427 |
-| 2º | ifr + reversao + rompe + rompimento + tendencia | R\$ 28.131.438 | 4º | R\$ 29.380.509 |
-| 3º | fibo + ifr + reversao + rompimento + tendencia | R\$ 28.061.675 | 2º | R\$ 29.952.167 |
-| 4º | ifr + reversao + rompimento + tendencia | R\$ 27.407.374 | 3º | R\$ 29.934.834 |
-| 5º | ifr + macd + por + reversao + tendencia | R\$ 26.636.224 | 5º | R\$ 28.788.937 |
-| 6º | macd + pullback + reversao + rompimento + tendencia | R\$ 26.266.805 | 6º | R\$ 27.643.919 |
+| 1º | ifr + pullback + reversao + rompimento + tendencia | R\$ 31.670.125 | 1º | R\$ 33.237.877 |
+| 2º | ifr + reversao + rompe + rompimento + tendencia | R\$ 28.070.888 | 4º | R\$ 29.319.959 |
+| 3º | fibo + ifr + reversao + rompimento + tendencia | R\$ 28.001.125 | 2º | R\$ 29.891.617 |
+| 4º | ifr + reversao + rompimento + tendencia | R\$ 27.346.824 | 3º | R\$ 29.874.284 |
+| 5º | ifr + macd + por + reversao + tendencia | R\$ 26.568.274 | 5º | R\$ 28.720.987 |
+| 6º | macd + pullback + reversao + rompimento + tendencia | R\$ 26.206.255 | 6º | R\$ 27.583.369 |
 
 3 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
 

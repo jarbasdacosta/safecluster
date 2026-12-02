@@ -25,3 +25,24 @@ medido_em;pregao;o_que;antes;depois;diferenca
 30/11/2026 20:25;2026.11.30;serie WDOSN;31 candles · máxima 5.563 · mínima 5.523 · fechamento 5.525,5;533 candles · máxima 5.570 · mínima 5.520 · fechamento 5.550,5;+502 candles
 30/11/2026 20:25;2026.11.30;serie WINSN;29 candles · máxima 178.710 · fechamento 178.655;564 candles · máxima 179.975 · fechamento 179.780;+535 candles
 01/12/2026 20:25;2026.11.30;serie WDOSN;533 candles · máxima 5.570 · fechamento 5.550,5;534 candles · máxima 5.609 · fechamento 5.607,5;+1 candles
+02/12/2026 20:42;2026.12.02;serie DI1SN;260 candles · fechamento 13,895;484 candles · fechamento 13,885;+224 candles
+02/12/2026 20:42;2026.12.02;serie IBOV;221 candles · mínima 172.700 · fechamento 174.058;492 candles · mínima 172.625 · fechamento 172.625;+271 candles
+02/12/2026 20:42;2026.12.02;serie WDOSN;282 candles · fechamento 5.614,5;570 candles · fechamento 5.623,5;+288 candles
+02/12/2026 20:42;2026.12.02;serie WINSN;280 candles · mínima 173.440 · fechamento 174.835;564 candles · mínima 173.435 · fechamento 173.650;+284 candles
+02/12/2026 20:42;02/12/2026;operações bandas-de-vwap#5;2 op · -430 pts líq;4 op · -860 pts líq;-430 pts
+02/12/2026 20:42;02/12/2026;operações gps-de-medias#5;2 op · -630 pts líq;3 op · -355 pts líq;+275 pts
+02/12/2026 20:42;02/12/2026;operações por-do-sol;não havia;1 op · 10 pts líq;+10 pts
+02/12/2026 20:42;02/12/2026;operações por-do-sol#1;não havia;1 op · 35 pts líq;+35 pts
+02/12/2026 20:42;02/12/2026;operações por-do-sol#2;não havia;1 op · 10 pts líq;+10 pts
+02/12/2026 20:42;02/12/2026;operações por-do-sol#3;não havia;1 op · 10 pts líq;+10 pts
+02/12/2026 20:42;02/12/2026;operações por-do-sol#4;não havia;1 op · 10 pts líq;+10 pts
+02/12/2026 20:42;02/12/2026;operações por-do-sol#5;não havia;1 op · 35 pts líq;+35 pts
+02/12/2026 20:42;02/12/2026;operações primeira-vela-80-min;1 op · 655 pts líq;1 op · 1.815 pts líq;+1.160 pts
+02/12/2026 20:42;02/12/2026;operações primeira-vela-80-min#2;1 op · 655 pts líq;1 op · 1.815 pts líq;+1.160 pts
+02/12/2026 20:42;02/12/2026;operações primeira-vela-80-min#3;1 op · 655 pts líq;1 op · 1.815 pts líq;+1.160 pts
+02/12/2026 20:42;02/12/2026;operações primeira-vela-80-min#4;1 op · 655 pts líq;1 op · 1.815 pts líq;+1.160 pts
+02/12/2026 20:42;02/12/2026;operações reversao-duas-medias#1;1 op · 370 pts líq;1 op · -415 pts líq;-785 pts
+02/12/2026 20:42;02/12/2026;operações reversao-duas-medias#5;2 op · 235 pts líq;2 op · -430 pts líq;-665 pts
+02/12/2026 20:42;02/12/2026;operações tendencia-forte-do-dia;1 op · -609,38 pts líq;3 op · -703,75 pts líq;-94,38 pts
+02/12/2026 20:42;02/12/2026;operações tendencia-forte-do-dia#1;1 op · -847,12 pts líq;2 op · -30 pts líq;+817,12 pts
+02/12/2026 20:42;02/12/2026;operações tendencia-forte-do-dia#2;3 op · -445 pts líq;6 op · -90 pts líq;+355 pts

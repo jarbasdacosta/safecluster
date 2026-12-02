@@ -41,7 +41,7 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 |---|---|
 | Período estudado | 26/10/2021 a 02/12/2026 (5,1 anos, 1.267 dias de bolsa) |
 | Setups testados | 18 — 16 entram nas combinações |
-| Combinações avaliadas | 6.868 (de 2 a 5 setups cada) — 1.625 cabem no limite de perda |
+| Combinações avaliadas | 6.868 (de 2 a 5 setups cada) — 1.640 cabem no limite de perda |
 | Capital de partida | R\$ 100.000 |
 | Custo por operação | 15 pontos, já descontados de todo resultado |
 | Alvo de calibração da queda | 40% do patrimônio (50% no extremo) |
@@ -52,4 +52,4 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 >
 > Por isso as duas linhas acima são diferentes, e é a segunda que vale para quem vai operar. A [etapa 10](entender/limites) mostra a medição.
 
-*Gerado em 02/12/2026 17:21 a partir dos dados de 02/12/2026.*
+*Gerado em 02/12/2026 20:41 a partir dos dados de 02/12/2026.*

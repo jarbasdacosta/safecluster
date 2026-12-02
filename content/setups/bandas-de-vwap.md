@@ -8,7 +8,7 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · das 10h às 16h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "criei uma VWAP secreta"](https://youtu.be/50zdea2qbsM) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 17:17 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "criei uma VWAP secreta"](https://youtu.be/50zdea2qbsM) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 20:33 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 166.815** arriscando **1% do capital** por operação (+11% ao ano · pior queda −27% · cauda −28%)
@@ -57,7 +57,7 @@ tags: [setup, win]
 | **sem break even** | stop 400 · alvo 1.900 pts | 36% · 1,83 | −7,5 → +24,6 | +17,1% | −18,6% |
 | **alvo 1.200** | stop 400 · alvo 1.200 pts | 24% · 3,33 | +1,8 → +18,4 | +20,0% | −17,4% |
 | **alvo 2.000, stop 600** | stop 600 · alvo 2.000 pts | 26% · 2,98 | −5,0 → +9,6 | +13,0% | −24,0% |
-| **bandas de 250 pts** | stop 400 · alvo 1.900 pts | 21% · 3,61 | −4,7 → −0,2 | +7,7% | −31,1% |
+| **bandas de 250 pts** | stop 400 · alvo 1.900 pts | 21% · 3,61 | −4,7 → −0,5 | +7,5% | −31,1% |
 
 ## Estatísticas da operação (1 contrato, em pontos)
 
@@ -162,20 +162,20 @@ Cada operação já desconta **15 pontos de custo** (corretagem, emolumentos e e
 
 | | Treino | Teste | Total |
 |---|---|---|---|
-| Operações | 1.025 | 1.430 | 2.455 |
-| Operações por mês | 38,0 | 39,7 | 39,0 |
-| Taxa de acerto | 21,2% | 21,7% | 21,5% |
-| Bateram o alvo / o stop / zeraram no fim do dia | 2% / 38% / 23% | 3% / 39% / 22% | 3% / 38% / 22% |
+| Operações | 1.025 | 1.432 | 2.457 |
+| Operações por mês | 38,0 | 39,8 | 39,0 |
+| Taxa de acerto | 21,2% | 21,6% | 21,4% |
+| Bateram o alvo / o stop / zeraram no fim do dia | 2% / 38% / 23% | 3% / 39% / 22% | 3% / 39% / 22% |
 | Stop típico | 400 pts | 400 pts | 400 pts |
 | Ganho médio · perda média | +764 · −211 pts | +799 · −221 pts | +785 · −217 pts |
 | Payoff (ganho médio ÷ perda média) | 3,62 | 3,61 | 3,61 |
 | Fator de lucro (total ganho ÷ total perdido) | 0,97 | 1,00 | 0,99 |
-| Resultado médio por operação | −4,7 pts (+10,3 sem custo) | −0,2 pts (+14,8 sem custo) | −2,1 pts (+12,9 sem custo) |
-| **Lucro líquido** | **−4.845 pts · −R\$ 969** | **−350 pts · −R\$ 70** | **−5.195 pts · −R\$ 1.039** |
+| Resultado médio por operação | −4,7 pts (+10,3 sem custo) | −0,5 pts (+14,5 sem custo) | −2,3 pts (+12,7 sem custo) |
+| **Lucro líquido** | **−4.845 pts · −R\$ 969** | **−780 pts · −R\$ 156** | **−5.625 pts · −R\$ 1.125** |
 | Pior queda (drawdown) | −20.865 pts · −R\$ 4.173 | −18.245 pts · −R\$ 3.649 | −21.060 pts · −R\$ 4.212 |
 | Maior sequência de perdas | 25 seguidas | 22 seguidas | 25 seguidas |
 | Compras: acerto · lucro | 23% · −485 pts | 22% · −2.515 pts | 22% · −3.000 pts |
-| Vendas: acerto · lucro | 20% · −4.360 pts | 22% · +2.165 pts | 21% · −2.195 pts |
+| Vendas: acerto · lucro | 20% · −4.360 pts | 22% · +1.735 pts | 21% · −2.625 pts |
 
 ![Pontos acumulados com 1 contrato](setups/img/bandas-de-vwap_pontos.png)
 
@@ -201,11 +201,11 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **sem break even** | **R\$ 22.166** · +17,1% | −18,6% | 18,9% · 0,29 | 47% · 53% | −11,0% · +13,6% |
 | **alvo 1.200** | **R\$ 25.029** · +20,0% | −17,4% | 17,3% · 0,44 | 56% · 61% | −7,9% · +11,2% |
 | **alvo 2.000, stop 600** | **R\$ 18.542** · +13,0% | −24,0% | 18,7% · 0,10 | 50% · 53% | −13,4% · +12,5% |
-| **bandas de 250 pts** | **R\$ 14.499** · +7,7% | −31,1% | 23,0% · −0,09 | 48% · 52% | −20,9% · +16,1% |
+| **bandas de 250 pts** | **R\$ 14.373** · +7,5% | −31,1% | 23,0% · −0,10 | 48% · 52% | −20,9% · +16,1% |
 | **risco 1%** | **R\$ 31.118** · +25,3% | −19,7% | 19,8% · 0,63 | 56% · 56% | −12,1% · +14,9% |
 | **pura** | **R\$ 14.174** · +7,2% | −31,5% | 18,0% · −0,20 | 45% · 50% | −20,8% · +11,0% |
 | **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
-| **Ibovespa** | **R\$ 16.490** · +10,4% | −21,5% | 18,8% · −0,02 | 55% · — | −11,5% · +12,6% |
+| **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/bandas-de-vwap_queda.png)
 
@@ -218,10 +218,10 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **sem break even** | −3,8% | +22,1% | −1,7% | +7,6% | +38,6% | +28,8% | **+121,7%** (+17,1% · R\$ 22.166) |
 | **alvo 1.200** | −1,2% | +33,6% | −2,6% | +8,5% | +48,7% | +20,6% | **+150,3%** (+20,0% · R\$ 25.029) |
 | **alvo 2.000, stop 600** | −2,0% | +24,9% | −3,9% | +4,5% | +27,1% | +18,7% | **+85,4%** (+13,0% · R\$ 18.542) |
-| **bandas de 250 pts** | −4,1% | +21,8% | −4,8% | +5,1% | +27,8% | −2,9% | **+45,0%** (+7,7% · R\$ 14.499) |
+| **bandas de 250 pts** | −4,1% | +21,8% | −4,8% | +5,1% | +27,8% | −3,8% | **+43,7%** (+7,5% · R\$ 14.373) |
 | **risco 1%** | +0,3% | +41,5% | +1,5% | +10,3% | +61,5% | +21,3% | **+211,2%** (+25,3% · R\$ 31.118) |
 | **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
-| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +8,0% | **+64,9%** (+10,4% · R\$ 16.490) |
+| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *CDI* | *risco 1%* | *Ibovespa* | *CDI* | *risco 1%* | *sem break even* | *risco 1%* |
 
 \* ano parcial: os dados vão de 01/11/2021 a 02/12/2026.
@@ -292,8 +292,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | −8,0% | −4,8% | +1,1% | +5,0% |
 > | out/2026 | −20,0% | −12,1% | +1,1% | −9,9% |
 > | nov/2026 | +4,5% | +2,9% | +1,0% | +6,2% |
-> | dez/2026 | −1,6% | −0,9% | +0,1% | −2,4% |
-> | **Acumulado** | **+160,1%** | **+211,2%** | **+83,5%** | **+64,9%** |
+> | dez/2026 | −1,6% | −0,9% | +0,1% | −3,2% |
+> | **Acumulado** | **+160,1%** | **+211,2%** | **+83,5%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -306,7 +306,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **sem break even** | +17% ao ano · queda −46% | +17% ao ano · queda −19% | +15% ao ano · queda −9% | +14% ao ano · queda −4% |
 | **alvo 1.200** | +24% ao ano · queda −40% | +20% ao ano · queda −17% | +17% ao ano · queda −8% | +15% ao ano · queda −3% |
 | **alvo 2.000, stop 600** | +9% ao ano · queda −44% | +13% ao ano · queda −24% | +13% ao ano · queda −12% | +13% ao ano · queda −5% |
-| **bandas de 250 pts** | −2% ao ano · queda −56% | +8% ao ano · queda −31% | +11% ao ano · queda −15% | +12% ao ano · queda −7% |
+| **bandas de 250 pts** | −3% ao ano · queda −56% | +7% ao ano · queda −31% | +11% ao ano · queda −15% | +12% ao ano · queda −7% |
 
 *Referência: CDI +13% ao ano · Ibovespa +10% ao ano, pior queda −22%.*
 

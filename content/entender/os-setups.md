@@ -41,12 +41,12 @@ Arriscando **1% do capital por operação**, partindo de R\$ 100.000. Clique no 
 | Setup | Ops/ano | Acerto | Payoff | Expect. | Virou | Por ano | Pior queda | Cauda |
 |---|---|---|---|---|---|---|---|---|
 | [Donchian com Médias](../setups/donchian-com-medias) | 262 | 20% | 5,39 | 0,22 | R\$ 1.195.556 | +63% | -26% | -38% |
-| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 348 | 35% | 2,30 | 0,14 | R\$ 832.937 | +52% | -26% | -34% |
+| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 348 | 35% | 2,30 | 0,14 | R\$ 831.551 | +51% | -26% | -32% |
 | [GPS de Médias](../setups/gps-de-medias) | 244 | 23% | 4,21 | 0,20 | R\$ 750.046 | +48% | -25% | -42% |
 | [ADX da Manhã](../setups/adx-da-manha) | 357 | 18% | 5,23 | 0,14 | R\$ 696.307 | +46% | -35% | -54% |
 | [IFR de Tendência](../setups/ifr-de-tendencia) | 155 | 32% | 2,94 | 0,26 | R\$ 651.211 | +44% | -12% | -24% |
 | [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | 51 | 37% | 3,42 | 0,61 | R\$ 442.363 | +34% | -9% | -13% |
-| [Primeira Vela de 80 Minutos](../setups/primeira-vela-80-min) ⚠️ | 95 | 22% | 5,47 | 0,31 | R\$ 385.557 | +30% | -18% | -22% |
+| [Primeira Vela de 80 Minutos](../setups/primeira-vela-80-min) ⚠️ | 95 | 22% | 5,49 | 0,31 | R\$ 392.517 | +31% | -18% | -22% |
 | [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 30 | 29% | 5,41 | 0,86 | R\$ 345.913 | +28% | -10% | -14% |
 | [Vai na Onda](../setups/vai-na-onda) | 236 | 36% | 2,15 | 0,11 | R\$ 323.051 | +26% | -27% | -33% |
 | [Explosão da Bollinger](../setups/explosao-da-bollinger) | 239 | 26% | 3,31 | 0,12 | R\$ 311.654 | +25% | -37% | -40% |
@@ -54,7 +54,7 @@ Arriscando **1% do capital por operação**, partindo de R\$ 100.000. Clique no 
 | [Pullback na Média](../setups/pullback-na-media) | 60 | 38% | 2,38 | 0,28 | R\$ 218.833 | +17% | -12% | -16% |
 | [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | 116 | 36% | 2,21 | 0,14 | R\$ 202.655 | +15% | -23% | -26% |
 | [Bandas de VWAP](../setups/bandas-de-vwap) | 310 | 25% | 3,30 | 0,04 | R\$ 166.815 | +11% | -27% | -28% |
-| [Pôr do Sol (17h45)](../setups/por-do-sol) | 99 | 54% | 1,28 | 0,07 | R\$ 137.833 | +6% | -10% | -5% |
+| [Pôr do Sol (17h45)](../setups/por-do-sol) | 100 | 54% | 1,28 | 0,07 | R\$ 137.853 | +6% | -10% | -6% |
 | [Rompimento da Média de 200](../setups/rompe-media-200) | 40 | 39% | 2,02 | 0,16 | R\$ 134.329 | +6% | -11% | -14% |
 | [Primeira Vela de Quinta](../setups/primeira-vela-de-quinta) ⚠️ | 22 | 63% | 0,93 | 0,21 | R\$ 125.274 | +5% | -6% | -7% |
 | [Pullback no 50% do dia](../setups/fibo-50-do-dia) | 45 | 42% | 1,87 | 0,08 | R\$ 116.895 | +3% | -4% | -7% |
@@ -80,7 +80,7 @@ A mesma carteira, com o mesmo acerto e o mesmo payoff, dá resultados muito dife
 > Escolher o modo é uma decisão maior do que escolher a carteira. A etapa [4 · Por que a carteira mais lisa rende mais](suavidade) mostra como traduzir isso para o limite de perda que *você* aguenta.
 
 ## Quais setups entregam o que prometem
-Esta tabela não é sobre quanto cada setup rende. É sobre **se a promessa de risco dele se cumpre**. Para cada setup, comparamos a pior queda das combinações que o incluem com a das que não o incluem, no período de teste — cada linha medida em 333 combinações.
+Esta tabela não é sobre quanto cada setup rende. É sobre **se a promessa de risco dele se cumpre**. Para cada setup, comparamos a pior queda das combinações que o incluem com a das que não o incluem, no período de teste — cada linha medida em 335 combinações.
 
 | Setup | Queda com ele | Sem ele | Diferença |  |
 |---|---|---|---|---|
@@ -90,22 +90,22 @@ Esta tabela não é sobre quanto cada setup rende. É sobre **se a promessa de r
 | [MACD na Tendência](../setups/macd-na-tendencia) | -31% | -28% | **-3 pontos** | decepciona |
 | [GPS de Médias](../setups/gps-de-medias) | -32% | -28% | **-3 pontos** | decepciona |
 | [Donchian com Médias](../setups/donchian-com-medias) | -31% | -29% | **-3 pontos** | neutro |
-| [Rompimento da Média de 200](../setups/rompe-media-200) | -30% | -28% | **-1 pontos** | neutro |
-| [Pullback na Média](../setups/pullback-na-media) | -30% | -28% | **-1 pontos** | neutro |
+| [Rompimento da Média de 200](../setups/rompe-media-200) | -30% | -28% | **-2 pontos** | neutro |
 | [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | -30% | -29% | **-1 pontos** | neutro |
+| [Pullback na Média](../setups/pullback-na-media) | -30% | -29% | **-1 pontos** | neutro |
 | [IFR de Tendência](../setups/ifr-de-tendencia) | -29% | -29% | **-1 pontos** | neutro |
-| [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | -29% | -29% | **-0 pontos** | neutro |
-| [Pullback no 50% do dia](../setups/fibo-50-do-dia) | -28% | -30% | **+1 pontos** | neutro |
-| [Vai na Onda](../setups/vai-na-onda) | -27% | -29% | **+3 pontos** | neutro |
+| [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | -29% | -29% | **+0 pontos** | neutro |
+| [Pullback no 50% do dia](../setups/fibo-50-do-dia) | -28% | -30% | **+2 pontos** | neutro |
+| [Vai na Onda](../setups/vai-na-onda) | -27% | -30% | **+3 pontos** | neutro |
 | [Pôr do Sol (17h45)](../setups/por-do-sol) | -27% | -30% | **+3 pontos** | entrega |
 | [Reversão com as Duas Médias](../setups/reversao-duas-medias) | -27% | -31% | **+4 pontos** | entrega |
 
 O extremo de cima é claro: as combinações que incluem `tendencia-forte-do-dia` caem 7 pontos a mais do que as que não o incluem.
 
 > [!example] E o que fizemos com essa informação: testamos
-> Tirar os piores do universo antes de escolher foi testado com 3 cortes: peneira 10 setups rende 2,86× o sorteio · peneira 11 setups rende 3,56× o sorteio · peneira 13 setups rende 3,65× o sorteio.
+> Tirar os piores do universo antes de escolher foi testado com 3 cortes: peneira 10 setups rende 2,23× o sorteio · peneira 11 setups rende 2,77× o sorteio · peneira 13 setups rende 2,85× o sorteio.
 >
-> Os cortes não se contradisseram, mas a regra adotada pelo método acabou sendo outra — *grupo de cima + menor cauda*, que rende 3,29× o sorteio. A melhor peneira rende mais que ela, e mesmo assim não foi adotada: entre regras estatisticamente indistinguíveis o desempate é o erro de calibração, não o retorno — e a adotada cumpre melhor a promessa de risco. A medida da tabela acima fica registrada porque é informação para você decidir, não porque virou regra.
+> Os cortes não se contradisseram, mas a regra adotada pelo método acabou sendo outra — *grupo de cima + menor cauda*, que rende 2,56× o sorteio. A melhor peneira rende mais que ela, e mesmo assim não foi adotada: entre regras estatisticamente indistinguíveis o desempate é o erro de calibração, não o retorno — e a adotada cumpre melhor a promessa de risco. A medida da tabela acima fica registrada porque é informação para você decidir, não porque virou regra.
 >
 > A etapa [6 · O método de escolha](o-metodo) tem a comparação completa.
 
