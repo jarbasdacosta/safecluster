@@ -37,6 +37,8 @@ O que a combinação compra é **suavidade**. E a etapa seguinte mostra por que 
 ## Quantos setups juntar
 Testamos combinações de 1 a 10 setups — 30.826 no total. Mais do que isso tem dois problemas: cada setup novo acrescenta menos suavidade que o anterior (os períodos ruins começam a se sobrepor), e na prática você precisa acompanhar todos eles todos os dias.
 
+
+A página da [carteira](../setups/carteira) mostra um total menor de combinações. Não é outro dado: lá as carteiras são montadas com menos setups e ordenadas pela nota de sobrevivência, que é uma segunda opinião. A recomendada sai daqui, da busca completa, e a página da carteira diz o seu limite e o seu total.
 | Setups na carteira | Quantas entre as escolhidas |
 |---|---|
 | 3 | 3 |

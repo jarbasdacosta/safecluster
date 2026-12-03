@@ -6,7 +6,7 @@ tags: [setup, carteira]
 
 **O que acontece quando os setups aprovados são operados juntos? A carteira divide o capital igualmente entre eles e testa todas as combinações, sempre comparando com o CDI e com o Ibovespa comprado.**
 
-*Página gerada em 03/12/2026 17:26 BRT · dados de 01/11/2021 a 02/12/2026 · [voltar para todos os setups](./)*
+*Página gerada em 03/12/2026 17:37 BRT · dados de 01/11/2021 a 02/12/2026 · [voltar para todos os setups](./)*
 
 > [!success] Em resumo: com R\$ 10.000, operando os 17 setups juntos (capital dividido igualmente, capital no CDI)
 > - **R\$ 40.924** (+32% ao ano · pior queda −12% · Sharpe 1,24)
@@ -279,6 +279,8 @@ A pergunta que a nota tenta responder não é *qual rendeu mais*. É **qual tem 
 A régua é **fixa**: a nota de uma combinação não depende de quais outras existem, então a primeira pela nota só troca quando os números dela mudam. Até 06/11/2026 a nota era a média das *posições* no ranking, e bastava um setup novo ser aprovado — trazendo milhares de combinações para o conjunto — para a recomendada mudar sem que nada nela tivesse piorado.
 
 Das **9.403** combinações possíveis, a tabela mostra as **30 melhores**.
+
+*Por que o [ranking de carteiras](../entender/o-ranking) fala em 30.826 combinações e esta página em 9.403: as duas contas estão certas e medem coisas diferentes. Esta página monta as carteiras de 1 a 5 setups e as ordena pela nota de sobrevivência, que desde 03/12/2026 é uma segunda opinião. O motor busca de 1 a 10 setups, e é dele que sai a recomendada. [Por que combinar](../entender/por-que-combinar) explica o limite de 10.*
 
 | # · nota | Combinação | **⭐ 1% por setup: ao ano · queda** | ⭐ 1% dividido: ao ano · queda | Sobrevivência no treino: ret÷queda · dias no vermelho · pior 60 d | Pior ano · correlação |
 |---|---|---|---|---|---|
