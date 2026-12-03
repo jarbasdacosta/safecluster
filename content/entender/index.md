@@ -41,15 +41,15 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 |---|---|
 | Período estudado | 26/10/2021 a 02/12/2026 (5,1 anos, 1.267 dias de bolsa) |
 | Setups testados | 18 — 16 entram nas combinações |
-| Combinações avaliadas | 6.868 (de 2 a 5 setups cada) — 1.640 cabem no limite de perda |
+| Combinações avaliadas | 58.650 (de 1 a 10 setups cada) — 164 cabem no limite de perda |
 | Capital de partida | R\$ 100.000 |
 | Custo por operação | 15 pontos, já descontados de todo resultado |
-| Alvo de calibração da queda | 40% do patrimônio (50% no extremo) |
-| Queda esperada operando à frente | **48%** — o alvo vezes a degradação medida (1,20×) |
+| Alvo de calibração da queda | 24% do patrimônio (33% no extremo) |
+| Queda esperada operando à frente | **25%** — o alvo vezes a degradação medida (1,06×) |
 
 > [!warning] O alvo de queda não é uma promessa
-> 40% é o número para o qual o risco de cada carteira é calibrado **usando o passado**. Quando esse mesmo procedimento é testado de verdade — calibrar só com os dados antigos e aplicar adiante — a queda que vem é maior.
+> 24% é o número para o qual o risco de cada carteira é calibrado **usando o passado**. Quando esse mesmo procedimento é testado de verdade — calibrar só com os dados antigos e aplicar adiante — a queda que vem é maior.
 >
 > Por isso as duas linhas acima são diferentes, e é a segunda que vale para quem vai operar. A [etapa 10](entender/limites) mostra a medição.
 
-*Gerado em 02/12/2026 20:41 a partir dos dados de 02/12/2026.*
+*Gerado em 02/12/2026 22:12 a partir dos dados de 02/12/2026.*

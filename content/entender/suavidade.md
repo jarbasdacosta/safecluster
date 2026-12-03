@@ -13,16 +13,16 @@ Esta é a etapa que explica o método inteiro. Se você ler só uma, leia esta.
 > Então a carteira mais lisa não é a mais conservadora. Bem usada, ela é a que rende mais.
 
 ## O exemplo
-Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma até as duas caírem exatamente **40%** — o mesmo desconforto, para ninguém levar vantagem por estar apostando mais alto:
+Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma até as duas caírem exatamente **24%** — o mesmo desconforto, para ninguém levar vantagem por estar apostando mais alto:
 
-| Carteira | Risco por operação para cair 40% | Virou | Por ano |
+| Carteira | Risco por operação para cair 24% | Virou | Por ano |
 |---|---|---|---|
-| ifr + pullback + reversao + rompimento + tendencia | **1,24%** | R\$ 33.237.877 | +212% |
-| gps + por + pullback + reversao + rompimento | **1,63%** | R\$ 18.644.904 | +179% |
+| macd + por + pullback + reversao + rompimento | **1,51%** | R\$ 19.259.158 | +180% |
+| fibo + macd + pullback + reversao + rompe | **1,29%** | R\$ 8.194.608 | +137% |
 
-Mesma dor exata — as duas caem 40% — e a primeira termina com **1,8 vezes mais dinheiro**.
+Mesma dor exata — as duas caem 24% — e a primeira termina com **2,4 vezes mais dinheiro**.
 
-Nesta rodada as duas suportam risco parecido (1,24% e 1,63%), então a diferença de resultado vem mais da qualidade das operações que da suavidade. O mecanismo descrito abaixo continua valendo, mas neste conjunto de carteiras ele está menos visível.
+Nesta rodada as duas suportam risco parecido (1,51% e 1,29%), então a diferença de resultado vem mais da qualidade das operações que da suavidade. O mecanismo descrito abaixo continua valendo, mas neste conjunto de carteiras ele está menos visível.
 
 > [!note] Por que uma suporta mais que a outra
 > Porque a pior queda não vem do tamanho da aposta sozinho — vem do tamanho da aposta **multiplicado pelo quanto a carteira tropeça**. Uma carteira cujos erros vêm espalhados pode apostar alto e ainda assim nunca acumular uma sequência funda. Uma cujos erros vêm agrupados chega na mesma queda apostando muito menos.
@@ -34,23 +34,23 @@ Quase toda comparação de estratégias que você vai encontrar — inclusive as
 
 Com risco fixo, a carteira que mais rende é tipicamente a que balança mais, porque balançar mais com aposta igual produz números maiores — e também quedas maiores. **Você acaba premiando a mais alavancada e chamando isso de competência.** A comparação só fica honesta quando todas são ajustadas para doerem igual.
 
-As seis melhores quando se compara a 1% fixo, e onde elas ficam quando todas são postas a cair 40%:
+As seis melhores quando se compara a 1% fixo, e onde elas ficam quando todas são postas a cair 24%:
 
-| A 1% fixo | Carteira | Virou a 1% | Ordenando por 40% | Virou a 40% |
+| A 1% fixo | Carteira | Virou a 1% | Ordenando por 24% | Virou a 24% |
 |---|---|---|---|---|
-| 1º | ifr + pullback + reversao + rompimento + tendencia | R\$ 31.670.125 | 1º | R\$ 33.237.877 |
-| 2º | ifr + reversao + rompe + rompimento + tendencia | R\$ 28.070.888 | 4º | R\$ 29.319.959 |
-| 3º | fibo + ifr + reversao + rompimento + tendencia | R\$ 28.001.125 | 2º | R\$ 29.891.617 |
-| 4º | ifr + reversao + rompimento + tendencia | R\$ 27.346.824 | 3º | R\$ 29.874.284 |
-| 5º | ifr + macd + por + reversao + tendencia | R\$ 26.568.274 | 5º | R\$ 28.720.987 |
-| 6º | macd + pullback + reversao + rompimento + tendencia | R\$ 26.206.255 | 6º | R\$ 27.583.369 |
+| 1º | fibo + macd + por + pullback + reversao + rompe + rompimento | R\$ 14.465.484 | 6º | R\$ 15.900.553 |
+| 2º | fibo + macd + por + pullback + reversao + rompimento | R\$ 12.467.287 | 3º | R\$ 18.581.529 |
+| 3º | fibo + macd + pullback + reversao + rompe + rompimento | R\$ 12.353.297 | 10º | R\$ 13.900.659 |
+| 4º | macd + por + pullback + reversao + rompimento | R\$ 11.392.650 | 1º | R\$ 19.259.158 |
+| 5º | macd + pullback + reversao + rompe + rompimento | R\$ 11.276.371 | 5º | R\$ 16.099.986 |
+| 6º | fibo + macd + pullback + reversao + rompimento | R\$ 10.339.835 | 4º | R\$ 17.404.386 |
 
-3 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
+5 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
 
 ## Como você usa isso na prática
-Cada carteira do [ranking](o-ranking) traz a linha **no limite**: o risco por operação que põe aquela carteira na sua tolerância de 40%, e quanto ela rende assim. Em vez de escolher 1% ou 2% no escuro e descobrir depois quanto dói, você parte da dor que aceita e lê o risco que corresponde.
+Cada carteira do [ranking](o-ranking) traz a linha **no limite**: o risco por operação que põe aquela carteira na sua tolerância de 24%, e quanto ela rende assim. Em vez de escolher 1% ou 2% no escuro e descobrir depois quanto dói, você parte da dor que aceita e lê o risco que corresponde.
 
-Com um aviso importante, que a etapa [10 · O que pode dar errado](limites) detalha: esse número foi calibrado no passado, e o passado foi mais gentil que o futuro. Calibrar para 40% entregou 48% quando testado de verdade — então **calibra-se para 33% para viver 40%**.
+Com um aviso importante, que a etapa [10 · O que pode dar errado](limites) detalha: esse número foi calibrado no passado, e o passado foi mais gentil que o futuro. Calibrar para 24% entregou 25% quando testado de verdade — então **calibra-se para 23% para viver 24%**.
 
 ---
 

@@ -4,7 +4,7 @@ date: 2026-12-02
 description: "A curva de capital com contratos inteiros e teto de liquidez, ao lado da fracionária que os outros gráficos usam"
 ---
 
-*Carteira operada (ifr, pullback, rompimento) · 1359 operações de 26/10/2021 a 02/12/2026 · risco de 2,23% por operação · capital inicial R\$ 100.000*
+*Carteira operada (ifr, pullback, rompimento) · 1359 operações de 26/10/2021 a 02/12/2026 · risco de 1,22% por operação · capital inicial R\$ 100.000*
 
 Os gráficos de capital deste site usam **contratos fracionários**. É a régua certa para calibrar risco, e tem uma propriedade que convém saber: **ela nunca zera**. Sempre sobra uma fração de contrato para arriscar. A conta que você executaria não tem essa saída — ou são 3 contratos, ou são 4, e abaixo de 1 não existe.
 
@@ -16,14 +16,14 @@ Esta página mostra as duas no mesmo eixo.
 
 | | lote inteiro | fracionário |
 |---|---:|---:|
-| Capital final | **R\$ 20.479.428** | R\$ 551.945.778 |
-| Quantas vezes maior | — | **27,0x** |
+| Capital final | **R\$ 11.151.508** | R\$ 15.737.121 |
+| Quantas vezes maior | — | **1,4x** |
 | Chegou a zerar | não | impossível por construção |
-| Operações no teto de 2.000 contratos | **582 de 1.359 (43%)** | sem teto |
+| Operações no teto de 2.000 contratos | **35 de 1.359 (3%)** | sem teto |
 
 ## O que isso quer dizer na prática
 
-**O teto de contratos é o que separa as duas curvas.** Em 43% das operações a posição travou em 2.000 contratos: ali o risco de 2,23% por operação **não foi aplicado**, porque a conta pedia mais contratos do que o teto permite. Dali em diante o capital cresce e a posição não, então o retorno percentual encolhe conforme a conta engorda.
+**O teto de contratos é o que separa as duas curvas.** Em 3% das operações a posição travou em 2.000 contratos: ali o risco de 1,22% por operação **não foi aplicado**, porque a conta pedia mais contratos do que o teto permite. Dali em diante o capital cresce e a posição não, então o retorno percentual encolhe conforme a conta engorda.
 
 **Por isso o múltiplo da curva fracionária não é uma meta.** Ele descreve uma carteira sem limite de tamanho, que não existe no mini índice. O número que vale para planejar é o da coluna da esquerda.
 
