@@ -17,10 +17,10 @@ Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma a
 
 | Carteira | Risco por operação para cair 24% | Virou (com teto) | Por ano (sem teto) |
 |---|---|---|---|
-| macd + pullback + reversao + rompimento | **1,51%** | R\$ 18.702.579 | +281% |
-| fibo + ifr + pullback + rompe + rompimento | **0,92%** | R\$ 6.788.101 | +134% |
+| macd + pullback + reversao + rompimento | **1,51%** | R\$ 18.411.671 | +279% |
+| fibo + ifr + pullback + rompe + rompimento | **0,92%** | R\$ 6.723.991 | +133% |
 
-Mesma dor exata — as duas caem 24% — e a primeira termina com **2,8 vezes mais dinheiro**.
+Mesma dor exata — as duas caem 24% — e a primeira termina com **2,7 vezes mais dinheiro**.
 
 A explicação está na coluna do meio: a primeira **suporta 1,6 vezes mais risco por operação** antes de chegar na mesma queda. Ela é mais lisa, e ser mais lisa é uma licença para apostar mais alto.
 
@@ -38,12 +38,12 @@ As seis melhores quando se compara a 1% fixo, e onde elas ficam quando todas sã
 
 | A 1% fixo | Carteira | Virou a 1% | Posição no ranking | Virou a 24% (com teto) |
 |---|---|---|---|---|
-| 1º | ifr + pullback + reversao + rompimento | R\$ 15.397.930 | 2º | R\$ 22.210.344 |
-| 2º | fibo + macd + pullback + reversao + rompe + rompimento | R\$ 12.353.297 | 11º | R\$ 13.900.659 |
-| 3º | macd + pullback + reversao + rompe + rompimento | R\$ 11.276.371 | 9º | R\$ 16.099.986 |
-| 4º | fibo + macd + pullback + reversao + rompimento | R\$ 10.339.835 | 6º | R\$ 17.404.386 |
+| 1º | ifr + pullback + reversao + rompimento | R\$ 15.243.706 | 2º | R\$ 22.056.120 |
+| 2º | fibo + macd + pullback + reversao + rompe + rompimento | R\$ 12.228.726 | 11º | R\$ 13.753.176 |
+| 3º | macd + pullback + reversao + rompe + rompimento | R\$ 11.162.910 | 9º | R\$ 15.907.456 |
+| 4º | fibo + macd + pullback + reversao + rompimento | R\$ 10.235.922 | 6º | R\$ 17.176.860 |
 | 5º | extremos + fibo + pullback + reversao + rompe + rompimento | R\$ 9.627.227 | 12º | R\$ 12.459.141 |
-| 6º | macd + pullback + reversao + rompimento | R\$ 9.175.768 | 1º | R\$ 18.702.579 |
+| 6º | macd + pullback + reversao + rompimento | R\$ 9.083.540 | 1º | R\$ 18.411.671 |
 
 6 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
 

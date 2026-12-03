@@ -15,26 +15,26 @@ As **20 carteiras** que o método escolheu, usando só o período de treino. Est
 ## A tabela
 | # | Carteira | Setups | Ops/ano | Risco/op para 24% | Virou (com teto) | Por ano (sem teto) | Queda real no teste |
 |---|---|---|---|---|---|---|---|
-| **1º** | macd + pullback + reversao + rompimento | 4 | 322 | **1,51%** | R\$ 18.702.579 | +281% | -24% |
-| **2º** ⭐ | ifr + pullback + reversao + rompimento | 4 | 297 | **1,23%** | R\$ 22.210.344 | +266% | -29% |
+| **1º** | macd + pullback + reversao + rompimento | 4 | 322 | **1,51%** | R\$ 18.411.671 | +279% | -24% |
+| **2º** ⭐ | ifr + pullback + reversao + rompimento | 4 | 297 | **1,23%** | R\$ 22.056.120 | +265% | -29% |
 | **3º** | pullback + reversao + rompe + rompimento | 4 | 182 | **1,72%** | R\$ 13.781.806 | +249% | -25% |
-| **4º** | fibo + ifr + pullback + reversao | 4 | 290 | **1,57%** | R\$ 17.273.136 | +239% | -25% |
-| **5º** | ifr + pullback + reversao + rompe | 4 | 286 | **1,50%** | R\$ 17.029.411 | +234% | -28% |
-| **6º** | fibo + macd + pullback + reversao + rompimento | 5 | 366 | **1,28%** | R\$ 17.404.386 | +229% | -24% |
-| **7º** | ifr + reversao + rompimento | 3 | 237 | **1,28%** | R\$ 16.678.684 | +216% | -28% |
-| **8º** | pullback + reversao + rompimento | 3 | 142 | **1,70%** | R\$ 12.555.112 | +214% | -16% |
-| **9º** | macd + pullback + reversao + rompe + rompimento | 5 | 362 | **1,18%** | R\$ 16.099.986 | +210% | -31% |
+| **4º** | fibo + ifr + pullback + reversao | 4 | 290 | **1,57%** | R\$ 17.118.912 | +237% | -25% |
+| **5º** | ifr + pullback + reversao + rompe | 4 | 286 | **1,50%** | R\$ 16.875.187 | +233% | -28% |
+| **6º** | fibo + macd + pullback + reversao + rompimento | 5 | 366 | **1,28%** | R\$ 17.176.860 | +228% | -24% |
+| **7º** | ifr + reversao + rompimento | 3 | 237 | **1,28%** | R\$ 16.524.460 | +215% | -28% |
+| **8º** | pullback + reversao + rompimento | 3 | 142 | **1,70%** | R\$ 12.555.112 | +213% | -16% |
+| **9º** | macd + pullback + reversao + rompe + rompimento | 5 | 362 | **1,18%** | R\$ 15.907.456 | +209% | -31% |
 | **10º** | fibo + pullback + reversao + rompe + rompimento | 5 | 227 | **1,43%** | R\$ 12.888.153 | +202% | -22% |
-| **11º** | fibo + macd + pullback + reversao + rompe + rompimento | 6 | 407 | **1,05%** | R\$ 13.900.659 | +186% | -29% |
+| **11º** | fibo + macd + pullback + reversao + rompe + rompimento | 6 | 407 | **1,05%** | R\$ 13.753.176 | +185% | -29% |
 | **12º** | extremos + fibo + pullback + reversao + rompe + rompimento | 6 | 343 | **1,11%** | R\$ 12.459.141 | +179% | -30% |
 | **13º** | fibo + pullback + reversao + rompimento | 4 | 186 | **1,39%** | R\$ 10.257.644 | +170% | -16% |
-| **14º** · balizador | ifr + pullback + rompimento | 3 | 266 | **1,22%** | R\$ 11.144.281 | +170% | -33% |
-| **15º** | macd + pullback + reversao + rompe | 4 | 311 | **1,47%** | R\$ 9.450.679 | +161% | -32% |
-| **16º** | fibo + ifr + pullback + rompimento | 4 | 311 | **1,12%** | R\$ 9.966.342 | +159% | -32% |
-| **17º** | fibo + macd + pullback + reversao | 4 | 315 | **1,49%** | R\$ 8.936.963 | +155% | -28% |
+| **14º** · balizador | ifr + pullback + rompimento | 3 | 266 | **1,22%** | R\$ 10.998.148 | +169% | -33% |
+| **15º** | macd + pullback + reversao + rompe | 4 | 311 | **1,47%** | R\$ 9.310.833 | +160% | -32% |
+| **16º** | fibo + ifr + pullback + rompimento | 4 | 311 | **1,12%** | R\$ 9.848.421 | +158% | -32% |
+| **17º** | fibo + macd + pullback + reversao | 4 | 315 | **1,49%** | R\$ 8.802.498 | +154% | -28% |
 | **18º** | extremos + fibo + pullback + reversao + rompimento | 5 | 303 | **1,05%** | R\$ 8.893.629 | +149% | -30% |
-| **19º** | fibo + macd + pullback + reversao + rompe | 5 | 355 | **1,29%** | R\$ 8.194.608 | +145% | -31% |
-| **20º** | fibo + ifr + pullback + rompe + rompimento | 5 | 351 | **0,92%** | R\$ 6.788.101 | +134% | -32% |
+| **19º** | fibo + macd + pullback + reversao + rompe | 5 | 355 | **1,29%** | R\$ 8.088.437 | +144% | -31% |
+| **20º** | fibo + ifr + pullback + rompe + rompimento | 5 | 351 | **0,92%** | R\$ 6.723.991 | +133% | -32% |
 
 > [!info] Duas colunas de retorno, duas perguntas
 > **Por ano (sem teto)** responde *quanto a carteira rende*: o retorno composto ao ano com a posição acompanhando o capital, sem limite de contratos. Não depende de quanto dinheiro a pessoa tem, e **é por ele que a tabela está ordenada**.
@@ -85,7 +85,7 @@ As mesmas carteiras, na mesma ordem, vistas por outro lado: não quanto rendem a
 > [!success] A carteira em operação está entre as escolhidas
 > **ifr + pullback + reversao + rompimento** (a 2ª da tabela, marcada com ⭐) é a que está sendo operada ao vivo — e o método chegou a ela sozinho, olhando só o período de treino.
 >
-> No treino ela ficou 1ª em retorno e 70ª em queda entre as 85 que cabem no limite de perda. Ajustada para cair 24%, ela suporta 1,23% de risco por operação e termina com R\$ 22.210.344.
+> No treino ela ficou 1ª em retorno e 70ª em queda entre as 85 que cabem no limite de perda. Ajustada para cair 24%, ela suporta 1,23% de risco por operação e termina com R\$ 22.056.120.
 >
 > Cumpriu a promessa melhor que 11 das 19 outras: prometia -24% e viveu -29% no teste.
 >
@@ -96,17 +96,17 @@ A coluna da direita é a mais importante e a menos agradável: é a queda que a 
 ## Cada carteira em detalhe
 
 <details>
-<summary><b>1º · macd + pullback + reversao + rompimento — R\$ 18.702.579 aos 24%</b></summary>
+<summary><b>1º · macd + pullback + reversao + rompimento — R\$ 18.411.671 aos 24%</b></summary>
 
 **Setups:** [MACD na Tendência](../setups/macd-na-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias) · [Rompimento da Bollinger](../setups/rompimento-da-bollinger)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,25% | R\$ 312.140 | +25% | -4% | -6% | 99 dias | 78% | 5 → 20 | 0% |
-| **1%** | 1,00% | R\$ 9.175.768 | +143% | -18% | -23% | 99 dias | 75% | 23 → 1997 | 0% |
-| **2%** | 2,00% | R\$ 21.692.845 | +187% | -31% | -42% | 114 dias | 75% | 46 → 2000 | 41% |
+| **dividido** | 0,25% | R\$ 311.461 | +25% | -4% | -6% | 99 dias | 78% | 5 → 20 | 0% |
+| **1%** | 1,00% | R\$ 9.083.540 | +142% | -18% | -22% | 99 dias | 75% | 23 → 1997 | 0% |
+| **2%** | 2,00% | R\$ 21.342.274 | +186% | -31% | -40% | 114 dias | 75% | 46 → 2000 | 41% |
 | **honesto** | **1,49%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,51%** | R\$ 18.702.579 | +179% | -24% (pior ano -24%) | -32% | 99 dias | 76% | 35 → 2000 | 19% |
-| no extremo | 2,17% | R\$ 22.185.552 | +188% | -33% | — | — | — | — | — |
+| **no limite** | **1,51%** | R\$ 18.411.671 | +178% | -24% (pior ano -24%) | -34% | 99 dias | 76% | 35 → 2000 | 19% |
+| no extremo | 2,17% | R\$ 21.834.980 | +187% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -24% em vez dos 24% prometidos (1,02× mais queda).
 
@@ -116,7 +116,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +207% | +95% | +133% | +198% | +98% |
+| Rendeu | +207% | +95% | +133% | +198% | +96% |
 | Pior queda do ano | -14% | -13% | -12% | -15% | -18% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -127,24 +127,24 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | Queda que ele prometia | -24% |
 | Queda que ele entregou no teste | **-24%** |
 | Pela régua do pior ano, só para comparar | prometia -24% · entregou -24% |
-| Capital no teste | 54× o inicial |
+| Capital no teste | 53× o inicial |
 | Queda no primeiro ano, saindo de R\$ 100.000 | — |
 | Operações no teto de contratos, no primeiro ano | — |
 
 </details>
 
 <details>
-<summary><b>2º · ifr + pullback + reversao + rompimento — R\$ 22.210.344 aos 24%</b></summary>
+<summary><b>2º · ifr + pullback + reversao + rompimento — R\$ 22.056.120 aos 24%</b></summary>
 
 **Setups:** [IFR de Tendência](../setups/ifr-de-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias) · [Rompimento da Bollinger](../setups/rompimento-da-bollinger)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,25% | R\$ 387.423 | +30% | -5% | -7% | 89 dias | 81% | 5 → 23 | 0% |
-| **1%** | 1,00% | R\$ 15.397.930 | +168% | -20% | -25% | 89 dias | 81% | 21 → 2000 | 5% |
-| **2%** | 2,00% | R\$ 27.847.687 | +202% | -32% | -44% | 113 dias | 76% | 43 → 2000 | 61% |
+| **dividido** | 0,25% | R\$ 386.494 | +30% | -5% | -7% | 89 dias | 81% | 5 → 23 | 0% |
+| **1%** | 1,00% | R\$ 15.243.706 | +168% | -20% | -25% | 89 dias | 81% | 21 → 2000 | 6% |
+| **2%** | 2,00% | R\$ 27.693.463 | +201% | -32% | -45% | 113 dias | 76% | 43 → 2000 | 61% |
 | **honesto** | **1,02%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,23%** | R\$ 22.210.344 | +188% | -24% (pior ano -23%) | -31% | 89 dias | 81% | 26 → 2000 | 25% |
-| no extremo | 1,79% | R\$ 26.642.537 | +199% | -33% | — | — | — | — | — |
+| **no limite** | **1,23%** | R\$ 22.056.120 | +188% | -24% (pior ano -23%) | -30% | 89 dias | 81% | 26 → 2000 | 25% |
+| no extremo | 1,79% | R\$ 26.488.313 | +198% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -29% em vez dos 24% prometidos (1,20× mais queda).
 
@@ -154,7 +154,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +401% | +118% | +123% | +224% | +91% |
+| Rendeu | +401% | +118% | +123% | +224% | +89% |
 | Pior queda do ano | -15% | -15% | -9% | -13% | -20% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -165,7 +165,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | Queda que ele prometia | -24% |
 | Queda que ele entregou no teste | **-29%** |
 | Pela régua do pior ano, só para comparar | prometia -24% · entregou -27% |
-| Capital no teste | 71× o inicial |
+| Capital no teste | 70× o inicial |
 | Queda no primeiro ano, saindo de R\$ 100.000 | -15% |
 | Operações no teto de contratos, no primeiro ano | 0% |
 
@@ -182,7 +182,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | **2%** | 2,00% | R\$ 14.145.166 | +164% | -32% | -38% | 149 dias | 68% | 46 → 2000 | 33% |
 | **honesto** | **1,68%** | — | — | 24% à frente | — | — | — | — | — |
 | **no limite** | **1,72%** | R\$ 13.781.806 | +163% | -24% (pior ano -24%) | -32% | 123 dias | 71% | 39 → 2000 | 20% |
-| no extremo | 2,46% | R\$ 15.431.685 | +169% | -33% | — | — | — | — | — |
+| no extremo | 2,46% | R\$ 15.431.685 | +168% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -25% em vez dos 24% prometidos (1,03× mais queda).
 
@@ -210,17 +210,17 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 </details>
 
 <details>
-<summary><b>4º · fibo + ifr + pullback + reversao — R\$ 17.273.136 aos 24%</b></summary>
+<summary><b>4º · fibo + ifr + pullback + reversao — R\$ 17.118.912 aos 24%</b></summary>
 
 **Setups:** [Pullback no 50% do dia](../setups/fibo-50-do-dia) · [IFR de Tendência](../setups/ifr-de-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,25% | R\$ 274.739 | +22% | -4% | -7% | 102 dias | 79% | 5 → 15 | 0% |
-| **1%** | 1,00% | R\$ 5.772.128 | +121% | -15% | -27% | 102 dias | 79% | 21 → 1344 | 0% |
-| **2%** | 2,00% | R\$ 20.468.793 | +184% | -28% | -48% | 160 dias | 73% | 43 → 2000 | 37% |
+| **dividido** | 0,25% | R\$ 274.096 | +22% | -4% | -7% | 102 dias | 79% | 5 → 15 | 0% |
+| **1%** | 1,00% | R\$ 5.712.995 | +121% | -15% | -26% | 102 dias | 79% | 21 → 1344 | 0% |
+| **2%** | 2,00% | R\$ 20.314.569 | +183% | -28% | -46% | 160 dias | 73% | 43 → 2000 | 38% |
 | **honesto** | **1,49%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,57%** | R\$ 17.273.136 | +175% | -24% (pior ano -23%) | -38% | 102 dias | 75% | 34 → 2000 | 19% |
-| no extremo | 2,28% | R\$ 21.902.299 | +188% | -33% | — | — | — | — | — |
+| **no limite** | **1,57%** | R\$ 17.118.912 | +174% | -24% (pior ano -23%) | -36% | 102 dias | 75% | 34 → 2000 | 19% |
+| no extremo | 2,28% | R\$ 21.748.075 | +187% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -25% em vez dos 24% prometidos (1,05× mais queda).
 
@@ -230,7 +230,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +374% | +73% | +65% | +112% | +104% |
+| Rendeu | +374% | +73% | +65% | +112% | +102% |
 | Pior queda do ano | -14% | -13% | -12% | -10% | -14% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -248,17 +248,17 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 </details>
 
 <details>
-<summary><b>5º · ifr + pullback + reversao + rompe — R\$ 17.029.411 aos 24%</b></summary>
+<summary><b>5º · ifr + pullback + reversao + rompe — R\$ 16.875.187 aos 24%</b></summary>
 
 **Setups:** [IFR de Tendência](../setups/ifr-de-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias) · [Rompimento da Média de 200](../setups/rompe-media-200)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,25% | R\$ 285.978 | +23% | -4% | -7% | 105 dias | 78% | 5 → 16 | 0% |
-| **1%** | 1,00% | R\$ 6.579.960 | +127% | -16% | -26% | 105 dias | 76% | 21 → 1534 | 0% |
-| **2%** | 2,00% | R\$ 19.511.376 | +181% | -30% | -46% | 160 dias | 70% | 43 → 2000 | 44% |
+| **dividido** | 0,25% | R\$ 285.264 | +23% | -4% | -7% | 105 dias | 78% | 5 → 16 | 0% |
+| **1%** | 1,00% | R\$ 6.512.264 | +127% | -16% | -26% | 105 dias | 76% | 21 → 1534 | 0% |
+| **2%** | 2,00% | R\$ 19.357.152 | +181% | -30% | -47% | 160 dias | 70% | 43 → 2000 | 44% |
 | **honesto** | **1,29%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,50%** | R\$ 17.029.411 | +174% | -24% (pior ano -24%) | -35% | 123 dias | 73% | 32 → 2000 | 18% |
-| no extremo | 2,14% | R\$ 20.414.476 | +184% | -33% | — | — | — | — | — |
+| **no limite** | **1,50%** | R\$ 16.875.187 | +173% | -24% (pior ano -24%) | -36% | 123 dias | 73% | 32 → 2000 | 18% |
+| no extremo | 2,14% | R\$ 20.260.252 | +183% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -28% em vez dos 24% prometidos (1,16× mais queda).
 
@@ -268,7 +268,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +375% | +97% | +63% | +142% | +91% |
+| Rendeu | +375% | +97% | +63% | +142% | +89% |
 | Pior queda do ano | -10% | -13% | -13% | -13% | -16% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -286,17 +286,17 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 </details>
 
 <details>
-<summary><b>6º · fibo + macd + pullback + reversao + rompimento — R\$ 17.404.386 aos 24%</b></summary>
+<summary><b>6º · fibo + macd + pullback + reversao + rompimento — R\$ 17.176.860 aos 24%</b></summary>
 
 **Setups:** [Pullback no 50% do dia](../setups/fibo-50-do-dia) · [MACD na Tendência](../setups/macd-na-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias) · [Rompimento da Bollinger](../setups/rompimento-da-bollinger)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,20% | R\$ 252.667 | +20% | -3% | -5% | 89 dias | 78% | 4 → 13 | 0% |
-| **1%** | 1,00% | R\$ 10.339.835 | +148% | -20% | -23% | 103 dias | 75% | 23 → 2000 | 0% |
-| **2%** | 2,00% | R\$ 22.739.829 | +190% | -31% | -41% | 123 dias | 70% | 46 → 2000 | 39% |
+| **dividido** | 0,20% | R\$ 252.328 | +20% | -3% | -5% | 89 dias | 78% | 4 → 13 | 0% |
+| **1%** | 1,00% | R\$ 10.235.922 | +148% | -20% | -22% | 103 dias | 75% | 23 → 2000 | 0% |
+| **2%** | 2,00% | R\$ 22.389.258 | +189% | -31% | -40% | 123 dias | 70% | 46 → 2000 | 39% |
 | **honesto** | **1,28%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,28%** | R\$ 17.404.386 | +175% | -24% (pior ano -24%) | -28% | 103 dias | 75% | 29 → 2000 | 7% |
-| no extremo | 1,86% | R\$ 22.112.429 | +188% | -33% | — | — | — | — | — |
+| **no limite** | **1,28%** | R\$ 17.176.860 | +174% | -24% (pior ano -24%) | -29% | 103 dias | 75% | 29 → 2000 | 7% |
+| no extremo | 1,86% | R\$ 21.761.858 | +187% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -24% em vez dos 24% prometidos (1,00× mais queda).
 
@@ -306,7 +306,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +235% | +92% | +137% | +214% | +93% |
+| Rendeu | +235% | +92% | +137% | +214% | +91% |
 | Pior queda do ano | -17% | -14% | -13% | -15% | -20% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -324,17 +324,17 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 </details>
 
 <details>
-<summary><b>7º · ifr + reversao + rompimento — R\$ 16.678.684 aos 24%</b></summary>
+<summary><b>7º · ifr + reversao + rompimento — R\$ 16.524.460 aos 24%</b></summary>
 
 **Setups:** [IFR de Tendência](../setups/ifr-de-tendencia) · [Reversão com as Duas Médias](../setups/reversao-duas-medias) · [Rompimento da Bollinger](../setups/rompimento-da-bollinger)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,33% | R\$ 482.067 | +36% | -6% | -9% | 97 dias | 75% | 7 → 37 | 0% |
-| **1%** | 1,00% | R\$ 9.055.563 | +142% | -19% | -24% | 97 dias | 73% | 21 → 2000 | 0% |
-| **2%** | 2,00% | R\$ 23.120.109 | +191% | -29% | -43% | 110 dias | 73% | 43 → 2000 | 44% |
+| **dividido** | 0,33% | R\$ 480.496 | +36% | -6% | -9% | 97 dias | 75% | 7 → 37 | 0% |
+| **1%** | 1,00% | R\$ 8.960.869 | +141% | -19% | -24% | 97 dias | 73% | 21 → 2000 | 0% |
+| **2%** | 2,00% | R\$ 22.965.885 | +190% | -29% | -43% | 110 dias | 73% | 43 → 2000 | 44% |
 | **honesto** | **1,09%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,28%** | R\$ 16.678.684 | +173% | -24% (pior ano -24%) | -31% | 97 dias | 73% | 27 → 2000 | 17% |
-| no extremo | 1,84% | R\$ 22.398.092 | +189% | -33% | — | — | — | — | — |
+| **no limite** | **1,28%** | R\$ 16.524.460 | +172% | -24% (pior ano -24%) | -30% | 97 dias | 73% | 27 → 2000 | 17% |
+| no extremo | 1,84% | R\$ 22.243.868 | +188% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -28% em vez dos 24% prometidos (1,18× mais queda).
 
@@ -344,7 +344,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +229% | +97% | +130% | +213% | +104% |
+| Rendeu | +229% | +97% | +130% | +213% | +102% |
 | Pior queda do ano | -15% | -12% | -9% | -12% | -19% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -355,7 +355,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | Queda que ele prometia | -24% |
 | Queda que ele entregou no teste | **-28%** |
 | Pela régua do pior ano, só para comparar | prometia -24% · entregou -28% |
-| Capital no teste | 59× o inicial |
+| Capital no teste | 58× o inicial |
 | Queda no primeiro ano, saindo de R\$ 100.000 | — |
 | Operações no teto de contratos, no primeiro ano | — |
 
@@ -400,17 +400,17 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 </details>
 
 <details>
-<summary><b>9º · macd + pullback + reversao + rompe + rompimento — R\$ 16.099.986 aos 24%</b></summary>
+<summary><b>9º · macd + pullback + reversao + rompe + rompimento — R\$ 15.907.456 aos 24%</b></summary>
 
 **Setups:** [MACD na Tendência](../setups/macd-na-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias) · [Rompimento da Média de 200](../setups/rompe-media-200) · [Rompimento da Bollinger](../setups/rompimento-da-bollinger)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,20% | R\$ 259.244 | +21% | -4% | -5% | 89 dias | 78% | 4 → 14 | 0% |
-| **1%** | 1,00% | R\$ 11.276.371 | +153% | -23% | -25% | 97 dias | 78% | 23 → 2000 | 1% |
-| **2%** | 2,00% | R\$ 21.651.228 | +187% | -31% | -44% | 158 dias | 71% | 46 → 2000 | 46% |
+| **dividido** | 0,20% | R\$ 258.736 | +20% | -4% | -5% | 89 dias | 78% | 4 → 14 | 0% |
+| **1%** | 1,00% | R\$ 11.162.910 | +152% | -23% | -24% | 97 dias | 78% | 23 → 2000 | 1% |
+| **2%** | 2,00% | R\$ 21.300.656 | +186% | -31% | -43% | 158 dias | 71% | 46 → 2000 | 46% |
 | **honesto** | **0,90%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,18%** | R\$ 16.099.986 | +171% | -24% (pior ano -24%) | -31% | 103 dias | 78% | 27 → 2000 | 5% |
-| no extremo | 1,70% | R\$ 20.210.444 | +183% | -33% | — | — | — | — | — |
+| **no limite** | **1,18%** | R\$ 15.907.456 | +170% | -24% (pior ano -24%) | -29% | 103 dias | 78% | 27 → 2000 | 5% |
+| no extremo | 1,70% | R\$ 19.859.872 | +182% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -31% em vez dos 24% prometidos (1,31× mais queda).
 
@@ -420,7 +420,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +235% | +120% | +133% | +256% | +75% |
+| Rendeu | +235% | +120% | +133% | +256% | +73% |
 | Pior queda do ano | -12% | -14% | -13% | -18% | -23% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -431,7 +431,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | Queda que ele prometia | -24% |
 | Queda que ele entregou no teste | **-31%** |
 | Pela régua do pior ano, só para comparar | prometia -24% · entregou -31% |
-| Capital no teste | 70× o inicial |
+| Capital no teste | 69× o inicial |
 | Queda no primeiro ano, saindo de R\$ 100.000 | -14% |
 | Operações no teto de contratos, no primeiro ano | 0% |
 
@@ -448,7 +448,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | **2%** | 2,00% | R\$ 15.052.417 | +167% | -32% | -41% | 149 dias | 70% | 46 → 2000 | 32% |
 | **honesto** | **1,43%** | — | — | 24% à frente | — | — | — | — | — |
 | **no limite** | **1,43%** | R\$ 12.888.153 | +159% | -24% (pior ano -24%) | -28% | 110 dias | 75% | 33 → 2000 | 9% |
-| no extremo | 2,08% | R\$ 15.145.391 | +168% | -33% | — | — | — | — | — |
+| no extremo | 2,08% | R\$ 15.145.391 | +167% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -22% em vez dos 24% prometidos (1,00× mais queda).
 
@@ -476,17 +476,17 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 </details>
 
 <details>
-<summary><b>11º · fibo + macd + pullback + reversao + rompe + rompimento — R\$ 13.900.659 aos 24%</b></summary>
+<summary><b>11º · fibo + macd + pullback + reversao + rompe + rompimento — R\$ 13.753.176 aos 24%</b></summary>
 
 **Setups:** [Pullback no 50% do dia](../setups/fibo-50-do-dia) · [MACD na Tendência](../setups/macd-na-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias) · [Rompimento da Média de 200](../setups/rompe-media-200) · [Rompimento da Bollinger](../setups/rompimento-da-bollinger)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,17% | R\$ 221.938 | +17% | -3% | -5% | 89 dias | 76% | 3 → 10 | 0% |
-| **1%** | 1,00% | R\$ 12.353.297 | +157% | -25% | -25% | 103 dias | 76% | 23 → 2000 | 2% |
-| **2%** | 2,00% | R\$ 22.867.360 | +190% | -34% | -45% | 158 dias | 70% | 46 → 2000 | 43% |
+| **dividido** | 0,17% | R\$ 221.599 | +17% | -3% | -4% | 89 dias | 76% | 3 → 10 | 0% |
+| **1%** | 1,00% | R\$ 12.228.726 | +156% | -25% | -24% | 103 dias | 76% | 23 → 2000 | 2% |
+| **2%** | 2,00% | R\$ 22.516.789 | +189% | -34% | -43% | 158 dias | 70% | 46 → 2000 | 43% |
 | **honesto** | **0,86%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,05%** | R\$ 13.900.659 | +163% | -24% (pior ano -24%) | -24% | 103 dias | 76% | 24 → 2000 | 3% |
-| no extremo | 1,52% | R\$ 20.366.360 | +184% | -33% | — | — | — | — | — |
+| **no limite** | **1,05%** | R\$ 13.753.176 | +162% | -24% (pior ano -24%) | -25% | 103 dias | 76% | 24 → 2000 | 3% |
+| no extremo | 1,52% | R\$ 20.048.474 | +183% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -29% em vez dos 24% prometidos (1,22× mais queda).
 
@@ -496,7 +496,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +268% | +117% | +137% | +272% | +65% |
+| Rendeu | +268% | +117% | +137% | +272% | +64% |
 | Pior queda do ano | -15% | -17% | -15% | -18% | -25% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -507,7 +507,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | Queda que ele prometia | -24% |
 | Queda que ele entregou no teste | **-29%** |
 | Pela régua do pior ano, só para comparar | prometia -24% · entregou -29% |
-| Capital no teste | 43× o inicial |
+| Capital no teste | 42× o inicial |
 | Queda no primeiro ano, saindo de R\$ 100.000 | -12% |
 | Operações no teto de contratos, no primeiro ano | 0% |
 
@@ -523,7 +523,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | **1%** | 1,00% | R\$ 9.627.227 | +145% | -23% | -26% | 133 dias | 68% | 23 → 2000 | 1% |
 | **2%** | 2,00% | R\$ 19.430.283 | +181% | -48% | -47% | 266 dias | 63% | 46 → 2000 | 40% |
 | **honesto** | **0,90%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,11%** | R\$ 12.459.141 | +158% | -24% (pior ano -24%) | -27% | 135 dias | 67% | 25 → 2000 | 4% |
+| **no limite** | **1,11%** | R\$ 12.459.141 | +157% | -24% (pior ano -24%) | -27% | 135 dias | 67% | 25 → 2000 | 4% |
 | no extremo | 1,57% | R\$ 17.881.363 | +176% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -30% em vez dos 24% prometidos (1,24× mais queda).
@@ -559,7 +559,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 |---|---|---|---|---|---|---|---|---|---|
 | **dividido** | 0,25% | R\$ 251.676 | +20% | -4% | -5% | 99 dias | 75% | 5 → 18 | 0% |
 | **1%** | 1,00% | R\$ 3.977.509 | +106% | -17% | -21% | 102 dias | 73% | 23 → 848 | 0% |
-| **2%** | 2,00% | R\$ 14.564.145 | +166% | -31% | -38% | 196 dias | 71% | 46 → 2000 | 27% |
+| **2%** | 2,00% | R\$ 14.564.145 | +165% | -31% | -38% | 196 dias | 71% | 46 → 2000 | 27% |
 | **honesto** | **1,39%** | — | — | 24% à frente | — | — | — | — | — |
 | **no limite** | **1,39%** | R\$ 10.257.644 | +148% | -24% (pior ano -24%) | -25% | 110 dias | 73% | 32 → 2000 | 6% |
 | no extremo | 2,02% | R\$ 14.608.079 | +166% | -33% | — | — | — | — | — |
@@ -590,17 +590,17 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 </details>
 
 <details>
-<summary><b>14º · ifr + pullback + rompimento — R\$ 11.144.281 aos 24%</b></summary>
+<summary><b>14º · ifr + pullback + rompimento — R\$ 10.998.148 aos 24%</b></summary>
 
 **Setups:** [IFR de Tendência](../setups/ifr-de-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Rompimento da Bollinger](../setups/rompimento-da-bollinger)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,33% | R\$ 409.620 | +32% | -6% | -9% | 89 dias | 79% | 7 → 34 | 0% |
-| **1%** | 1,00% | R\$ 6.129.565 | +124% | -20% | -25% | 89 dias | 79% | 21 → 1145 | 0% |
-| **2%** | 2,00% | R\$ 20.019.713 | +183% | -26% | -45% | 115 dias | 75% | 43 → 2000 | 38% |
+| **dividido** | 0,33% | R\$ 408.263 | +32% | -6% | -9% | 89 dias | 79% | 7 → 34 | 0% |
+| **1%** | 1,00% | R\$ 6.066.662 | +124% | -20% | -25% | 89 dias | 79% | 21 → 1145 | 0% |
+| **2%** | 2,00% | R\$ 19.865.489 | +182% | -26% | -45% | 115 dias | 75% | 43 → 2000 | 38% |
 | **honesto** | **0,89%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,22%** | R\$ 11.144.281 | +152% | -24% (pior ano -24%) | -31% | 91 dias | 76% | 26 → 2000 | 3% |
-| no extremo | 1,76% | R\$ 18.896.428 | +179% | -33% | — | — | — | — | — |
+| **no limite** | **1,22%** | R\$ 10.998.148 | +151% | -24% (pior ano -24%) | -30% | 92 dias | 76% | 26 → 2000 | 3% |
+| no extremo | 1,76% | R\$ 18.742.204 | +179% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -33% em vez dos 24% prometidos (1,36× mais queda).
 
@@ -610,7 +610,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +222% | +76% | +87% | +236% | +71% |
+| Rendeu | +222% | +76% | +87% | +236% | +69% |
 | Pior queda do ano | -11% | -14% | -11% | -12% | -20% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -621,24 +621,24 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | Queda que ele prometia | -24% |
 | Queda que ele entregou no teste | **-33%** |
 | Pela régua do pior ano, só para comparar | prometia -24% · entregou -33% |
-| Capital no teste | 49× o inicial |
+| Capital no teste | 48× o inicial |
 | Queda no primeiro ano, saindo de R\$ 100.000 | — |
 | Operações no teto de contratos, no primeiro ano | — |
 
 </details>
 
 <details>
-<summary><b>15º · macd + pullback + reversao + rompe — R\$ 9.450.679 aos 24%</b></summary>
+<summary><b>15º · macd + pullback + reversao + rompe — R\$ 9.310.833 aos 24%</b></summary>
 
 **Setups:** [MACD na Tendência](../setups/macd-na-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias) · [Rompimento da Média de 200](../setups/rompe-media-200)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,25% | R\$ 231.668 | +18% | -4% | -7% | 108 dias | 73% | 5 → 13 | 0% |
-| **1%** | 1,00% | R\$ 3.058.254 | +96% | -17% | -26% | 109 dias | 73% | 23 → 680 | 0% |
-| **2%** | 2,00% | R\$ 13.586.326 | +162% | -33% | -46% | 114 dias | 70% | 46 → 2000 | 15% |
+| **dividido** | 0,25% | R\$ 231.159 | +18% | -4% | -7% | 108 dias | 73% | 5 → 13 | 0% |
+| **1%** | 1,00% | R\$ 3.027.729 | +95% | -17% | -25% | 109 dias | 73% | 23 → 680 | 0% |
+| **2%** | 2,00% | R\$ 13.307.630 | +161% | -33% | -45% | 114 dias | 70% | 46 → 2000 | 15% |
 | **honesto** | **1,09%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,47%** | R\$ 9.450.679 | +144% | -24% (pior ano -24%) | -34% | 112 dias | 73% | 34 → 2000 | 1% |
-| no extremo | 2,12% | R\$ 13.721.460 | +162% | -33% | — | — | — | — | — |
+| **no limite** | **1,47%** | R\$ 9.310.833 | +143% | -24% (pior ano -24%) | -34% | 112 dias | 73% | 34 → 2000 | 1% |
+| no extremo | 2,12% | R\$ 13.422.111 | +161% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -32% em vez dos 24% prometidos (1,35× mais queda).
 
@@ -648,7 +648,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +190% | +77% | +66% | +108% | +71% |
+| Rendeu | +190% | +77% | +66% | +108% | +70% |
 | Pior queda do ano | -9% | -12% | -17% | -17% | -14% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -659,24 +659,24 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | Queda que ele prometia | -24% |
 | Queda que ele entregou no teste | **-32%** |
 | Pela régua do pior ano, só para comparar | prometia -24% · entregou -32% |
-| Capital no teste | 29× o inicial |
+| Capital no teste | 28× o inicial |
 | Queda no primeiro ano, saindo de R\$ 100.000 | -18% |
 | Operações no teto de contratos, no primeiro ano | 0% |
 
 </details>
 
 <details>
-<summary><b>16º · fibo + ifr + pullback + rompimento — R\$ 9.966.342 aos 24%</b></summary>
+<summary><b>16º · fibo + ifr + pullback + rompimento — R\$ 9.848.421 aos 24%</b></summary>
 
 **Setups:** [Pullback no 50% do dia](../setups/fibo-50-do-dia) · [IFR de Tendência](../setups/ifr-de-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Rompimento da Bollinger](../setups/rompimento-da-bollinger)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,25% | R\$ 292.325 | +23% | -5% | -7% | 89 dias | 75% | 5 → 19 | 0% |
-| **1%** | 1,00% | R\$ 6.995.294 | +130% | -22% | -26% | 99 dias | 75% | 21 → 1308 | 0% |
-| **2%** | 2,00% | R\$ 20.795.293 | +185% | -31% | -46% | 157 dias | 73% | 43 → 2000 | 34% |
+| **dividido** | 0,25% | R\$ 291.611 | +23% | -5% | -7% | 89 dias | 75% | 5 → 19 | 0% |
+| **1%** | 1,00% | R\$ 6.923.108 | +129% | -22% | -25% | 99 dias | 75% | 21 → 1308 | 0% |
+| **2%** | 2,00% | R\$ 20.641.069 | +184% | -31% | -45% | 157 dias | 73% | 43 → 2000 | 34% |
 | **honesto** | **0,84%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,12%** | R\$ 9.966.342 | +147% | -24% (pior ano -24%) | -27% | 103 dias | 73% | 24 → 2000 | 0% |
-| no extremo | 1,62% | R\$ 18.761.221 | +179% | -33% | — | — | — | — | — |
+| **no limite** | **1,12%** | R\$ 9.848.421 | +146% | -24% (pior ano -24%) | -27% | 103 dias | 73% | 24 → 2000 | 0% |
+| no extremo | 1,62% | R\$ 18.606.997 | +178% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -32% em vez dos 24% prometidos (1,33× mais queda).
 
@@ -686,7 +686,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +251% | +73% | +90% | +256% | +67% |
+| Rendeu | +251% | +73% | +90% | +256% | +65% |
 | Pior queda do ano | -14% | -16% | -12% | -12% | -22% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -697,24 +697,24 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | Queda que ele prometia | -24% |
 | Queda que ele entregou no teste | **-32%** |
 | Pela régua do pior ano, só para comparar | prometia -24% · entregou -32% |
-| Capital no teste | 40× o inicial |
+| Capital no teste | 39× o inicial |
 | Queda no primeiro ano, saindo de R\$ 100.000 | -14% |
 | Operações no teto de contratos, no primeiro ano | 0% |
 
 </details>
 
 <details>
-<summary><b>17º · fibo + macd + pullback + reversao — R\$ 8.936.963 aos 24%</b></summary>
+<summary><b>17º · fibo + macd + pullback + reversao — R\$ 8.802.498 aos 24%</b></summary>
 
 **Setups:** [Pullback no 50% do dia](../setups/fibo-50-do-dia) · [MACD na Tendência](../setups/macd-na-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,25% | R\$ 221.620 | +17% | -4% | -6% | 138 dias | 78% | 5 → 12 | 0% |
-| **1%** | 1,00% | R\$ 2.655.972 | +90% | -16% | -22% | 123 dias | 78% | 23 → 590 | 0% |
-| **2%** | 2,00% | R\$ 13.523.865 | +162% | -32% | -40% | 180 dias | 73% | 46 → 2000 | 10% |
+| **dividido** | 0,25% | R\$ 221.111 | +17% | -4% | -6% | 138 dias | 78% | 5 → 12 | 0% |
+| **1%** | 1,00% | R\$ 2.629.517 | +90% | -16% | -23% | 123 dias | 78% | 23 → 590 | 0% |
+| **2%** | 2,00% | R\$ 13.246.605 | +161% | -32% | -41% | 180 dias | 73% | 46 → 2000 | 10% |
 | **honesto** | **1,29%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,49%** | R\$ 8.936.963 | +141% | -24% (pior ano -24%) | -32% | 138 dias | 78% | 34 → 2000 | 1% |
-| no extremo | 2,16% | R\$ 14.389.151 | +165% | -33% | — | — | — | — | — |
+| **no limite** | **1,49%** | R\$ 8.802.498 | +140% | -24% (pior ano -24%) | -32% | 138 dias | 78% | 34 → 2000 | 1% |
+| no extremo | 2,16% | R\$ 14.069.086 | +164% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -28% em vez dos 24% prometidos (1,16× mais queda).
 
@@ -724,7 +724,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +190% | +55% | +69% | +81% | +82% |
+| Rendeu | +190% | +55% | +69% | +81% | +80% |
 | Pior queda do ano | -12% | -11% | -16% | -13% | -12% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -748,7 +748,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
 | **dividido** | 0,20% | R\$ 235.635 | +18% | -4% | -5% | 131 dias | 71% | 4 → 13 | 0% |
-| **1%** | 1,00% | R\$ 7.561.982 | +134% | -22% | -25% | 187 dias | 70% | 23 → 1804 | 0% |
+| **1%** | 1,00% | R\$ 7.561.982 | +133% | -22% | -25% | 187 dias | 70% | 23 → 1804 | 0% |
 | **2%** | 2,00% | R\$ 19.321.862 | +181% | -48% | -44% | 312 dias | 65% | 46 → 2000 | 35% |
 | **honesto** | **0,83%** | — | — | 24% à frente | — | — | — | — | — |
 | **no limite** | **1,05%** | R\$ 8.893.629 | +141% | -24% (pior ano -20%) | -25% | 187 dias | 70% | 24 → 2000 | 1% |
@@ -780,17 +780,17 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 </details>
 
 <details>
-<summary><b>19º · fibo + macd + pullback + reversao + rompe — R\$ 8.194.608 aos 24%</b></summary>
+<summary><b>19º · fibo + macd + pullback + reversao + rompe — R\$ 8.088.437 aos 24%</b></summary>
 
 **Setups:** [Pullback no 50% do dia](../setups/fibo-50-do-dia) · [MACD na Tendência](../setups/macd-na-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Reversão com as Duas Médias](../setups/reversao-duas-medias) · [Rompimento da Média de 200](../setups/rompe-media-200)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,20% | R\$ 201.122 | +15% | -4% | -5% | 108 dias | 73% | 4 → 9 | 0% |
-| **1%** | 1,00% | R\$ 3.577.612 | +102% | -19% | -23% | 108 dias | 75% | 23 → 804 | 0% |
-| **2%** | 2,00% | R\$ 14.422.485 | +165% | -37% | -43% | 158 dias | 70% | 46 → 2000 | 21% |
+| **dividido** | 0,20% | R\$ 200.783 | +15% | -4% | -5% | 108 dias | 73% | 4 → 9 | 0% |
+| **1%** | 1,00% | R\$ 3.541.999 | +101% | -19% | -23% | 108 dias | 75% | 23 → 804 | 0% |
+| **2%** | 2,00% | R\$ 14.126.189 | +164% | -37% | -42% | 158 dias | 70% | 46 → 2000 | 21% |
 | **honesto** | **0,99%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **1,29%** | R\$ 8.194.608 | +137% | -24% (pior ano -24%) | -30% | 112 dias | 75% | 29 → 2000 | 1% |
-| no extremo | 1,87% | R\$ 14.034.040 | +164% | -33% | — | — | — | — | — |
+| **no limite** | **1,29%** | R\$ 8.088.437 | +137% | -24% (pior ano -24%) | -29% | 112 dias | 75% | 29 → 2000 | 1% |
+| no extremo | 1,87% | R\$ 13.765.580 | +162% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -31% em vez dos 24% prometidos (1,30× mais queda).
 
@@ -800,7 +800,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +217% | +74% | +70% | +122% | +69% |
+| Rendeu | +217% | +74% | +70% | +122% | +68% |
 | Pior queda do ano | -10% | -14% | -19% | -17% | -17% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:
@@ -818,17 +818,17 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 </details>
 
 <details>
-<summary><b>20º · fibo + ifr + pullback + rompe + rompimento — R\$ 6.788.101 aos 24%</b></summary>
+<summary><b>20º · fibo + ifr + pullback + rompe + rompimento — R\$ 6.723.991 aos 24%</b></summary>
 
 **Setups:** [Pullback no 50% do dia](../setups/fibo-50-do-dia) · [IFR de Tendência](../setups/ifr-de-tendencia) · [Pullback na Média](../setups/pullback-na-media) · [Rompimento da Média de 200](../setups/rompe-media-200) · [Rompimento da Bollinger](../setups/rompimento-da-bollinger)
 | Modo | Risco/op | Virou | Por ano | Pior queda | Cauda | Tempo s/ novo topo | Meses + | Contratos | No teto |
 |---|---|---|---|---|---|---|---|---|---|
-| **dividido** | 0,20% | R\$ 247.667 | +19% | -5% | -6% | 99 dias | 73% | 4 → 13 | 0% |
-| **1%** | 1,00% | R\$ 9.040.256 | +142% | -27% | -28% | 126 dias | 73% | 21 → 1699 | 0% |
-| **2%** | 2,00% | R\$ 20.917.832 | +185% | -38% | -49% | 158 dias | 71% | 43 → 2000 | 36% |
+| **dividido** | 0,20% | R\$ 247.238 | +19% | -5% | -6% | 99 dias | 73% | 4 → 13 | 0% |
+| **1%** | 1,00% | R\$ 8.945.800 | +141% | -27% | -27% | 126 dias | 73% | 21 → 1699 | 0% |
+| **2%** | 2,00% | R\$ 20.763.608 | +184% | -38% | -47% | 158 dias | 71% | 43 → 2000 | 36% |
 | **honesto** | **0,70%** | — | — | 24% à frente | — | — | — | — | — |
-| **no limite** | **0,92%** | R\$ 6.788.101 | +129% | -24% (pior ano -24%) | -23% | 126 dias | 73% | 19 → 1166 | 0% |
-| no extremo | 1,33% | R\$ 17.598.552 | +176% | -33% | — | — | — | — | — |
+| **no limite** | **0,92%** | R\$ 6.723.991 | +128% | -24% (pior ano -24%) | -25% | 126 dias | 73% | 19 → 1166 | 0% |
+| no extremo | 1,33% | R\$ 17.444.328 | +175% | -33% | — | — | — | — | — |
 
 A linha **no limite** é calibrada com o período inteiro — ela conhece o teste, e ninguém operando em tempo real chegaria nela. Aplicada adiante, entregou -32% em vez dos 24% prometidos (1,32× mais queda).
 
@@ -838,7 +838,7 @@ A linha **honesto** é esse mesmo risco dividido pela degradação desta carteir
 
 | Ano | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| Rendeu | +290% | +95% | +91% | +327% | +51% |
+| Rendeu | +290% | +95% | +91% | +327% | +49% |
 | Pior queda do ano | -13% | -19% | -15% | -14% | -27% |
 
 **O teste honesto** — risco calibrado só no treino, aplicado ao teste sem retoque:

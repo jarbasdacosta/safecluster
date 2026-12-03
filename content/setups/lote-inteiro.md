@@ -1,10 +1,10 @@
 ---
 title: "Lote inteiro: a curva que você viveria"
-date: 2026-12-02
+date: 2026-12-03
 description: "A curva de capital com contratos inteiros e teto de liquidez, ao lado da fracionária que os outros gráficos usam"
 ---
 
-*Carteira operada (ifr, pullback, reversao, rompimento) · 1514 operações de 26/10/2021 a 02/12/2026 · risco de 1,23% por operação · capital inicial R\$ 100.000*
+*Carteira operada (ifr, pullback, reversao, rompimento) · 1515 operações de 26/10/2021 a 03/12/2026 · risco de 1,23% por operação · capital inicial R\$ 100.000*
 
 Os gráficos de capital deste site usam **contratos fracionários**. É a régua certa para calibrar risco, e tem uma propriedade que convém saber: **ela nunca zera**. Sempre sobra uma fração de contrato para arriscar. A conta que você executaria não tem essa saída — ou são 3 contratos, ou são 4, e abaixo de 1 não existe.
 
@@ -16,10 +16,10 @@ Esta página mostra as duas no mesmo eixo.
 
 | | lote inteiro | fracionário |
 |---|---:|---:|
-| Capital final | **R\$ 22.211.331** | R\$ 75.169.113 |
+| Capital final | **R\$ 22.057.091** | R\$ 74.244.782 |
 | Quantas vezes maior | — | **3,4x** |
 | Chegou a zerar | não | impossível por construção |
-| Operações no teto de 2.000 contratos | **381 de 1.514 (25%)** | sem teto |
+| Operações no teto de 2.000 contratos | **382 de 1.515 (25%)** | sem teto |
 
 ## O que isso quer dizer na prática
 
