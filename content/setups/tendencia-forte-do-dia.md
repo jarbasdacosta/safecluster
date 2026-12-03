@@ -1,6 +1,6 @@
 ---
 title: Tendência Forte do Dia
-date: 2026-12-02
+date: 2026-12-03
 tags: [setup, win]
 ---
 
@@ -8,11 +8,11 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · sinais da 1ª vela do dia até 17h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "encontrei uma coisa absurda nos testes"](https://youtu.be/N4CJ9Yv8To8) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 22:09 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "encontrei uma coisa absurda nos testes"](https://youtu.be/N4CJ9Yv8To8) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
-> - **R\$ 831.551** arriscando **1% do capital** por operação (+51% ao ano · pior queda −26% · cauda −32%)
-> - **R\$ 4.041.022** arriscando **2% do capital** por operação (+107% ao ano · pior queda −48% · cauda −57%)
+> - **R\$ 831.551** arriscando **1% do capital** por operação (+51% ao ano · pior queda −26% · cauda −34%)
+> - **R\$ 4.041.022** arriscando **2% do capital** por operação (+107% ao ano · pior queda −48% · cauda −58%)
 >
 > - **R\$ 183.222** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
 > - **R\$ 197.252** Ibovespa comprado e parado (BOVA11) — +14% ao ano, pior queda −21%
@@ -55,7 +55,7 @@ tags: [setup, win]
 
 | Versão | Regra | Acerto · payoff | Treino → teste (pts/op) | Ao ano (+ CDI) | Pior queda (+ CDI) |
 |---|---|---|---|---|---|
-| **ATR 0,36 / 0,15 / 3,75×** (principal) | stop 0,150 ATR · alvo 0,562 ATR (3,8× o stop) | 35% · 2,28 | +44,6 → +41,4 | +48,6% | −16,1% |
+| **ATR 0,36 / 0,15 / 3,75×** (principal) | stop 0,150 ATR · alvo 0,562 ATR (3,8× o stop) | 35% · 2,28 | +44,6 → +41,4 | +48,7% | −16,1% |
 | **ATR ≈ 400/400** | stop 0,210 ATR · alvo 0,210 ATR (1,0× o stop) | 55% · 0,93 | +27,7 → +20,8 | +39,7% | −12,8% |
 | **pontos fixos 400/400** | stop 400 · alvo 400 pts | 55% · 0,94 | +24,0 → +20,3 | +41,2% | −13,4% |
 
@@ -139,12 +139,12 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
-| **ATR 0,36 / 0,15 / 3,75×** | **R\$ 73.588** · +48,6% | −16,1% | 22,7% · 1,33 | 60% · 63% | −7,4% · +16,6% |
-| **ATR ≈ 400/400** | **R\$ 53.901** · +39,7% | −12,8% | 20,5% · 1,14 | 58% · 56% | −7,2% · +14,0% |
-| **pontos fixos 400/400** | **R\$ 56.882** · +41,2% | −13,4% | 19,4% · 1,25 | 58% · 56% | −6,3% · +16,5% |
-| **risco 1%** | **R\$ 154.979** · +72,3% | −23,6% | 32,9% · 1,45 | 60% · 63% | −13,6% · +22,4% |
+| **ATR 0,36 / 0,15 / 3,75×** | **R\$ 73.626** · +48,7% | −16,1% | 22,7% · 1,33 | 60% · 63% | −7,4% · +16,6% |
+| **ATR ≈ 400/400** | **R\$ 53.928** · +39,7% | −12,8% | 20,5% · 1,14 | 58% · 56% | −7,2% · +14,0% |
+| **pontos fixos 400/400** | **R\$ 56.911** · +41,2% | −13,4% | 19,4% · 1,25 | 58% · 56% | −6,3% · +16,5% |
+| **risco 1%** | **R\$ 155.058** · +72,3% | −23,6% | 32,9% · 1,45 | 60% · 63% | −13,6% · +22,4% |
 | **pura** | **R\$ 40.127** · +31,8% | −17,7% | 22,7% · 0,80 | 56% · 56% | −8,2% · +15,4% |
-| **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
+| **CDI** | **R\$ 18.360** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
 | **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/tendencia-forte-do-dia_queda.png)
@@ -153,11 +153,11 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **ATR 0,36 / 0,15 / 3,75×** | −1,7% | +58,4% | +50,3% | +21,6% | +32,2% | +95,6% | **+635,9%** (+48,6% · R\$ 73.588) |
-| **ATR ≈ 400/400** | +0,3% | +72,5% | +26,0% | +29,5% | +22,2% | +56,3% | **+439,0%** (+39,7% · R\$ 53.901) |
-| **pontos fixos 400/400** | −5,2% | +68,7% | +33,5% | +31,5% | +19,8% | +69,0% | **+468,8%** (+41,2% · R\$ 56.882) |
-| **risco 1%** | −2,9% | +94,7% | +78,7% | +31,5% | +62,2% | +115,1% | **+1449,8%** (+72,3% · R\$ 154.979) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
+| **ATR 0,36 / 0,15 / 3,75×** | −1,7% | +58,4% | +50,3% | +21,6% | +32,2% | +95,7% | **+636,3%** (+48,7% · R\$ 73.626) |
+| **ATR ≈ 400/400** | +0,3% | +72,5% | +26,0% | +29,5% | +22,2% | +56,3% | **+439,3%** (+39,7% · R\$ 53.928) |
+| **pontos fixos 400/400** | −5,2% | +68,7% | +33,5% | +31,5% | +19,8% | +69,1% | **+469,1%** (+41,2% · R\$ 56.911) |
+| **risco 1%** | −2,9% | +94,7% | +78,7% | +31,5% | +62,2% | +115,2% | **+1450,6%** (+72,3% · R\$ 155.058) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,9% | **+83,6%** (+12,8% · R\$ 18.360) |
 | **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *CDI* | *risco 1%* | *risco 1%* | *pontos fixos 400/400* | *risco 1%* | *risco 1%* | *risco 1%* |
 
@@ -229,8 +229,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | +4,2% | +5,0% | +1,1% | +5,0% |
 > | out/2026 | +16,6% | +15,3% | +1,1% | −9,9% |
 > | nov/2026 | +6,6% | +7,7% | +1,0% | +6,2% |
-> | dez/2026 | −1,4% | −1,1% | +0,1% | −3,2% |
-> | **Acumulado** | **+635,9%** | **+1449,8%** | **+83,5%** | **+63,5%** |
+> | dez/2026 | −1,3% | −1,1% | +0,1% | −3,2% |
+> | **Acumulado** | **+636,3%** | **+1450,6%** | **+83,6%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -238,7 +238,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | Versão (+ CDI) | R\$ 5.000 por contrato | R\$ 10.000 por contrato | R\$ 20.000 por contrato | R\$ 40.000 por contrato |
 |---|---|---|---|---|
-| **ATR 0,36 / 0,15 / 3,75×** | +86% ao ano · queda −32% | +49% ao ano · queda −16% | +30% ao ano · queda −7% | +21% ao ano · queda −3% |
+| **ATR 0,36 / 0,15 / 3,75×** | +87% ao ano · queda −32% | +49% ao ano · queda −16% | +30% ao ano · queda −7% | +21% ao ano · queda −3% |
 | **ATR ≈ 400/400** | +66% ao ano · queda −26% | +40% ao ano · queda −13% | +26% ao ano · queda −6% | +19% ao ano · queda −2% |
 | **pontos fixos 400/400** | +70% ao ano · queda −28% | +41% ao ano · queda −13% | +27% ao ano · queda −6% | +20% ao ano · queda −2% |
 

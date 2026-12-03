@@ -1,6 +1,6 @@
 ---
 title: Extremos da Semana (virada de mão)
-date: 2026-12-02
+date: 2026-12-03
 tags: [setup, win]
 ---
 
@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · ordens válidas até as 15h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "STOP?! Virada de mão! payoff alto no mini índice"](https://youtu.be/p20GbzQCJlc) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 22:09 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "STOP?! Virada de mão! payoff alto no mini índice"](https://youtu.be/p20GbzQCJlc) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 202.655** arriscando **1% do capital** por operação (+15% ao ano · pior queda −23% · cauda −26%)
@@ -51,7 +51,7 @@ tags: [setup, win]
 
 | Versão | Regra | Acerto · payoff | Treino → teste (pts/op) | Ao ano (+ CDI) | Pior queda (+ CDI) |
 |---|---|---|---|---|---|
-| **ATR 0,21 / 1,54** (principal) | stop 0,206 ATR · alvo 1,544 ATR (7,5× o stop) | 36% · 2,13 | +28,5 → +66,2 | +25,0% | −25,8% |
+| **ATR 0,21 / 1,54** (principal) | stop 0,206 ATR · alvo 1,544 ATR (7,5× o stop) | 36% · 2,13 | +28,5 → +66,2 | +25,1% | −25,8% |
 | **como no vídeo (alvo 2.000, stop 400)** | stop 400 · alvo 2.000 pts | 32% · 2,21 | +2,4 → +25,3 | +15,7% | −22,0% |
 | **alvo 1.000** | stop 400 · alvo 1.000 pts | 35% · 1,84 | −8,8 → −0,8 | +10,7% | −19,9% |
 | **alvo 3.000** | stop 400 · alvo 3.000 pts | 32% · 2,28 | +20,9 → +25,8 | +17,9% | −23,9% |
@@ -195,15 +195,15 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
-| **ATR 0,21 / 1,54** | **R\$ 30.809** · +25,0% | −25,8% | 17,9% · 0,66 | 61% · 55% | −10,8% · +18,2% |
-| **como no vídeo (alvo 2.000, stop 400)** | **R\$ 20.875** · +15,7% | −22,0% | 15,9% · 0,24 | 56% · 58% | −8,9% · +15,4% |
-| **alvo 1.000** | **R\$ 16.687** · +10,7% | −19,9% | 13,3% · −0,08 | 52% · 52% | −6,9% · +10,4% |
-| **alvo 3.000** | **R\$ 22.875** · +17,9% | −23,9% | 16,9% · 0,34 | 53% · 60% | −8,9% · +16,9% |
-| **alvo 4.000, stop 600** | **R\$ 28.961** · +23,5% | −23,6% | 18,4% · 0,58 | 50% · 52% | −10,0% · +12,7% |
-| **sem virada de mão (só o rompimento)** | **R\$ 21.880** · +16,8% | −14,1% | 12,5% · 0,34 | 48% · 50% | −5,7% · +10,6% |
-| **risco 1%** | **R\$ 37.685** · +30,1% | −18,1% | 19,9% · 0,82 | 61% · 58% | −10,2% · +22,6% |
+| **ATR 0,21 / 1,54** | **R\$ 30.824** · +25,1% | −25,8% | 17,9% · 0,66 | 61% · 55% | −10,8% · +18,2% |
+| **como no vídeo (alvo 2.000, stop 400)** | **R\$ 20.886** · +15,7% | −22,0% | 15,9% · 0,24 | 56% · 58% | −8,9% · +15,4% |
+| **alvo 1.000** | **R\$ 16.696** · +10,7% | −19,9% | 13,3% · −0,08 | 52% · 52% | −6,9% · +10,4% |
+| **alvo 3.000** | **R\$ 22.886** · +17,9% | −23,9% | 16,9% · 0,34 | 53% · 60% | −8,9% · +16,9% |
+| **alvo 4.000, stop 600** | **R\$ 28.975** · +23,5% | −23,6% | 18,4% · 0,58 | 50% · 52% | −10,0% · +12,7% |
+| **sem virada de mão (só o rompimento)** | **R\$ 21.891** · +16,8% | −14,1% | 12,5% · 0,34 | 48% · 50% | −5,7% · +10,6% |
+| **risco 1%** | **R\$ 37.704** · +30,2% | −18,1% | 19,9% · 0,82 | 61% · 58% | −10,2% · +22,6% |
 | **pura** | **R\$ 16.792** · +10,8% | −27,7% | 17,9% · −0,01 | 53% · 47% | −11,8% · +17,1% |
-| **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
+| **CDI** | **R\$ 18.360** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
 | **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/extremos-da-semana-virada_queda.png)
@@ -212,14 +212,14 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **ATR 0,21 / 1,54** | +6,1% | +28,5% | +5,7% | +29,5% | +26,8% | +30,3% | **+208,1%** (+25,0% · R\$ 30.809) |
-| **como no vídeo (alvo 2.000, stop 400)** | −0,7% | +24,4% | +2,8% | +24,0% | +34,9% | −1,7% | **+108,8%** (+15,7% · R\$ 20.875) |
-| **alvo 1.000** | +0,2% | +15,3% | +4,6% | +15,6% | +35,3% | −11,7% | **+66,9%** (+10,7% · R\$ 16.687) |
-| **alvo 3.000** | −0,7% | +33,0% | +5,3% | +26,1% | +37,3% | −5,0% | **+128,7%** (+17,9% · R\$ 22.875) |
-| **alvo 4.000, stop 600** | +4,0% | +36,2% | +0,9% | +39,7% | +20,3% | +20,5% | **+189,6%** (+23,5% · R\$ 28.961) |
-| **sem virada de mão (só o rompimento)** | −3,0% | +27,9% | +4,9% | +28,6% | +31,0% | −0,3% | **+118,8%** (+16,8% · R\$ 21.880) |
-| **risco 1%** | +5,5% | +42,6% | +0,9% | +39,3% | +35,4% | +31,6% | **+276,8%** (+30,1% · R\$ 37.685) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
+| **ATR 0,21 / 1,54** | +6,1% | +28,5% | +5,7% | +29,5% | +26,8% | +30,3% | **+208,2%** (+25,1% · R\$ 30.824) |
+| **como no vídeo (alvo 2.000, stop 400)** | −0,7% | +24,4% | +2,8% | +24,0% | +34,9% | −1,7% | **+108,9%** (+15,7% · R\$ 20.886) |
+| **alvo 1.000** | +0,2% | +15,3% | +4,6% | +15,6% | +35,3% | −11,6% | **+67,0%** (+10,7% · R\$ 16.696) |
+| **alvo 3.000** | −0,7% | +33,0% | +5,3% | +26,1% | +37,3% | −4,9% | **+128,9%** (+17,9% · R\$ 22.886) |
+| **alvo 4.000, stop 600** | +4,0% | +36,2% | +0,9% | +39,7% | +20,3% | +20,6% | **+189,8%** (+23,5% · R\$ 28.975) |
+| **sem virada de mão (só o rompimento)** | −3,0% | +27,9% | +4,9% | +28,6% | +31,0% | −0,2% | **+118,9%** (+16,8% · R\$ 21.891) |
+| **risco 1%** | +5,5% | +42,6% | +0,9% | +39,3% | +35,4% | +31,7% | **+277,0%** (+30,2% · R\$ 37.704) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,9% | **+83,6%** (+12,8% · R\$ 18.360) |
 | **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *ATR 0,21 / 1,54* | *risco 1%* | *Ibovespa* | *alvo 4.000, stop 600* | *alvo 3.000* | *risco 1%* | *risco 1%* |
 
@@ -292,7 +292,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | out/2026 | −10,3% | −6,4% | +1,1% | −9,9% |
 > | nov/2026 | −2,0% | −1,8% | +1,0% | +6,2% |
 > | dez/2026 | +0,1% | +0,1% | +0,1% | −3,2% |
-> | **Acumulado** | **+208,1%** | **+276,8%** | **+83,5%** | **+63,5%** |
+> | **Acumulado** | **+208,2%** | **+277,0%** | **+83,6%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -321,6 +321,26 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **Cada condição importa?** | COMPLETO (versão principal): +0,09 → +0,19R · sem virada de mão: +0,11 → +0,25R · sem exigir abertura dentro da faixa: +0,03 → +0,12R · ordens válidas até 12h: +0,14 → +0,19R · ordens válidas o dia todo: +0,10 → +0,20R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
 | **E se o custo for maior?** | 15 pts: +0,09 → +0,19R · 25 pts: +0,06 → +0,16R · 30 pts: +0,05 → +0,15R (treino → teste). |
+
+### O que falta para virar ✅ aprovado
+
+*Conta da bateria de 28/11/2026, refeita todo sábado com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
+
+| Exigência | Hoje | Precisa | Situação |
+|---|---|---|---|
+| Resultado no treino (2021–2023) | +0,09R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no treino | p 0,231 | p abaixo de 0,08 | ❌ não cumpre |
+| Resultado no teste (2024 em diante) | +0,19R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no teste | p 0,022 | p abaixo de 0,04 | ✅ cumpre |
+| Parâmetros vizinhos que ganham | 12 de 12 | pelo menos 8 de 12 | ✅ cumpre |
+
+*p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
+
+**Pelas regras atuais, este setup não vira aprovado.** O que o barra é o treino (2021–2023), que não recebe dado novo: nenhum pregão futuro muda esse número. O teste, que é a parte que cresce a cada pregão, ele já cumpre.
+
+Leitura: fraco no treino e forte no teste é o contrário do setup ajustado demais ao passado, mas a regra existe para não promover ninguém por um período só. Quem opera um promissor assim aposta que o teste continua valendo — o risco é de quem opera.
+
+**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje 0,022), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 12 de 12).
 
 ## Riscos e cuidados
 

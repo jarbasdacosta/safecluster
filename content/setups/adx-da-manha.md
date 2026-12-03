@@ -1,6 +1,6 @@
 ---
 title: ADX da Manhã
-date: 2026-12-02
+date: 2026-12-03
 tags: [setup, win]
 ---
 
@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · só as velas das 10h00, 10h15, 10h30, 10h45 e 11h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "esse indicador é bizarro no mini índice"](https://youtu.be/D9mwdxexECE) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 22:09 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "esse indicador é bizarro no mini índice"](https://youtu.be/D9mwdxexECE) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 696.307** arriscando **1% do capital** por operação (+46% ao ano · pior queda −35% · cauda −54%)
@@ -139,12 +139,12 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
-| **filtro 0,89%** | **R\$ 53.570** · +39,6% | −15,4% | 21,7% · 1,09 | 65% · 60% | −10,0% · +23,4% |
-| **como no vídeo** | **R\$ 40.980** · +32,3% | −13,2% | 22,2% · 0,83 | 60% · 56% | −7,4% · +15,6% |
-| **ATR 0,09 / 0,75** | **R\$ 52.435** · +39,0% | −17,4% | 21,8% · 1,06 | 61% · 63% | −10,4% · +31,3% |
-| **risco 1%** | **R\$ 141.362** · +69,2% | −30,8% | 49,3% · 1,06 | 61% · 65% | −19,1% · +38,5% |
+| **filtro 0,89%** | **R\$ 53.597** · +39,6% | −15,4% | 21,7% · 1,09 | 65% · 60% | −10,0% · +23,4% |
+| **como no vídeo** | **R\$ 41.001** · +32,3% | −13,2% | 22,2% · 0,83 | 60% · 56% | −7,4% · +15,6% |
+| **ATR 0,09 / 0,75** | **R\$ 52.462** · +39,0% | −17,4% | 21,8% · 1,06 | 61% · 63% | −10,4% · +31,3% |
+| **risco 1%** | **R\$ 141.435** · +69,2% | −30,8% | 49,3% · 1,06 | 61% · 65% | −19,1% · +38,5% |
 | **pura** | **R\$ 29.207** · +23,7% | −17,2% | 21,7% · 0,53 | 56% · 52% | −10,9% · +22,1% |
-| **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
+| **CDI** | **R\$ 18.360** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
 | **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/adx-da-manha_queda.png)
@@ -153,11 +153,11 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **filtro 0,89%** | +2,1% | +29,8% | +12,0% | +36,5% | +66,6% | +58,7% | **+435,7%** (+39,6% · R\$ 53.570) |
-| **como no vídeo** | −2,8% | +26,8% | +11,5% | +63,7% | +41,5% | +28,8% | **+309,8%** (+32,3% · R\$ 40.980) |
-| **ATR 0,09 / 0,75** | −7,2% | +27,8% | +27,4% | +32,5% | +61,7% | +62,0% | **+424,3%** (+39,0% · R\$ 52.435) |
-| **risco 1%** | +2,0% | +51,0% | +7,4% | +71,5% | +164,2% | +88,4% | **+1313,6%** (+69,2% · R\$ 141.362) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
+| **filtro 0,89%** | +2,1% | +29,8% | +12,0% | +36,5% | +66,6% | +58,7% | **+436,0%** (+39,6% · R\$ 53.597) |
+| **como no vídeo** | −2,8% | +26,8% | +11,5% | +63,7% | +41,5% | +28,9% | **+310,0%** (+32,3% · R\$ 41.001) |
+| **ATR 0,09 / 0,75** | −7,2% | +27,8% | +27,4% | +32,5% | +61,7% | +62,1% | **+424,6%** (+39,0% · R\$ 52.462) |
+| **risco 1%** | +2,0% | +51,0% | +7,4% | +71,5% | +164,2% | +88,5% | **+1314,4%** (+69,2% · R\$ 141.435) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,9% | **+83,6%** (+12,8% · R\$ 18.360) |
 | **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *filtro 0,89%* | *risco 1%* | *ATR 0,09 / 0,75* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* |
 
@@ -229,8 +229,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | +16,4% | +27,8% | +1,1% | +5,0% |
 > | out/2026 | +5,3% | +7,0% | +1,1% | −9,9% |
 > | nov/2026 | +6,1% | +9,4% | +1,0% | +6,2% |
-> | dez/2026 | +3,5% | +6,0% | +0,1% | −3,2% |
-> | **Acumulado** | **+435,7%** | **+1313,6%** | **+83,5%** | **+63,5%** |
+> | dez/2026 | +3,6% | +6,1% | +0,1% | −3,2% |
+> | **Acumulado** | **+436,0%** | **+1314,4%** | **+83,6%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -238,7 +238,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | Versão (+ CDI) | R\$ 5.000 por contrato | R\$ 10.000 por contrato | R\$ 20.000 por contrato | R\$ 40.000 por contrato |
 |---|---|---|---|---|
-| **filtro 0,89%** | +65% ao ano · queda −30% | +40% ao ano · queda −15% | +26% ao ano · queda −7% | +19% ao ano · queda −3% |
+| **filtro 0,89%** | +65% ao ano · queda −30% | +40% ao ano · queda −15% | +26% ao ano · queda −7% | +20% ao ano · queda −3% |
 | **como no vídeo** | +48% ao ano · queda −29% | +32% ao ano · queda −13% | +23% ao ano · queda −6% | +18% ao ano · queda −3% |
 | **ATR 0,09 / 0,75** | +64% ao ano · queda −35% | +39% ao ano · queda −17% | +26% ao ano · queda −8% | +19% ao ano · queda −3% |
 
@@ -256,6 +256,26 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **Cada condição importa?** | COMPLETO (versão principal): +0,06 → +0,22R · sem o ADX: +0,03 → +0,06R · sem o filtro do tamanho da vela: +0,04 → +0,24R · venda com o ADX descendo: +0,06 → +0,19R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu manter como no vídeo. |
 | **E se o custo for maior?** | 15 pts: +0,06 → +0,22R · 25 pts: +0,00 → +0,17R · 30 pts: −0,03 → +0,15R (treino → teste). |
+
+### O que falta para virar ✅ aprovado
+
+*Conta da bateria de 28/11/2026, refeita todo sábado com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
+
+| Exigência | Hoje | Precisa | Situação |
+|---|---|---|---|
+| Resultado no treino (2021–2023) | +0,06R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no treino | p 0,361 | p abaixo de 0,08 | ❌ não cumpre |
+| Resultado no teste (2024 em diante) | +0,22R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no teste | p 0,022 | p abaixo de 0,04 | ✅ cumpre |
+| Parâmetros vizinhos que ganham | 9 de 9 | pelo menos 6 de 9 | ✅ cumpre |
+
+*p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
+
+**Pelas regras atuais, este setup não vira aprovado.** O que o barra é o treino (2021–2023), que não recebe dado novo: nenhum pregão futuro muda esse número. O teste, que é a parte que cresce a cada pregão, ele já cumpre.
+
+Leitura: fraco no treino e forte no teste é o contrário do setup ajustado demais ao passado, mas a regra existe para não promover ninguém por um período só. Quem opera um promissor assim aposta que o teste continua valendo — o risco é de quem opera.
+
+**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje 0,022), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 9 de 9).
 
 ## Riscos e cuidados
 

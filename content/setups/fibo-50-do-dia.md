@@ -1,6 +1,6 @@
 ---
 title: Pullback no 50% do dia
-date: 2026-12-02
+date: 2026-12-03
 tags: [setup, win]
 ---
 
@@ -8,7 +8,7 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · das 10h às 11h30
 
-🎬 **Vídeo de origem:** [usei a retração de fibo e achei um padrão bizarro](https://youtu.be/krHN5ziozlA) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 22:09 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [usei a retração de fibo e achei um padrão bizarro](https://youtu.be/krHN5ziozlA) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 116.895** arriscando **1% do capital** por operação (+3% ao ano · pior queda −4% · cauda −7%)
@@ -56,8 +56,8 @@ tags: [setup, win]
 | **ATR 0,57 / 1,29** (principal) | stop 0,566 ATR · alvo 1,286 ATR (2,3× o stop) | 42% · 1,83 | +154,0 → +45,6 | +21,2% | −12,6% |
 | **como no vídeo: pontos fixos** | stop 1.500 · alvo 2.500 pts | 41% · 1,89 | +74,8 → +90,5 | +21,9% | −10,5% |
 | **distância da abertura em ATR** | stop 1.500 · alvo 2.500 pts | 43% · 1,81 | +117,5 → +77,1 | +21,9% | −11,6% |
-| **sem stop móvel (só break even)** | stop 1.500 · alvo 2.500 pts | 39% · 2,12 | +139,6 → +59,8 | +21,5% | −15,0% |
-| **sem break even nem stop móvel** | stop 1.500 · alvo 2.500 pts | 54% · 1,00 | +107,0 → +27,5 | +17,8% | −18,3% |
+| **sem stop móvel (só break even)** | stop 1.500 · alvo 2.500 pts | 39% · 2,12 | +139,6 → +59,8 | +21,6% | −15,0% |
+| **sem break even nem stop móvel** | stop 1.500 · alvo 2.500 pts | 54% · 1,00 | +107,0 → +27,5 | +17,9% | −18,3% |
 | **stop 1.100 (variação do vídeo)** | stop 1.100 · alvo 2.500 pts | 42% · 1,89 | +115,2 → +88,4 | +22,7% | −12,9% |
 
 ## Estatísticas da operação (1 contrato, em pontos)
@@ -197,15 +197,15 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
-| **ATR 0,57 / 1,29** | **R\$ 26.327** · +21,2% | −12,6% | 12,1% · 0,65 | 53% · 56% | −7,9% · +9,7% |
-| **como no vídeo: pontos fixos** | **R\$ 27.100** · +21,9% | −10,5% | 12,7% · 0,67 | 55% · 52% | −7,9% · +7,5% |
-| **distância da abertura em ATR** | **R\$ 27.068** · +21,9% | −11,6% | 11,6% · 0,72 | 56% · 52% | −7,9% · +10,3% |
-| **sem stop móvel (só break even)** | **R\$ 26.712** · +21,5% | −15,0% | 12,2% · 0,67 | 48% · 48% | −7,9% · +11,4% |
-| **sem break even nem stop móvel** | **R\$ 22.866** · +17,8% | −18,3% | 13,4% · 0,39 | 55% · 52% | −10,7% · +11,4% |
-| **stop 1.100 (variação do vídeo)** | **R\$ 27.987** · +22,7% | −12,9% | 11,2% · 0,80 | 55% · 52% | −5,6% · +10,3% |
-| **risco 1%** | **R\$ 21.646** · +16,6% | −3,3% | 4,5% · 0,75 | 53% · 47% | −2,9% · +4,8% |
+| **ATR 0,57 / 1,29** | **R\$ 26.340** · +21,2% | −12,6% | 12,1% · 0,65 | 53% · 56% | −7,9% · +9,7% |
+| **como no vídeo: pontos fixos** | **R\$ 27.113** · +21,9% | −10,5% | 12,7% · 0,67 | 55% · 52% | −7,9% · +7,5% |
+| **distância da abertura em ATR** | **R\$ 27.082** · +21,9% | −11,6% | 11,6% · 0,72 | 56% · 52% | −7,9% · +10,3% |
+| **sem stop móvel (só break even)** | **R\$ 26.726** · +21,6% | −15,0% | 12,2% · 0,67 | 48% · 48% | −7,9% · +11,4% |
+| **sem break even nem stop móvel** | **R\$ 22.878** · +17,9% | −18,3% | 13,4% · 0,39 | 55% · 52% | −10,7% · +11,4% |
+| **stop 1.100 (variação do vídeo)** | **R\$ 28.002** · +22,7% | −12,9% | 11,2% · 0,80 | 55% · 52% | −5,6% · +10,3% |
+| **risco 1%** | **R\$ 21.657** · +16,6% | −3,3% | 4,5% · 0,75 | 53% · 47% | −2,9% · +4,8% |
 | **pura** | **R\$ 14.349** · +7,4% | −16,6% | 12,1% · −0,34 | 48% · 45% | −8,8% · +8,6% |
-| **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
+| **CDI** | **R\$ 18.360** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
 | **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/fibo-50-do-dia_queda.png)
@@ -214,14 +214,14 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **ATR 0,57 / 1,29** | +3,5% | +46,3% | +10,2% | +14,2% | +28,7% | +7,4% | **+163,3%** (+21,2% · R\$ 26.327) |
-| **como no vídeo: pontos fixos** | +5,0% | +26,5% | +10,7% | +22,0% | +26,7% | +19,1% | **+171,0%** (+21,9% · R\$ 27.100) |
-| **distância da abertura em ATR** | +3,5% | +39,3% | +8,5% | +27,4% | +24,8% | +8,8% | **+170,7%** (+21,9% · R\$ 27.068) |
-| **sem stop móvel (só break even)** | +1,3% | +49,4% | +7,3% | +25,2% | +30,8% | +0,5% | **+167,1%** (+21,5% · R\$ 26.712) |
-| **sem break even nem stop móvel** | 0,0% | +52,0% | +0,4% | +17,7% | +29,7% | −1,8% | **+128,7%** (+17,8% · R\$ 22.866) |
-| **stop 1.100 (variação do vídeo)** | +3,5% | +40,8% | +6,9% | +24,1% | +29,2% | +12,0% | **+179,9%** (+22,7% · R\$ 27.987) |
-| **risco 1%** | +2,0% | +23,6% | +11,4% | +13,0% | +21,9% | +11,8% | **+116,5%** (+16,6% · R\$ 21.646) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
+| **ATR 0,57 / 1,29** | +3,5% | +46,3% | +10,2% | +14,2% | +28,7% | +7,4% | **+163,4%** (+21,2% · R\$ 26.340) |
+| **como no vídeo: pontos fixos** | +5,0% | +26,5% | +10,7% | +22,0% | +26,7% | +19,2% | **+171,1%** (+21,9% · R\$ 27.113) |
+| **distância da abertura em ATR** | +3,5% | +39,3% | +8,5% | +27,4% | +24,8% | +8,9% | **+170,8%** (+21,9% · R\$ 27.082) |
+| **sem stop móvel (só break even)** | +1,3% | +49,4% | +7,3% | +25,2% | +30,8% | +0,5% | **+167,3%** (+21,6% · R\$ 26.726) |
+| **sem break even nem stop móvel** | 0,0% | +52,0% | +0,4% | +17,7% | +29,7% | −1,7% | **+128,8%** (+17,9% · R\$ 22.878) |
+| **stop 1.100 (variação do vídeo)** | +3,5% | +40,8% | +6,9% | +24,1% | +29,2% | +12,1% | **+180,0%** (+22,7% · R\$ 28.002) |
+| **risco 1%** | +2,0% | +23,6% | +11,4% | +13,0% | +21,9% | +11,9% | **+116,6%** (+16,6% · R\$ 21.657) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,9% | **+83,6%** (+12,8% · R\$ 18.360) |
 | **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *como no vídeo: pontos fixos* | *sem break even nem stop móvel* | *Ibovespa* | *distância da abertura em ATR* | *Ibovespa* | *como no vídeo: pontos fixos* | *stop 1.100 (variação do vídeo)* |
 
@@ -294,7 +294,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | out/2026 | +2,5% | +1,3% | +1,1% | −9,9% |
 > | nov/2026 | −2,2% | −0,0% | +1,0% | +6,2% |
 > | dez/2026 | +0,1% | +0,1% | +0,1% | −3,2% |
-> | **Acumulado** | **+163,3%** | **+116,5%** | **+83,5%** | **+63,5%** |
+> | **Acumulado** | **+163,4%** | **+116,6%** | **+83,6%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -303,7 +303,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | Versão (+ CDI) | R\$ 5.000 por contrato | R\$ 10.000 por contrato | R\$ 20.000 por contrato | R\$ 40.000 por contrato |
 |---|---|---|---|---|
 | **ATR 0,57 / 1,29** | +28% ao ano · queda −28% | +21% ao ano · queda −13% | +17% ao ano · queda −5% | +15% ao ano · queda −2% |
-| **como no vídeo: pontos fixos** | +30% ao ano · queda −25% | +22% ao ano · queda −11% | +17% ao ano · queda −4% | +15% ao ano · queda −2% |
+| **como no vídeo: pontos fixos** | +30% ao ano · queda −25% | +22% ao ano · queda −11% | +18% ao ano · queda −4% | +15% ao ano · queda −2% |
 | **distância da abertura em ATR** | +30% ao ano · queda −26% | +22% ao ano · queda −12% | +17% ao ano · queda −4% | +15% ao ano · queda −2% |
 | **sem stop móvel (só break even)** | +29% ao ano · queda −33% | +22% ao ano · queda −15% | +17% ao ano · queda −5% | +15% ao ano · queda −2% |
 | **sem break even nem stop móvel** | +21% ao ano · queda −37% | +18% ao ano · queda −18% | +16% ao ano · queda −8% | +14% ao ano · queda −2% |

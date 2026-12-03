@@ -1,6 +1,6 @@
 ---
 title: Pullback na Média
-date: 2026-12-02
+date: 2026-12-03
 tags: [setup, win]
 ---
 
@@ -8,11 +8,11 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · velas das 10h30 às 12h30 e das 14h45 às 15h45
 
-🎬 **Vídeo de origem:** [Arthur 777 – "isso se repete milhares de vezes"](https://youtu.be/iIaJDFRbNpI) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 22:09 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "isso se repete milhares de vezes"](https://youtu.be/iIaJDFRbNpI) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
-> - **R\$ 218.833** arriscando **1% do capital** por operação (+17% ao ano · pior queda −12% · cauda −16%)
-> - **R\$ 445.797** arriscando **2% do capital** por operação (+34% ao ano · pior queda −23% · cauda −31%)
+> - **R\$ 218.833** arriscando **1% do capital** por operação (+17% ao ano · pior queda −12% · cauda −15%)
+> - **R\$ 445.797** arriscando **2% do capital** por operação (+34% ao ano · pior queda −23% · cauda −29%)
 >
 > - **R\$ 183.222** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
 > - **R\$ 197.252** Ibovespa comprado e parado (BOVA11) — +14% ao ano, pior queda −21%
@@ -57,7 +57,7 @@ tags: [setup, win]
 
 | Versão | Regra | Acerto · payoff | Treino → teste (pts/op) | Ao ano (+ CDI) | Pior queda (+ CDI) |
 |---|---|---|---|---|---|
-| **ATR 0,15 / 0,15 / 5×** (principal) | stop 0,150 ATR · alvo 0,750 ATR (5,0× o stop) | 38% · 2,42 | +155,4 → +45,5 | +25,5% | −4,6% |
+| **ATR 0,15 / 0,15 / 5×** (principal) | stop 0,150 ATR · alvo 0,750 ATR (5,0× o stop) | 38% · 2,42 | +155,4 → +45,5 | +25,6% | −4,6% |
 | **ATR ≈ 500/400/1.500** | stop 0,210 ATR · alvo 0,787 ATR (3,8× o stop) | 43% · 1,73 | +117,1 → +32,5 | +19,1% | −4,8% |
 | **pontos fixos (vídeo)** | stop 400 · alvo 1.500 pts | 44% · 1,89 | +127,0 → +95,8 | +23,7% | −3,3% |
 
@@ -141,12 +141,12 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
-| **ATR 0,15 / 0,15 / 5×** | **R\$ 31.445** · +25,5% | −4,6% | 9,3% · 1,19 | 60% · 60% | −2,0% · +6,8% |
-| **ATR ≈ 500/400/1.500** | **R\$ 24.150** · +19,1% | −4,8% | 8,2% · 0,70 | 55% · 56% | −3,0% · +7,2% |
-| **pontos fixos (vídeo)** | **R\$ 29.169** · +23,7% | −3,3% | 8,9% · 1,08 | 58% · 56% | −2,4% · +10,6% |
-| **risco 1%** | **R\$ 41.070** · +32,4% | −9,1% | 14,4% · 1,18 | 60% · 63% | −4,6% · +11,4% |
+| **ATR 0,15 / 0,15 / 5×** | **R\$ 31.461** · +25,6% | −4,6% | 9,3% · 1,19 | 60% · 60% | −2,0% · +6,8% |
+| **ATR ≈ 500/400/1.500** | **R\$ 24.163** · +19,1% | −4,8% | 8,2% · 0,70 | 55% · 56% | −3,0% · +7,2% |
+| **pontos fixos (vídeo)** | **R\$ 29.183** · +23,7% | −3,3% | 8,9% · 1,08 | 58% · 56% | −2,4% · +10,6% |
+| **risco 1%** | **R\$ 41.091** · +32,4% | −9,1% | 14,4% · 1,18 | 60% · 63% | −4,6% · +11,4% |
 | **pura** | **R\$ 17.140** · +11,3% | −6,2% | 9,3% · −0,10 | 50% · 52% | −2,9% · +5,7% |
-| **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
+| **CDI** | **R\$ 18.360** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
 | **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/pullback-na-media_queda.png)
@@ -155,11 +155,11 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **ATR 0,15 / 0,15 / 5×** | +7,5% | +47,1% | +19,7% | +10,8% | +21,2% | +23,7% | **+214,5%** (+25,5% · R\$ 31.445) |
-| **ATR ≈ 500/400/1.500** | +4,4% | +33,3% | +13,3% | +12,0% | +21,5% | +12,5% | **+141,5%** (+19,1% · R\$ 24.150) |
-| **pontos fixos (vídeo)** | +1,9% | +41,3% | +12,1% | +7,1% | +18,5% | +42,3% | **+191,7%** (+23,7% · R\$ 29.169) |
-| **risco 1%** | +10,2% | +70,5% | +24,7% | +9,6% | +29,0% | +24,0% | **+310,7%** (+32,4% · R\$ 41.070) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
+| **ATR 0,15 / 0,15 / 5×** | +7,5% | +47,1% | +19,7% | +10,8% | +21,2% | +23,7% | **+214,6%** (+25,6% · R\$ 31.461) |
+| **ATR ≈ 500/400/1.500** | +4,4% | +33,3% | +13,3% | +12,0% | +21,5% | +12,5% | **+141,6%** (+19,1% · R\$ 24.163) |
+| **pontos fixos (vídeo)** | +1,9% | +41,3% | +12,1% | +7,1% | +18,5% | +42,4% | **+191,8%** (+23,7% · R\$ 29.183) |
+| **risco 1%** | +10,2% | +70,5% | +24,7% | +9,6% | +29,0% | +24,1% | **+310,9%** (+32,4% · R\$ 41.091) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,9% | **+83,6%** (+12,8% · R\$ 18.360) |
 | **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *risco 1%* | *risco 1%* | *risco 1%* | *ATR ≈ 500/400/1.500* | *Ibovespa* | *pontos fixos (vídeo)* | *risco 1%* |
 
@@ -232,7 +232,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | out/2026 | +0,1% | +0,3% | +1,1% | −9,9% |
 > | nov/2026 | +2,0% | +2,8% | +1,0% | +6,2% |
 > | dez/2026 | +0,1% | +0,1% | +0,1% | −3,2% |
-> | **Acumulado** | **+214,5%** | **+310,7%** | **+83,5%** | **+63,5%** |
+> | **Acumulado** | **+214,6%** | **+310,9%** | **+83,6%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -258,6 +258,26 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **Cada condição importa?** | COMPLETO (versão principal): +0,52 → +0,15R · acompanhando o horário de verão dos EUA (janela segue Nova York): +0,44 → +0,14R · sem o toque na MME45: +0,17 → +0,16R · sem a distância da abertura: +0,29 → −0,04R · sem a MME200: +0,18 → −0,03R · sem fechar além da vela anterior: +0,37 → +0,12R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
 | **E se o custo for maior?** | 15 pts: +0,52 → +0,15R · 25 pts: +0,48 → +0,11R · 30 pts: +0,46 → +0,10R (treino → teste). |
+
+### O que falta para virar ✅ aprovado
+
+*Conta da bateria de 28/11/2026, refeita todo sábado com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
+
+| Exigência | Hoje | Precisa | Situação |
+|---|---|---|---|
+| Resultado no treino (2021–2023) | +0,52R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no treino | p abaixo de 0,001 | p abaixo de 0,08 | ✅ cumpre |
+| Resultado no teste (2024 em diante) | +0,15R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no teste | p 0,075 | p abaixo de 0,04 | ❌ não cumpre |
+| Parâmetros vizinhos que ganham | 9 de 9 | pelo menos 6 de 9 | ✅ cumpre |
+
+*p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
+
+**Depende de mais operações no teste.** Mantido o resultado médio de hoje (+0,15R por operação), faltam cerca de **85 operações** — uns **17 meses** no ritmo de 5,1 por mês.
+
+É estimativa, não promessa: se as próximas operações vierem mais fracas, o prazo aumenta ou o setup cai. O risco é de quem opera.
+
+**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje 0,075), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 9 de 9).
 
 ## Riscos e cuidados
 

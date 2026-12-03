@@ -1,6 +1,6 @@
 ---
 title: MACD na Tendência
-date: 2026-12-02
+date: 2026-12-03
 tags: [setup, win]
 ---
 
@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · velas das 9h00 às 11h30 e das 14h00 às 16h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "parecia uma coincidência, mas não era"](https://youtu.be/eHvY4bvS95c) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 22:09 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "parecia uma coincidência, mas não era"](https://youtu.be/eHvY4bvS95c) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 287.932** arriscando **1% do capital** por operação (+23% ao ano · pior queda −12% · cauda −21%)
@@ -55,7 +55,7 @@ tags: [setup, win]
 | **ATR 0,21 / 1,03** (principal) | stop 0,206 ATR · alvo 1,029 ATR (5,0× o stop) | 22% · 4,43 | +22,3 → +58,5 | +30,7% | −16,7% |
 | **como no vídeo: pontos fixos, com stop móvel** | stop 400 · alvo 1.500 pts | 29% · 2,94 | +19,3 → +45,0 | +29,3% | −13,0% |
 | **distância em ATR, sem stop móvel** | stop 400 · alvo 1.500 pts | 22% · 4,43 | +24,8 → +57,7 | +32,7% | −11,7% |
-| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | stop 400 · alvo 400 pts | 44% · 1,45 | +17,0 → +20,1 | +23,8% | −10,4% |
+| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | stop 400 · alvo 400 pts | 44% · 1,45 | +17,0 → +20,1 | +23,9% | −10,4% |
 | **alvo 2.000 (vídeo), ATR, sem stop móvel** | stop 400 · alvo 2.000 pts | 21% · 4,76 | +28,5 → +55,9 | +32,2% | −13,1% |
 
 ## Estatísticas da operação (1 contrato, em pontos)
@@ -176,14 +176,14 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
-| **ATR 0,21 / 1,03** | **R\$ 38.557** · +30,7% | −16,7% | 17,5% · 0,93 | 63% · 55% | −7,1% · +13,1% |
-| **como no vídeo: pontos fixos, com stop móvel** | **R\$ 36.494** · +29,3% | −13,0% | 14,8% · 1,00 | 55% · 56% | −3,1% · +13,6% |
-| **distância em ATR, sem stop móvel** | **R\$ 41.497** · +32,7% | −11,7% | 16,4% · 1,07 | 66% · 58% | −4,8% · +13,8% |
-| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | **R\$ 29.358** · +23,8% | −10,4% | 12,0% · 0,84 | 63% · 58% | −5,2% · +11,2% |
-| **alvo 2.000 (vídeo), ATR, sem stop móvel** | **R\$ 40.816** · +32,2% | −13,1% | 16,8% · 1,03 | 68% · 60% | −6,8% · +13,9% |
-| **risco 1%** | **R\$ 54.331** · +39,9% | −10,5% | 18,8% · 1,24 | 65% · 60% | −5,3% · +15,3% |
+| **ATR 0,21 / 1,03** | **R\$ 38.577** · +30,7% | −16,7% | 17,5% · 0,93 | 63% · 55% | −7,1% · +13,1% |
+| **como no vídeo: pontos fixos, com stop móvel** | **R\$ 36.513** · +29,3% | −13,0% | 14,8% · 1,00 | 55% · 56% | −3,1% · +13,6% |
+| **distância em ATR, sem stop móvel** | **R\$ 41.518** · +32,7% | −11,7% | 16,4% · 1,07 | 66% · 58% | −4,8% · +13,8% |
+| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | **R\$ 29.373** · +23,9% | −10,4% | 12,0% · 0,84 | 63% · 58% | −5,2% · +11,2% |
+| **alvo 2.000 (vídeo), ATR, sem stop móvel** | **R\$ 40.837** · +32,2% | −13,1% | 16,8% · 1,03 | 68% · 60% | −6,8% · +13,9% |
+| **risco 1%** | **R\$ 54.359** · +40,0% | −10,5% | 18,8% · 1,24 | 65% · 60% | −5,3% · +15,3% |
 | **pura** | **R\$ 21.019** · +15,9% | −18,2% | 17,5% · 0,24 | 50% · 50% | −8,1% · +11,8% |
-| **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
+| **CDI** | **R\$ 18.360** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
 | **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/macd-na-tendencia_queda.png)
@@ -192,13 +192,13 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **ATR 0,21 / 1,03** | −2,9% | +20,7% | +25,7% | +36,6% | +40,1% | +36,8% | **+285,6%** (+30,7% · R\$ 38.557) |
-| **como no vídeo: pontos fixos, com stop móvel** | +2,9% | +13,4% | +26,5% | +18,1% | +56,6% | +33,7% | **+264,9%** (+29,3% · R\$ 36.494) |
-| **distância em ATR, sem stop móvel** | −1,0% | +17,4% | +29,6% | +37,3% | +47,4% | +36,2% | **+315,0%** (+32,7% · R\$ 41.497) |
-| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | +0,6% | +22,0% | +22,6% | +23,4% | +29,1% | +22,5% | **+193,6%** (+23,8% · R\$ 29.358) |
-| **alvo 2.000 (vídeo), ATR, sem stop móvel** | −3,1% | +23,9% | +28,3% | +35,8% | +48,9% | +31,1% | **+308,2%** (+32,2% · R\$ 40.816) |
-| **risco 1%** | −2,8% | +27,8% | +30,3% | +51,6% | +60,7% | +37,8% | **+443,3%** (+39,9% · R\$ 54.331) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
+| **ATR 0,21 / 1,03** | −2,9% | +20,7% | +25,7% | +36,6% | +40,1% | +36,9% | **+285,8%** (+30,7% · R\$ 38.577) |
+| **como no vídeo: pontos fixos, com stop móvel** | +2,9% | +13,4% | +26,5% | +18,1% | +56,6% | +33,8% | **+265,1%** (+29,3% · R\$ 36.513) |
+| **distância em ATR, sem stop móvel** | −1,0% | +17,4% | +29,6% | +37,3% | +47,4% | +36,3% | **+315,2%** (+32,7% · R\$ 41.518) |
+| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | +0,6% | +22,0% | +22,6% | +23,4% | +29,1% | +22,5% | **+193,7%** (+23,9% · R\$ 29.373) |
+| **alvo 2.000 (vídeo), ATR, sem stop móvel** | −3,1% | +23,9% | +28,3% | +35,8% | +48,9% | +31,2% | **+308,4%** (+32,2% · R\$ 40.837) |
+| **risco 1%** | −2,8% | +27,8% | +30,3% | +51,6% | +60,7% | +37,9% | **+443,6%** (+40,0% · R\$ 54.359) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,9% | **+83,6%** (+12,8% · R\$ 18.360) |
 | **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *como no vídeo: pontos fixos, com stop móvel* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* |
 
@@ -270,8 +270,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | −2,3% | −0,4% | +1,1% | +5,0% |
 > | out/2026 | −2,4% | −0,5% | +1,1% | −9,9% |
 > | nov/2026 | +2,9% | +1,7% | +1,0% | +6,2% |
-> | dez/2026 | −1,2% | −0,7% | +0,1% | −3,2% |
-> | **Acumulado** | **+285,6%** | **+443,3%** | **+83,5%** | **+63,5%** |
+> | dez/2026 | −1,2% | −0,6% | +0,1% | −3,2% |
+> | **Acumulado** | **+285,8%** | **+443,6%** | **+83,6%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -299,6 +299,26 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **Cada condição importa?** | COMPLETO (versão principal): +0,08 → +0,17R · sem o MACD: +0,08 → +0,11R · MACD linha em vez do histograma: +0,08 → +0,14R · sem 'MACD subindo': +0,07 → +0,15R · sem a máxima/mínima do dia anterior: +0,02 → +0,07R · sem a distância da abertura: +0,08 → +0,09R · sem o horário (velas das 9h00 às 17h00): +0,06 → +0,12R · sem break even: +0,03 → +0,16R · COM stop móvel (como no vídeo): +0,05 → +0,12R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
 | **E se o custo for maior?** | 15 pts: +0,08 → +0,17R · 25 pts: +0,05 → +0,15R · 30 pts: +0,04 → +0,13R (treino → teste). |
+
+### O que falta para virar ✅ aprovado
+
+*Conta da bateria de 28/11/2026, refeita todo sábado com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
+
+| Exigência | Hoje | Precisa | Situação |
+|---|---|---|---|
+| Resultado no treino (2021–2023) | +0,08R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no treino | p 0,149 | p abaixo de 0,08 | ❌ não cumpre |
+| Resultado no teste (2024 em diante) | +0,17R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no teste | p abaixo de 0,001 | p abaixo de 0,04 | ✅ cumpre |
+| Parâmetros vizinhos que ganham | 12 de 12 | pelo menos 8 de 12 | ✅ cumpre |
+
+*p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
+
+**Pelas regras atuais, este setup não vira aprovado.** O que o barra é o treino (2021–2023), que não recebe dado novo: nenhum pregão futuro muda esse número. O teste, que é a parte que cresce a cada pregão, ele já cumpre.
+
+Leitura: fraco no treino e forte no teste é o contrário do setup ajustado demais ao passado, mas a regra existe para não promover ninguém por um período só. Quem opera um promissor assim aposta que o teste continua valendo — o risco é de quem opera.
+
+**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje abaixo de 0,001), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 12 de 12).
 
 ## Riscos e cuidados
 

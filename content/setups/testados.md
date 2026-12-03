@@ -1,6 +1,6 @@
 ---
 title: Setups testados
-date: 2026-12-02
+date: 2026-12-03
 tags: [setup]
 ---
 
@@ -11,6 +11,7 @@ tags: [setup]
 > 🟡 PROMISSOR: positivo no teste e ganha do acaso no teste (p < 0,10), com pelo menos metade da vizinhança positiva nos dois períodos (o treino pode ter sido fraco).
 > ❌ REPROVADO: o resto.
 > MARGEM (para não mudar toda semana por oscilação): um setup já avaliado só SOBE de nível se passar com folga (limites de p 20% mais rígidos: 0,04 / 0,08) e só CAI se falhar com folga (20% mais frouxos: 0,06 / 0,12); no meio, mantém o veredito anterior.
+> VETO DO ADMINISTRADOR: um setup que os dados aprovam pode ser reprovado pelo administrador por motivo de operação (horário, liquidez, execução com muitos contratos). Sai do ranking e dos avisos, e o motivo fica escrito na linha dele, junto com o que os dados diziam.
 >
 > R por operação = resultado líquido (custo de 15 pts) em múltiplos do stop. Treino = nov/2021 a 2023 · teste = 2024 em diante. p = chance de o acaso fazer igual ou melhor (abaixo de 0,05 = muito difícil ser sorte).
 
@@ -33,11 +34,11 @@ tags: [setup]
 | [**MACD na Tendência**](macd-na-tendencia) · [vídeo](https://youtu.be/eHvY4bvS95c) | 🟡 promissor | +0,08 → +0,17 | 0,000 | 12/12 | 28/11/2026 |
 | [**Pullback na Média**](pullback-na-media) · [vídeo](https://youtu.be/iIaJDFRbNpI) | 🟡 promissor | +0,52 → +0,15 | 0,075 | 9/9 | 28/11/2026 |
 | [**Rompimento da Média de 200**](rompe-media-200) · [vídeo](https://youtu.be/GGi3PKhC0Jo) | 🟡 promissor | +0,23 → +0,14 | 0,116 | 8/12 | 28/11/2026 |
-| [**Pôr do Sol (17h45)**](por-do-sol) · [vídeo](https://youtu.be/HswLyQd9rm8) | 🟡 promissor | +0,04 → +0,09 | 0,000 | 6/12 | 28/11/2026 |
 | **Vela das 10h15 (só a cor)** · [vídeo](https://youtu.be/FPDULDqXgkI) | ❌ reprovado | +0,06 → +0,19 | 0,064 | 1/15 | 28/11/2026 |
 | **Gap do Índice** · [vídeo](https://youtu.be/qkJhpWRRW_U) | ❌ reprovado | +0,04 → +0,18 | 0,104 | 4/12 | 28/11/2026 |
 | **Gap em percentual** · [vídeo](https://youtu.be/QCEu_frdHFE) | ❌ reprovado | +0,03 → +0,14 | 0,094 | 7/12 | 28/11/2026 |
 | **Tendência do Mês na Sexta** · [vídeo](https://youtu.be/yOiGlNcxmYE) | ❌ reprovado | +0,11 → +0,12 | 0,143 | 6/9 | 28/11/2026 |
+| **Pôr do Sol (17h45)** · [vídeo](https://youtu.be/HswLyQd9rm8) | ❌ **reprovado pelo administrador** em 03/12/2026: complicado de operar com muitos contratos no fim do dia (o sinal é a vela das 17h45 e a saída é às 18h10). Pelos dados: 🟡 promissor | +0,04 → +0,09 | 0,000 | 6/12 | 28/11/2026 |
 | **Vela das 10h15** · [vídeo](https://youtu.be/Pn9YLIjcG0E) | ❌ reprovado | −0,05 → +0,05 | 0,008 | 0/12 | 28/11/2026 |
 | **Primeira Vela M5 (ter/qui/sex)** · [vídeo](https://youtu.be/JNVkWLzJRNU) | ❌ reprovado | +0,04 → +0,03 | 0,246 | 2/12 | 28/11/2026 |
 | **Reversão no Extremo** · [vídeo](https://youtu.be/YbMMQlSbsII) | ❌ reprovado | +0,02 → +0,01 | 0,090 | 1/12 | 28/11/2026 |

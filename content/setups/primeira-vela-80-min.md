@@ -1,6 +1,6 @@
 ---
 title: Primeira Vela de 80 Minutos
-date: 2026-12-02
+date: 2026-12-03
 tags: [setup, win]
 ---
 
@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · dia escolhido pelo autor · Mini índice (WIN) · gráfico de 80 minutos · só a primeira vela do dia (9h00–10h20)
 
-🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 22:09 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 392.517** arriscando **1% do capital** por operação (+31% ao ano · pior queda −18% · cauda −22%)
@@ -52,8 +52,8 @@ tags: [setup, win]
 | Versão | Regra | Acerto · payoff | Treino → teste (pts/op) | Ao ano (+ CDI) | Pior queda (+ CDI) |
 |---|---|---|---|---|---|
 | **ATR 0,15 / 1,28** (principal) | stop 0,154 ATR · alvo 1,285 ATR (8,3× o stop) | 22% · 5,27 | +41,9 → +136,6 | +34,0% | −12,8% |
-| **como no vídeo: ter–qui, pontos fixos** | stop 600 · alvo 2.500 pts | 35% · 2,29 | −1,1 → +96,9 | +23,2% | −14,4% |
-| **ter–qui, sombra em ATR** | stop 600 · alvo 2.500 pts | 34% · 2,41 | −19,8 → +126,9 | +25,9% | −16,9% |
+| **como no vídeo: ter–qui, pontos fixos** | stop 600 · alvo 2.500 pts | 35% · 2,29 | −1,1 → +96,9 | +23,3% | −14,4% |
+| **ter–qui, sombra em ATR** | stop 600 · alvo 2.500 pts | 34% · 2,41 | −19,8 → +126,9 | +26,0% | −16,9% |
 | **todos os dias, sombra em ATR** | stop 600 · alvo 2.500 pts | 33% · 2,30 | −4,5 → +64,9 | +23,8% | −21,1% |
 | **1ª configuração (stop 300 · móvel 1.500), ter–qui, ATR** | stop 300 · alvo 2.500 pts | 22% · 5,38 | +51,6 → +122,6 | +33,2% | −9,0% |
 
@@ -175,14 +175,14 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
-| **ATR 0,15 / 1,28** | **R\$ 43.594** · +34,0% | −12,8% | 15,6% · 1,18 | 63% · 60% | −4,0% · +13,8% |
-| **como no vídeo: ter–qui, pontos fixos** | **R\$ 28.652** · +23,2% | −14,4% | 14,4% · 0,69 | 50% · 52% | −6,3% · +10,1% |
-| **ter–qui, sombra em ATR** | **R\$ 31.955** · +25,9% | −16,9% | 15,6% · 0,78 | 56% · 52% | −6,3% · +13,2% |
-| **todos os dias, sombra em ATR** | **R\$ 29.337** · +23,8% | −21,1% | 19,7% · 0,57 | 52% · 53% | −10,4% · +15,5% |
-| **1ª configuração (stop 300 · móvel 1.500), ter–qui, ATR** | **R\$ 42.403** · +33,2% | −9,0% | 14,3% · 1,23 | 61% · 58% | −3,9% · +13,5% |
-| **risco 1%** | **R\$ 73.465** · +48,6% | −13,6% | 22,5% · 1,33 | 65% · 68% | −6,8% · +17,3% |
+| **ATR 0,15 / 1,28** | **R\$ 43.616** · +34,0% | −12,8% | 15,6% · 1,18 | 63% · 60% | −4,0% · +13,8% |
+| **como no vídeo: ter–qui, pontos fixos** | **R\$ 28.667** · +23,3% | −14,4% | 14,4% · 0,69 | 50% · 52% | −6,3% · +10,1% |
+| **ter–qui, sombra em ATR** | **R\$ 31.971** · +26,0% | −16,9% | 15,6% · 0,78 | 56% · 52% | −6,3% · +13,2% |
+| **todos os dias, sombra em ATR** | **R\$ 29.352** · +23,8% | −21,1% | 19,7% · 0,57 | 52% · 53% | −10,4% · +15,5% |
+| **1ª configuração (stop 300 · móvel 1.500), ter–qui, ATR** | **R\$ 42.424** · +33,2% | −9,0% | 14,3% · 1,23 | 61% · 58% | −3,9% · +13,5% |
+| **risco 1%** | **R\$ 73.501** · +48,6% | −13,6% | 22,5% · 1,33 | 65% · 68% | −6,8% · +17,3% |
 | **pura** | **R\$ 23.765** · +18,8% | −15,6% | 15,6% · 0,40 | 52% · 48% | −5,0% · +12,7% |
-| **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
+| **CDI** | **R\$ 18.360** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
 | **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/primeira-vela-80-min_queda.png)
@@ -191,13 +191,13 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **ATR 0,15 / 1,28** | +7,7% | +9,1% | +27,7% | +37,8% | +46,7% | +43,7% | **+335,9%** (+34,0% · R\$ 43.594) |
-| **como no vídeo: ter–qui, pontos fixos** | +9,8% | −0,2% | +14,3% | +32,8% | +39,4% | +23,6% | **+186,5%** (+23,2% · R\$ 28.652) |
-| **ter–qui, sombra em ATR** | +1,6% | −0,4% | +14,3% | +32,9% | +47,4% | +40,9% | **+219,6%** (+25,9% · R\$ 31.955) |
-| **todos os dias, sombra em ATR** | −1,4% | +3,2% | +18,0% | +32,0% | +54,7% | +19,8% | **+193,4%** (+23,8% · R\$ 29.337) |
-| **1ª configuração (stop 300 · móvel 1.500), ter–qui, ATR** | +6,5% | +14,7% | +27,8% | +29,8% | +44,5% | +44,7% | **+324,0%** (+33,2% · R\$ 42.403) |
-| **risco 1%** | +10,2% | +7,2% | +36,6% | +73,1% | +77,3% | +48,4% | **+634,7%** (+48,6% · R\$ 73.465) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
+| **ATR 0,15 / 1,28** | +7,7% | +9,1% | +27,7% | +37,8% | +46,7% | +43,8% | **+336,2%** (+34,0% · R\$ 43.616) |
+| **como no vídeo: ter–qui, pontos fixos** | +9,8% | −0,2% | +14,3% | +32,8% | +39,4% | +23,7% | **+186,7%** (+23,3% · R\$ 28.667) |
+| **ter–qui, sombra em ATR** | +1,6% | −0,4% | +14,3% | +32,9% | +47,4% | +41,0% | **+219,7%** (+26,0% · R\$ 31.971) |
+| **todos os dias, sombra em ATR** | −1,4% | +3,2% | +18,0% | +32,0% | +54,7% | +19,9% | **+193,5%** (+23,8% · R\$ 29.352) |
+| **1ª configuração (stop 300 · móvel 1.500), ter–qui, ATR** | +6,5% | +14,7% | +27,8% | +29,8% | +44,5% | +44,7% | **+324,2%** (+33,2% · R\$ 42.424) |
+| **risco 1%** | +10,2% | +7,2% | +36,6% | +73,1% | +77,3% | +48,5% | **+635,0%** (+48,6% · R\$ 73.501) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,9% | **+83,6%** (+12,8% · R\$ 18.360) |
 | **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *risco 1%* | *1ª configuração (stop 300 · móvel 1.500), ter–qui, ATR* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* |
 
@@ -270,7 +270,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | out/2026 | −2,9% | −2,4% | +1,1% | −9,9% |
 > | nov/2026 | −2,7% | −2,1% | +1,0% | +6,2% |
 > | dez/2026 | +12,5% | +10,4% | +0,1% | −3,2% |
-> | **Acumulado** | **+335,9%** | **+634,7%** | **+83,5%** | **+63,5%** |
+> | **Acumulado** | **+336,2%** | **+635,0%** | **+83,6%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -298,6 +298,24 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **Cada condição importa?** | COMPLETO (versão principal): +0,14 → +0,44R · sem o filtro da sombra: +0,03 → +0,31R · sombra máxima de 150: +0,56 → +0,40R · sombra máxima de 500: +0,07 → +0,33R · todos os dias da semana: +0,09 → +0,20R · sem break even: +0,14 → +0,44R · sem stop móvel: +0,15 → +0,42R · sem break even e sem stop móvel: +0,15 → +0,42R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
 | **E se o custo for maior?** | 15 pts: +0,14 → +0,44R · 25 pts: +0,10 → +0,41R · 30 pts: +0,09 → +0,39R (treino → teste). |
+
+### O que falta para virar ✅ aprovado
+
+*Conta da bateria de 28/11/2026, refeita todo sábado com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
+
+| Exigência | Hoje | Precisa | Situação |
+|---|---|---|---|
+| Resultado no treino (2021–2023) | +0,14R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no treino | p 0,387 | p abaixo de 0,08 | ❌ não cumpre |
+| Resultado no teste (2024 em diante) | +0,44R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no teste | p 0,003 | p abaixo de 0,04 | ✅ cumpre |
+| Parâmetros vizinhos que ganham | 7 de 12 | pelo menos 8 de 12 | ❌ não cumpre |
+
+*p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
+
+**Por regra, este setup fica no máximo como promissor**, porque o dia da semana (terça a quinta) foi escolhido pelo autor do vídeo olhando o mesmo período que usamos. Só dados novos, fora desse período, podem mudar isso.
+
+**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje 0,003), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 7 de 12).
 
 ## Riscos e cuidados
 

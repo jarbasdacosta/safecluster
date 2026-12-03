@@ -1,6 +1,6 @@
 ---
 title: Donchian com Médias
-date: 2026-12-02
+date: 2026-12-03
 tags: [setup, win]
 ---
 
@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · das 10h às 16h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "perde quase sempre, mas quando acerta paga tudo"](https://youtu.be/11F3W1gsnGM) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 02/12/2026 22:09 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "perde quase sempre, mas quando acerta paga tudo"](https://youtu.be/11F3W1gsnGM) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 1.195.556** arriscando **1% do capital** por operação (+63% ao ano · pior queda −26% · cauda −38%)
@@ -56,7 +56,7 @@ tags: [setup, win]
 | **alvo 1.000** | stop 300 · alvo 1.000 pts | 28% · 3,10 | +35,0 → +37,8 | +36,5% | −11,7% |
 | **alvo 2.500, stop 200 (payoff 5 do vídeo)** | stop 200 · alvo 2.500 pts | 19% · 5,67 | +46,7 → +54,0 | +46,7% | −11,4% |
 | **sem break even** | stop 300 · alvo 100 pts | 77% · 0,27 | −8,8 → −2,3 | +6,5% | −12,2% |
-| **canal de 40 períodos** | stop 300 · alvo 100 pts | 78% · 0,27 | −6,1 → +0,7 | +10,4% | −8,3% |
+| **canal de 40 períodos** | stop 300 · alvo 100 pts | 78% · 0,27 | −6,1 → +0,7 | +10,5% | −8,3% |
 
 ## Estatísticas da operação (1 contrato, em pontos)
 
@@ -195,15 +195,15 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
-| **ATR 0,10 / 1,29** | **R\$ 61.596** · +43,5% | −10,5% | 19,2% · 1,35 | 66% · 58% | −5,4% · +16,8% |
-| **como no vídeo (alvo 100, break even 300)** | **R\$ 13.751** · +6,5% | −12,2% | 7,7% · −0,71 | 39% · 44% | −3,0% · +6,2% |
-| **alvo 1.000** | **R\$ 47.877** · +36,5% | −11,7% | 16,9% · 1,21 | 65% · 66% | −5,2% · +12,7% |
-| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | **R\$ 68.927** · +46,7% | −11,4% | 18,1% · 1,54 | 66% · 55% | −5,4% · +17,8% |
-| **sem break even** | **R\$ 13.751** · +6,5% | −12,2% | 7,7% · −0,71 | 39% · 44% | −3,0% · +6,2% |
-| **canal de 40 períodos** | **R\$ 16.488** · +10,4% | −8,3% | 6,9% · −0,27 | 44% · 44% | −2,2% · +5,3% |
-| **risco 1%** | **R\$ 224.003** · +85,4% | −23,6% | 40,3% · 1,43 | 66% · 66% | −11,4% · +44,8% |
+| **ATR 0,10 / 1,29** | **R\$ 61.628** · +43,5% | −10,5% | 19,2% · 1,35 | 66% · 58% | −5,4% · +16,8% |
+| **como no vídeo (alvo 100, break even 300)** | **R\$ 13.758** · +6,5% | −12,2% | 7,7% · −0,71 | 39% · 44% | −3,0% · +6,2% |
+| **alvo 1.000** | **R\$ 47.901** · +36,5% | −11,7% | 16,9% · 1,21 | 65% · 66% | −5,2% · +12,7% |
+| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | **R\$ 68.962** · +46,7% | −11,4% | 18,1% · 1,54 | 66% · 55% | −5,4% · +17,8% |
+| **sem break even** | **R\$ 13.758** · +6,5% | −12,2% | 7,7% · −0,71 | 39% · 44% | −3,0% · +6,2% |
+| **canal de 40 períodos** | **R\$ 16.497** · +10,5% | −8,3% | 6,9% · −0,27 | 44% · 44% | −2,2% · +5,3% |
+| **risco 1%** | **R\$ 224.118** · +85,4% | −23,6% | 40,3% · 1,43 | 66% · 66% | −11,4% · +44,8% |
 | **pura** | **R\$ 33.586** · +27,2% | −12,5% | 19,2% · 0,72 | 60% · 56% | −6,4% · +15,4% |
-| **CDI** | **R\$ 18.351** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
+| **CDI** | **R\$ 18.360** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,1% · +1,3% |
 | **Ibovespa** | **R\$ 16.355** · +10,3% | −21,5% | 18,8% · −0,03 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/donchian-com-medias_queda.png)
@@ -212,14 +212,14 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **ATR 0,10 / 1,29** | −6,9% | +74,2% | +29,5% | +17,2% | +46,7% | +70,5% | **+516,0%** (+43,5% · R\$ 61.596) |
-| **como no vídeo (alvo 100, break even 300)** | +0,2% | +1,1% | +3,1% | +2,8% | +16,7% | +9,8% | **+37,5%** (+6,5% · R\$ 13.751) |
-| **alvo 1.000** | −2,2% | +61,3% | +21,0% | +17,5% | +52,7% | +39,8% | **+378,8%** (+36,5% · R\$ 47.877) |
-| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | −9,5% | +80,0% | +33,1% | +16,1% | +46,2% | +87,3% | **+589,3%** (+46,7% · R\$ 68.927) |
-| **sem break even** | +0,2% | +1,1% | +3,1% | +2,8% | +16,7% | +9,8% | **+37,5%** (+6,5% · R\$ 13.751) |
-| **canal de 40 períodos** | −0,7% | +11,4% | +3,3% | +11,9% | +15,7% | +11,5% | **+64,9%** (+10,4% · R\$ 16.488) |
-| **risco 1%** | −14,9% | +173,6% | +51,8% | +25,9% | +129,6% | +119,2% | **+2140,0%** (+85,4% · R\$ 224.003) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,8% | **+83,5%** (+12,8% · R\$ 18.351) |
+| **ATR 0,10 / 1,29** | −6,9% | +74,2% | +29,5% | +17,2% | +46,7% | +70,6% | **+516,3%** (+43,5% · R\$ 61.628) |
+| **como no vídeo (alvo 100, break even 300)** | +0,2% | +1,1% | +3,1% | +2,8% | +16,7% | +9,8% | **+37,6%** (+6,5% · R\$ 13.758) |
+| **alvo 1.000** | −2,2% | +61,3% | +21,0% | +17,5% | +52,7% | +39,9% | **+379,0%** (+36,5% · R\$ 47.901) |
+| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | −9,5% | +80,0% | +33,1% | +16,1% | +46,2% | +87,4% | **+589,6%** (+46,7% · R\$ 68.962) |
+| **sem break even** | +0,2% | +1,1% | +3,1% | +2,8% | +16,7% | +9,8% | **+37,6%** (+6,5% · R\$ 13.758) |
+| **canal de 40 períodos** | −0,7% | +11,4% | +3,3% | +11,9% | +15,7% | +11,6% | **+65,0%** (+10,5% · R\$ 16.497) |
+| **risco 1%** | −14,9% | +173,6% | +51,8% | +25,9% | +129,6% | +119,3% | **+2141,2%** (+85,4% · R\$ 224.118) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +12,9% | **+83,6%** (+12,8% · R\$ 18.360) |
 | **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +7,1% | **+63,5%** (+10,3% · R\$ 16.355) |
 | *Quem ganhou* | *CDI* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* |
 
@@ -291,8 +291,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | −0,5% | −0,6% | +1,1% | +5,0% |
 > | out/2026 | +6,0% | +7,4% | +1,1% | −9,9% |
 > | nov/2026 | +11,1% | +14,8% | +1,0% | +6,2% |
-> | dez/2026 | −0,8% | −1,0% | +0,1% | −3,2% |
-> | **Acumulado** | **+516,0%** | **+2140,0%** | **+83,5%** | **+63,5%** |
+> | dez/2026 | −0,8% | −0,9% | +0,1% | −3,2% |
+> | **Acumulado** | **+516,3%** | **+2141,2%** | **+83,6%** | **+63,5%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -321,6 +321,26 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | **Cada condição importa?** | COMPLETO (versão principal): +0,22 → +0,25R · sem as três médias: +0,12 → +0,13R · canal de 10 períodos: +0,22 → +0,17R · sem break even: +0,20 → +0,25R · o dia todo (9h–17h): +0,16 → +0,18R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
 | **E se o custo for maior?** | 15 pts: +0,22 → +0,25R · 25 pts: +0,17 → +0,20R · 30 pts: +0,15 → +0,18R (treino → teste). |
+
+### O que falta para virar ✅ aprovado
+
+*Conta da bateria de 28/11/2026, refeita todo sábado com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
+
+| Exigência | Hoje | Precisa | Situação |
+|---|---|---|---|
+| Resultado no treino (2021–2023) | +0,22R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no treino | p 0,194 | p abaixo de 0,08 | ❌ não cumpre |
+| Resultado no teste (2024 em diante) | +0,25R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no teste | p abaixo de 0,001 | p abaixo de 0,04 | ✅ cumpre |
+| Parâmetros vizinhos que ganham | 9 de 12 | pelo menos 8 de 12 | ✅ cumpre |
+
+*p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
+
+**Pelas regras atuais, este setup não vira aprovado.** O que o barra é o treino (2021–2023), que não recebe dado novo: nenhum pregão futuro muda esse número. O teste, que é a parte que cresce a cada pregão, ele já cumpre.
+
+Leitura: fraco no treino e forte no teste é o contrário do setup ajustado demais ao passado, mas a regra existe para não promover ninguém por um período só. Quem opera um promissor assim aposta que o teste continua valendo — o risco é de quem opera.
+
+**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje abaixo de 0,001), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 9 de 12).
 
 ## Riscos e cuidados
 
