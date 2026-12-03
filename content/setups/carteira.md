@@ -6,7 +6,7 @@ tags: [setup, carteira]
 
 **O que acontece quando os setups aprovados são operados juntos? A carteira divide o capital igualmente entre eles e testa todas as combinações, sempre comparando com o CDI e com o Ibovespa comprado.**
 
-*Página gerada em 03/12/2026 14:09 BRT · dados de 01/11/2021 a 02/12/2026 · [voltar para todos os setups](./)*
+*Página gerada em 03/12/2026 17:26 BRT · dados de 01/11/2021 a 02/12/2026 · [voltar para todos os setups](./)*
 
 > [!success] Em resumo: com R\$ 10.000, operando os 17 setups juntos (capital dividido igualmente, capital no CDI)
 > - **R\$ 40.924** (+32% ao ano · pior queda −12% · Sharpe 1,24)
@@ -210,7 +210,7 @@ A tabela acima mostra cada combinação no tamanho de posição dela. Esta aqui 
 | 19 | Fibo 50% ·FIB + MACD ·TEN + Pullback ·PUL + Duas Médias ·DUA + Rompe 200 ·ROM | +129% · R\$ 654.391 | −18,0% · 65 d | −22% · **−32%** | 25 seguidas |
 | 20 | Fibo 50% ·FIB + IFR ·TEN + Pullback ·PUL + Rompe 200 ·ROM + Bollinger ·TEN | +177% · R\$ 1.698.534 | −23,7% · 68 d | −23% · **−34%** | 15 seguidas |
 
-*Todas as linhas arriscam **1% do capital em cada operação**. em cada setup — não é o tamanho recomendado (que é 1% dividido entre os setups da carteira). e sim o nivelamento que torna o risco comparável: com o mesmo risco por operação. carteira com mais setups fica com mais risco aberto ao mesmo tempo. e é isso que a coluna de queda mostra. **Pior queda real** = o que de fato aconteceu. que foi um sorteio só. **Sorteio** = as mesmas operações em outra ordem. 1.000 vezes: a típica é a mediana e a de 1 em 20 é o percentil 5 — de cada 20 histórias. uma foi pior que aquilo. **Dimensione pela coluna de 1 em 20**. não pela queda real. **Pior sequência** = o maior número de operações perdedoras seguidas.*
+*Todas as linhas arriscam **1% do capital em cada operação**, em cada setup — não é o tamanho recomendado (que é 1% dividido entre os setups da carteira), e sim o nivelamento que torna o risco comparável: com o mesmo risco por operação, carteira com mais setups fica com mais risco aberto ao mesmo tempo, e é isso que a coluna de queda mostra. **Pior queda real** = o que de fato aconteceu, que foi um sorteio só. **Sorteio** = as mesmas operações em outra ordem, 1.000 vezes: a típica é a mediana e a de 1 em 20 é o percentil 5 — de cada 20 histórias, uma foi pior que aquilo. **Dimensione pela coluna de 1 em 20**, não pela queda real. **Pior sequência** = o maior número de operações perdedoras seguidas.*
 
 
 **1% × 2% do capital: o que muda**
@@ -228,6 +228,16 @@ Porque é a **1ª do [ranking de carteiras](../entender/o-ranking)**, a mesma r�
 **A carteira em operação é outra: IFR + Pullback + Duas Médias + Bollinger**, a 2ª do ranking. É a que o robô executa ([robôs](robos)) e a que a página das [operações](operacoes) acompanha. Recomendada e operada respondem a perguntas diferentes: qual o método põe em primeiro, e o que está de fato rodando.
 
 **Balizador: IFR + Pullback + Bollinger**, a 14ª do ranking. É a carteira operada antes da atual, mantida como ponto fixo de comparação.
+
+**Em quanto tempo cada uma chega ao teto de contratos.** O lote cresce com o capital até o teto de 2.000 contratos. A tabela mostra em quantos meses de histórico, contados do primeiro pregão e partindo de R\$ 100.000, cada carteira passou a operar esse número de contratos, com o risco calibrado do ranking.
+
+| Carteira | 100 | 500 | 1.000 | 2.000 | Operações no teto |
+|---|---|---|---|---|---|
+| **MACD + Pullback + Duas Médias + Bollinger** (recomendada) | 6,0 meses (04/2022) | 19,7 meses (06/2023) | 28,1 meses (02/2024) | 36,1 meses (10/2024) | 19% |
+| **IFR + Pullback + Duas Médias + Bollinger** (em operação) | 7,4 meses (06/2022) | 20,1 meses (06/2023) | 28,8 meses (03/2024) | 40,5 meses (03/2025) | 25% |
+| **IFR + Pullback + Bollinger** (balizador) | 10,2 meses (08/2022) | 32,7 meses (07/2024) | 42,5 meses (05/2025) | 49,2 meses (12/2025) | 3% |
+
+*Enquanto a carteira não chega ao teto, o retorno em percentual é o da coluna sem teto do ranking. Depois do teto o lote para de crescer: o ganho em reais continua, mas o percentual sobre o capital cai, e é por isso que a coluna com teto fica abaixo. **Operações no teto** é a parte das operações do histórico feita já com o lote travado. Quem começa com menos capital leva mais tempo para chegar a cada número. São datas de backtest, com uma única ordem das operações; o risco é de quem opera.*
 
 A **nota de sobrevivência** dela é 6,99 de 10, contra 8,35 da segunda colocada (IFR + Pullback + Duas Médias + Bollinger). Desde 03/12/2026 a nota não decide mais a recomendada: fica como uma segunda opinião, que faz outra pergunta. O que ela mede, medida por medida, tudo no treino (até 2023) e sem o CDI na conta de risco — o CDI pinga todo dia, preenche as quedas pequenas e esconde a diferença entre as carteiras:
 
@@ -268,7 +278,7 @@ A pergunta que a nota tenta responder não é *qual rendeu mais*. É **qual tem 
 
 A régua é **fixa**: a nota de uma combinação não depende de quais outras existem, então a primeira pela nota só troca quando os números dela mudam. Até 06/11/2026 a nota era a média das *posições* no ranking, e bastava um setup novo ser aprovado — trazendo milhares de combinações para o conjunto — para a recomendada mudar sem que nada nela tivesse piorado.
 
-Das **9.403** combinações possíveis. a tabela mostra as **30 melhores**.
+Das **9.403** combinações possíveis, a tabela mostra as **30 melhores**.
 
 | # · nota | Combinação | **⭐ 1% por setup: ao ano · queda** | ⭐ 1% dividido: ao ano · queda | Sobrevivência no treino: ret÷queda · dias no vermelho · pior 60 d | Pior ano · correlação |
 |---|---|---|---|---|---|
@@ -316,7 +326,7 @@ Das **9.403** combinações possíveis. a tabela mostra as **30 melhores**.
 | 5 | IFR ·TEN + Quinta ·QUI + Pullback ·PUL + Duas Médias ·DUA + Rompe 200 ·ROM | +36% · −2,5% | 39 d | −0,0% |
 | 6 | Fibo 50% ·FIB + MACD ·TEN + Pullback ·PUL + Duas Médias ·DUA + Rompe 200 ·ROM + Bollinger ·TEN | +35% · −2,4% | 44 d | −1,8% |
 
-**As 9.403 combinações completas** ficam fora da página. numa planilha: [**planilha (.xlsx)**](setups/combinacoes.xlsx) (2.021 KB). Lá os números são numéricos de verdade, então dá para ordenar e filtrar por qualquer coluna — coisa que a lista na página não permitia. Ela saiu daqui porque deixava a página pesada demais para abrir.
+**As 9.403 combinações completas** ficam fora da página, numa planilha: [**planilha (.xlsx)**](setups/combinacoes.xlsx) (2.021 KB). Lá os números são numéricos de verdade, então dá para ordenar e filtrar por qualquer coluna — coisa que a lista na página não permitia. Ela saiu daqui porque deixava a página pesada demais para abrir.
 
 *⚠️ = tem setup com dia da semana escolhido pelo autor do vídeo (fora da recomendação). O resultado com 1 contrato por R\$ 10 mil de cada combinação está na planilha. Correlação = média entre os setups da combinação. **Retorno ÷ queda, dias no vermelho e pior 60 dias** são medidos no TREINO (até 2023) e **sem o CDI**: é com eles que a recomendada é escolhida, e o CDI pingando todo dia preencheria as quedas pequenas e esconderia a diferença entre as combinações. Retorno ÷ queda de 2 = rendeu por ano o dobro da pior queda. **1% dividido** = 1% de risco repartido entre os setups (0,5% cada com 2, 0,33% com 3, 0,25% com 4): o mesmo risco total em todas as linhas, a comparação mais justa entre combinações. **1% por setup** = cada setup arrisca 1% do capital total em cada operação (veja abaixo) — com mais setups, mais risco aberto ao mesmo tempo, por isso as combinações grandes rendem e caem mais.*
 
