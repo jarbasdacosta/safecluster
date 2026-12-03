@@ -52,4 +52,4 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 >
 > Por isso as duas linhas acima são diferentes, e é a segunda que vale para quem vai operar. A [etapa 10](entender/limites) mostra a medição.
 
-*Gerado em 03/12/2026 11:14 a partir dos dados de 03/12/2026.*
+*Gerado em 03/12/2026 11:48 a partir dos dados de 03/12/2026.*
