@@ -1,6 +1,6 @@
 ---
 title: Glossário
-date: 2026-12-02
+date: 2026-12-03
 description: "Todos os termos usados no site, em português claro"
 tags: [entender]
 ---
@@ -70,6 +70,26 @@ A unidade negociada. No mini índice cada ponto de variação vale R\$ 0,20 por 
 ### Teto de contratos
 
 O limite de 2.000 contratos por operação que usamos no cálculo, por julgarmos que acima disso o mercado do mini índice não absorve a ordem sem o preço fugir.
+
+### Retorno sem teto
+
+O retorno composto ao ano com a posição acompanhando o capital, sem lote inteiro e sem teto de contratos. Não depende de quanto dinheiro a pessoa tem. É por ele que o ranking é ordenado, e é a mesma série em que o risco de cada carteira é calibrado.
+
+### Ano típico
+
+Para cada mês do histórico, a conta de quem tivesse começado ali com o capital inicial, um ano depois. O ano típico é o do meio dessa lista (a mediana). As janelas se sobrepõem, então são poucos testes independentes, não dezenas.
+
+### Pior janela de 12 meses
+
+O pior resultado entre todos os pontos de partida do **ano típico**: o ano que teria vivido quem começasse no pior momento do histórico.
+
+### Balizador
+
+A carteira que era operada antes da atual, mantida sempre junto do ranking como ponto fixo de comparação, tenha o método a escolhido ou não.
+
+### Veto do administrador
+
+Um setup pode passar nos dados e ainda assim ser reprovado por quem opera, por não ser executável na prática. O veto tira o setup de todas as carteiras, fica registrado com data e motivo na página dos testados, e o veredito dos dados continua publicado ao lado.
 
 ### Derrapagem
 

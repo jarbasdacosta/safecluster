@@ -300,7 +300,7 @@ Os três modos de risco lado a lado. **dividido** é 1% repartido entre os setup
 | Rentabilidade ao ano | +51,5% | +51,5% | +106,5% |
 | Pior queda do período | -25,9% | -25,9% | -48,1% |
 | Pior queda dentro de um ano | -25,9% | -25,9% | -48,1% |
-| Cauda — pior em 1 de 20 anos | -32,2% | -32,2% | -57,0% |
+| Cauda — pior em 1 de 20 anos | -33,8% | -33,8% | -57,6% |
 | Maior tempo sem novo topo (dias) | 312 | 312 | 315 |
 | Meses positivos | 59% | 59% | 59% |
 | Sharpe | 1,45 | 1,45 | 1,43 |

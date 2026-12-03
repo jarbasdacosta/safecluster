@@ -1,6 +1,6 @@
 ---
 title: 1 · O problema
-date: 2026-12-02
+date: 2026-12-03
 description: "O que incomoda em operar um setup sozinho"
 tags: [entender]
 ---
@@ -41,7 +41,7 @@ O **[pior queda](glossario#pior-queda)** — em inglês *drawdown*. Não é quan
 
 Suponha que a conta subiu de R\$ 100.000 para R\$ 180.000 e depois voltou para R\$ 120.000. Você está R\$ 20.000 acima do que começou — mas devolveu R\$ 60.000 de um dinheiro que já era seu. A pior queda aí foi de 33%. **É esse número que faz as pessoas desistirem**, porque o ponto mais alto você já considerava conquistado.
 
-Nos nossos 18 setups, operando um sozinho a 1% por operação:
+Nos nossos 17 setups, operando um sozinho a 1% por operação:
 
 |  |  |
 |---|---|
