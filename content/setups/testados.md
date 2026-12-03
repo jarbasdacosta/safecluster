@@ -12,6 +12,7 @@ tags: [setup]
 > ❌ REPROVADO: o resto.
 > MARGEM (para não mudar toda semana por oscilação): um setup já avaliado só SOBE de nível se passar com folga (limites de p 20% mais rígidos: 0,04 / 0,08) e só CAI se falhar com folga (20% mais frouxos: 0,06 / 0,12); no meio, mantém o veredito anterior.
 > VETO DO ADMINISTRADOR: um setup que os dados aprovam pode ser reprovado pelo administrador por motivo de operação (horário, liquidez, execução com muitos contratos). Sai do ranking e dos avisos, e o motivo fica escrito na linha dele, junto com o que os dados diziam.
+> SEGUNDA PORTA, AO VIVO (regra fixada em 03/12/2026, antes de existir o dado): um promissor vira ✅ APROVADO, CONFIRMADO AO VIVO se, contando só as operações com entrada a partir de 03/12/2026 da versão principal, tiver resultado positivo depois do custo, pelo menos 50 operações, ganhar do acaso com p < 0,04 e mantiver 2/3 da vizinhança. Se a versão principal mudar, a contagem recomeça. A porta original não muda, e depois de confirmado o setup só perde o selo com folga (p acima de 0,048 ou resultado negativo).
 >
 > R por operação = resultado líquido (custo de 15 pts) em múltiplos do stop. Treino = nov/2021 a 2023 · teste = 2024 em diante. p = chance de o acaso fazer igual ou melhor (abaixo de 0,05 = muito difícil ser sorte).
 

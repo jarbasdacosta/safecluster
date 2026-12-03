@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · só as velas das 10h00, 10h15, 10h30, 10h45 e 11h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "esse indicador é bizarro no mini índice"](https://youtu.be/D9mwdxexECE) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "esse indicador é bizarro no mini índice"](https://youtu.be/D9mwdxexECE) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 11:10 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 696.307** arriscando **1% do capital** por operação (+46% ao ano · pior queda −35% · cauda −54%)
@@ -271,9 +271,19 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 *p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
 
-**Pelas regras atuais, este setup não vira aprovado.** O que o barra é o treino (2021–2023), que não recebe dado novo: nenhum pregão futuro muda esse número. O teste, que é a parte que cresce a cada pregão, ele já cumpre.
+**Pela porta original, este setup não vira aprovado.** O que o barra é o treino (2021–2023), que não recebe dado novo: nenhum pregão futuro muda esse número. O caminho dele é a segunda porta, logo abaixo. O teste, que é a parte que cresce a cada pregão, ele já cumpre.
 
 Leitura: fraco no treino e forte no teste é o contrário do setup ajustado demais ao passado, mas a regra existe para não promover ninguém por um período só. Quem opera um promissor assim aposta que o teste continua valendo — o risco é de quem opera.
+
+**A segunda porta: o resultado ao vivo.** Desde 03/12/2026 cada operação nova deste setup conta para uma aprovação que não depende do treino. A regra foi fixada antes de existir o dado: resultado positivo depois do custo, pelo menos 50 operações, p abaixo de 0,04 contra o acaso, e a mesma vizinhança da tabela acima. Quem passa recebe o selo **aprovado, confirmado ao vivo**.
+
+| Exigência ao vivo | Hoje | Precisa | Situação |
+|---|---|---|---|
+| Operações desde 03/12/2026 | 0 | pelo menos 50 | ❌ ainda não |
+| Resultado ao vivo | — | acima de zero | ❌ ainda não |
+| Ganha do acaso ao vivo | ainda sem medida | p abaixo de 0,04 | ❌ ainda não |
+
+*Operações e resultado são contados todo dia, até a última operação registrada (02/12/2026 11:00); o p é medido na bateria de sábado (a última foi em 28/11/2026). Se a versão principal do setup mudar, a contagem recomeça. Poucas operações não provam nada: por isso o mínimo é alto e o prazo é de meses. O risco é de quem opera.*
 
 **O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje 0,022), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 9 de 9).
 

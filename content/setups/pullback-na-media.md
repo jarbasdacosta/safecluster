@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · velas das 10h30 às 12h30 e das 14h45 às 15h45
 
-🎬 **Vídeo de origem:** [Arthur 777 – "isso se repete milhares de vezes"](https://youtu.be/iIaJDFRbNpI) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "isso se repete milhares de vezes"](https://youtu.be/iIaJDFRbNpI) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 11:10 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 218.833** arriscando **1% do capital** por operação (+17% ao ano · pior queda −12% · cauda −15%)
@@ -276,6 +276,16 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 **Depende de mais operações no teste.** Mantido o resultado médio de hoje (+0,15R por operação), faltam cerca de **85 operações** — uns **17 meses** no ritmo de 5,1 por mês.
 
 É estimativa, não promessa: se as próximas operações vierem mais fracas, o prazo aumenta ou o setup cai. O risco é de quem opera.
+
+**A segunda porta: o resultado ao vivo.** Desde 03/12/2026 cada operação nova deste setup conta para uma aprovação que não depende do treino. A regra foi fixada antes de existir o dado: resultado positivo depois do custo, pelo menos 50 operações, p abaixo de 0,04 contra o acaso, e a mesma vizinhança da tabela acima. Quem passa recebe o selo **aprovado, confirmado ao vivo**.
+
+| Exigência ao vivo | Hoje | Precisa | Situação |
+|---|---|---|---|
+| Operações desde 03/12/2026 | 0 | pelo menos 50 | ❌ ainda não |
+| Resultado ao vivo | — | acima de zero | ❌ ainda não |
+| Ganha do acaso ao vivo | ainda sem medida | p abaixo de 0,04 | ❌ ainda não |
+
+*Operações e resultado são contados todo dia, até a última operação registrada (30/11/2026 12:16); o p é medido na bateria de sábado (a última foi em 28/11/2026). Se a versão principal do setup mudar, a contagem recomeça. Poucas operações não provam nada: por isso o mínimo é alto e o prazo é de meses. O risco é de quem opera.*
 
 **O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje 0,075), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 9 de 9).
 

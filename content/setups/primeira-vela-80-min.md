@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · dia escolhido pelo autor · Mini índice (WIN) · gráfico de 80 minutos · só a primeira vela do dia (9h00–10h20)
 
-🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 10:48 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 11:10 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 392.517** arriscando **1% do capital** por operação (+31% ao ano · pior queda −18% · cauda −22%)
@@ -313,7 +313,17 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 *p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
 
-**Por regra, este setup fica no máximo como promissor**, porque o dia da semana (terça a quinta) foi escolhido pelo autor do vídeo olhando o mesmo período que usamos. Só dados novos, fora desse período, podem mudar isso.
+**Por regra, este setup fica no máximo como promissor**, porque o dia da semana (terça a quinta) foi escolhido pelo autor do vídeo olhando o mesmo período que usamos. Só dados novos, fora desse período, podem mudar isso: é o que a segunda porta, logo abaixo, mede.
+
+**A segunda porta: o resultado ao vivo.** Desde 03/12/2026 cada operação nova deste setup conta para uma aprovação que não depende do treino. A regra foi fixada antes de existir o dado: resultado positivo depois do custo, pelo menos 50 operações, p abaixo de 0,04 contra o acaso, e a mesma vizinhança da tabela acima. Quem passa recebe o selo **aprovado, confirmado ao vivo**.
+
+| Exigência ao vivo | Hoje | Precisa | Situação |
+|---|---|---|---|
+| Operações desde 03/12/2026 | 0 | pelo menos 50 | ❌ ainda não |
+| Resultado ao vivo | — | acima de zero | ❌ ainda não |
+| Ganha do acaso ao vivo | ainda sem medida | p abaixo de 0,04 | ❌ ainda não |
+
+*Operações e resultado são contados todo dia, até a última operação registrada (02/12/2026 10:20); o p é medido na bateria de sábado (a última foi em 28/11/2026). Se a versão principal do setup mudar, a contagem recomeça. Poucas operações não provam nada: por isso o mínimo é alto e o prazo é de meses. O risco é de quem opera.*
 
 **O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje 0,003), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 7 de 12).
 
