@@ -6,7 +6,7 @@ tags: [setup]
 
 **Setups de day trade no mini índice que passaram nos nossos testes, cada um com as estatísticas completas e comparado com o CDI e com o Ibovespa comprado.**
 
-*Atualizado em 03/12/2026 11:44 BRT · dados de 01/11/2021 a 02/12/2026 · resultados com 15 pts de custo por operação e R\$ 10.000 por contrato, capital no CDI.*
+*Atualizado em 03/12/2026 13:35 BRT · dados de 01/11/2021 a 02/12/2026 · resultados com 15 pts de custo por operação e R\$ 10.000 por contrato, capital no CDI.*
 
 | Setup | Em uma frase | 1 contrato: ao ano · queda | Risco 1%: ao ano · queda | Treino → teste (pts/op) | Vídeo |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ tags: [setup]
 | 🟡 promissor · dia escolhido pelo autor [**Primeira Vela de 80 Minutos**](primeira-vela-80-min) | Se a primeira vela de 80 minutos do dia fecha forte (quase sem sombra contra), entra a favor às 10h20 com alvo longo, break even e stop móvel. | +34% · −13% | **+49% · −14%** | +42 → +137 | [assistir](https://youtu.be/UFLCVkzcghU) |
 | 🟡 promissor · dia escolhido pelo autor [**Primeira Vela de Quinta**](primeira-vela-de-quinta) | Na quinta-feira, entra no rompimento da primeira vela de 15 minutos do dia, na direção da cor dela, com stop e alvo iguais. | +16% · −4% | **+18% · −3%** | +107 → +50 | [assistir](https://youtu.be/5pmW0UMnXwE) |
 | 🟡 promissor [**Pullback na Média**](pullback-na-media) | Compra a volta da correção: em dia já a favor, o preço encosta na média de 45, retoma e rompe a vela anterior. | +26% · −5% | **+32% · −9%** | +155 → +45 | [assistir](https://youtu.be/iIaJDFRbNpI) |
-| ✅ aprovado [**Reversão com as Duas Médias**](reversao-duas-medias) | Com as médias de 50 e 200 dizendo qual é a tendência de fundo, entra CONTRA o movimento do momento: vende a vela negativa que fechou acima da máxima de ontem, esperando a reversão. | +26% · −2% | **+45% · −8%** | +190 → +181 | [assistir](https://youtu.be/yRx4xexriLY) |
+| ✅ aprovado [**Reversão com as Duas Médias**](reversao-duas-medias) | Quando as médias de 50 e 200 dizem que a tendência de fundo é de queda, vende a vela negativa que fechou ACIMA da máxima de ontem — entra contra o movimento do momento, apostando que ele volta para a direção do fundo. | +26% · −2% | **+45% · −8%** | +190 → +181 | [assistir](https://youtu.be/yRx4xexriLY) |
 | 🟡 promissor [**Rompimento da Média de 200**](rompe-media-200) | O dia abre de um lado da média de 200 e, quando o preço atravessa a média a favor da de 300, entra no rompimento atrás de um alvo longo. | +17% · −11% | **+20% · −10%** | +92 → +15 | [assistir](https://youtu.be/GGi3PKhC0Jo) |
 | ✅ aprovado [**Rompimento da Bollinger**](rompimento-da-bollinger) | Três velas (a favor, contra, a favor) e a última rompe a banda de Bollinger a favor das médias de 50 e 200: stop curto e alvo 6× maior. | +26% · −4% | **+52% · −7%** | +73 → +132 | [assistir](https://youtu.be/2l5k3OyC7eQ) |
 | ✅ aprovado [**Tendência Forte do Dia**](tendencia-forte-do-dia) | Entra a favor do dia que já mostrou força: preço do lado certo das 3 médias, bem longe da abertura e uma vela confirmando. | +49% · −16% | **+72% · −24%** | +45 → +41 | [assistir](https://youtu.be/N4CJ9Yv8To8) |

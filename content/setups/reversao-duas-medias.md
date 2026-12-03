@@ -4,11 +4,11 @@ date: 2026-12-03
 tags: [setup, win]
 ---
 
-**Com as médias de 50 e 200 dizendo qual é a tendência de fundo, entra CONTRA o movimento do momento: vende a vela negativa que fechou acima da máxima de ontem, esperando a reversão.**
+**Quando as médias de 50 e 200 dizem que a tendência de fundo é de queda, vende a vela negativa que fechou ACIMA da máxima de ontem — entra contra o movimento do momento, apostando que ele volta para a direção do fundo.**
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · sinais das 9h às 12h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "duas médias móveis bizarras no day trade"](https://youtu.be/yRx4xexriLY) · testado de forma independente nos nossos dados em 02/12/2026 · página gerada em 03/12/2026 11:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "duas médias móveis bizarras no day trade"](https://youtu.be/yRx4xexriLY) · testado de forma independente nos nossos dados em 02/12/2026 · página gerada em 03/12/2026 13:35 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 345.913** arriscando **1% do capital** por operação (+28% ao ano · pior queda −10% · cauda −14%)
@@ -35,19 +35,39 @@ tags: [setup, win]
 
 | | 🟢 Compra | 🔴 Venda |
 |---|---|---|
-| **1. Regime das médias** | a média exponencial de 50 fechamentos está **acima** da de 200 | a de 50 está **abaixo** da de 200 |
-| **2. Gatilho** | vela **positiva** cujo **fechamento** fica **abaixo da mínima do dia anterior** | vela **negativa** cujo **fechamento** fica **acima da máxima do dia anterior** |
-| **3. Horário** | só das **9h às 12h** | igual |
-| **Entrada** | ordem de compra stop na **máxima** da vela do gatilho, executada quando a vela seguinte a rompe | ordem de venda stop na **mínima** da vela do gatilho |
-| **Stop · alvo** | **400** e **1.000** pontos no vídeo; aqui vale a versão escolhida no treino | igual |
-| **Fim do dia** | se não bateu stop nem alvo, zera às 18h20 | igual |
+| **0. Qual lado** | **não se opera a compra**: medida sem vantagem (-0,03 R/op no treino, 20% de acerto) | **só venda** |
+| **1. Regime das médias** | — | a média exponencial de **50** fechamentos está **abaixo** da de **200** |
+| **2. Gatilho** | — | vela **negativa** cujo **fechamento** fica **acima da máxima do dia anterior** (a vela fica fora da linha de ontem, não volta para dentro dela) |
+| **3. Horário** | — | o sinal vale só das **9h às 12h** |
+| **Entrada** | — | ordem de **venda stop na mínima** da vela do gatilho, executada se a vela seguinte romper esse preço |
+| **Stop · alvo** | — | **200** e **1.500** pontos |
+| **Quantas por dia** | — | **sem limite** (uma posição por vez) |
+| **Fim do dia** | — | se não bateu stop nem alvo, zera às 18h20 |
+
+### Ficha técnica da versão publicada
+
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**só vendas · stop 200 · alvo 1.500 · sem limite**), a mesma que a bateria testou em 02/12/2026. Os valores em pontos usam o ATR de 3.962 pts e o preço de 173.650 do último dado (02/12/2026 18:31) e mudam todo dia.*
+
+| Item | Na versão publicada |
+|---|---|
+| **Ativo e gráfico** | Mini índice (WIN) · velas de 15 minutos |
+| **Lados operados** | **só venda** |
+| **Dias da semana** | todos os pregões |
+| **Velas de sinal** | das 9h00 às 12h00 (horário de abertura da vela) |
+| **Stop** | 200 pts (fixo) |
+| **Alvo** | 1.500 pts (fixo) (7,5× o stop) |
+| **Break even** | não usa |
+| **Stop móvel** | não usa |
+| **Saída no tempo** | se não bateu stop nem alvo, zera às 18h20 |
+| **Operações** | uma de cada vez, sem limite por dia |
+| **Custo considerado** | 15 pts por operação, já descontados de todo resultado |
 
 - **Versão principal (escolhida só pelo treino): só vendas · stop 200 · alvo 1.500 · sem limite** — stop 200 · alvo 1.500 pts; hoje ≈ 200 pts de stop e 1.500 pts de alvo.
-- **Por que é um setup contrário:** o gatilho é uma vela que fechou do lado errado da linha de ontem, ou seja, o movimento imediato é contra a operação. O que autoriza entrar é o regime das médias, que aponta para o outro lado. É aposta em reversão para a tendência de fundo, não em continuação.
-- **O que o distingue do s24 (Reversão na Máxima/Mínima do Dia Anterior):** lá a vela fura a linha e **volta** para dentro na mesma vela, sem filtro de médias, com alvo de 50 pontos. Aqui a vela fica **fora** da linha, há filtro de regime e o alvo é pelo menos 20 vezes maior. São apostas diferentes.
-- **Acerta pouco de propósito:** cerca de um quarto das operações dá certo. O que paga a conta é o tamanho do acerto — alvo de 1.500 contra stop de 200 pontos. Quem não suportar seis erros seguidos não consegue operar este setup, mesmo ele sendo lucrativo na medição.
-- **O limite de 3 operações por dia do vídeo custou resultado** nas duas metades da amostra e por isso não entra na versão principal se o treino não o escolher.
-- **O stop do vídeo não é 400 pontos por acaso:** o autor mostra que ele cai na região do extremo da vela do gatilho. Testar o stop literalmente nessa estrutura deu resultado PIOR (+0,190 no treino contra +0,501), porque o stop médio sobe para 492 pontos.
+- **Onde está a vantagem:** em vender a reversão dentro de um regime de queda. Em 155 operações desde 2021 o setup entregou +185,6 pontos líquidos por operação, com todos os anos positivos, e ganhou do acaso com folga nos dois períodos (p 0,001 no treino e p 0,000 no teste).
+- **O que NÃO fazer:** operar a perna de compra deste mesmo padrão. Comprar a vela positiva que fecha abaixo da mínima de ontem, com a média de 50 acima da de 200, deu -0,031 R/op no treino e 20% de acerto — é ruído, não é vantagem. A assimetria é grande demais para ser acaso de amostra: a venda rende trinta vezes mais que a compra na mesma janela, com as mesmas regras espelhadas.
+- **Acerta pouco de propósito:** 29% das operações dão certo. O que paga a conta é o tamanho do acerto, alvo de 1.500 contra stop de 200 pontos — payoff de 5,9. Quem não suportar sete erros seguidos não consegue operar este setup, mesmo ele sendo lucrativo na medição.
+- **Duas regras do vídeo foram medidas e descartadas:** o limite de 3 operações por dia custou resultado nos dois períodos, e o stop literalmente na estrutura da vela (que é o que o autor descreve em palavras) ficou pior que o stop fixo, porque sobe para 492 pontos em média.
+- **Por que 200 e não 150:** na vizinhança, stop 150 mede ainda melhor (+1,219 no treino). Foi publicado 200 porque stop curto depende mais da suposição de execução no preço exato — preferimos errar para o lado conservador.
 - **Testado pela bateria padrão** (a mesma para todos os setups): réplica do vídeo, pontos/% × ATR, vizinhança, peça por peça, custo e comparação com o acaso. Veredito por regras fixas, refeito todo sábado com os dados novos.
 
 ### As versões testadas
@@ -355,10 +375,10 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 - **Stop curto** (~200 pts): o custo e o escorregão pesam mais — veja "E se o custo for maior?".
 - **Opera pouco** (~2,5 operações por mês): os números têm mais incerteza.
 - **Acerto de ~29%:** a maioria das operações dá stop; sequências de stops são normais.
-- **O vídeo não desconta custo** nos 289 trades. Aqui o custo de 15 pontos por operação está dentro de todos os números, e o teste G mostra que sobra vantagem até com 30 pontos.
-- **Escolha entre versões:** a versão principal é a melhor do TREINO entre as candidatas, nunca a melhor do teste. Ainda assim, quanto mais candidatas, maior a chance de a vencedora ter tido sorte — é normal ela render menos daqui para frente do que rendeu no treino.
-- **Stop curto é mais sensível à execução:** o motor supõe que o stop e o alvo são executados no preço exato, e que stop e alvo no mesmo minuto contam como stop. Quanto mais curto o stop, mais o resultado depende dessa suposição — por isso a grade desce até 100 pontos para medir, mas a versão publicada não usa stop abaixo de 200.
-- **2021 foi negativo e 2026 é o ano mais fraco** desde então em acerto. O setup não entrega todo ano.
+- **Amostra pequena:** 155 operações em cinco anos, cerca de 2,5 por mês. Com 29% de acerto, o intervalo em torno do resultado é largo; o que dá confiança é o teste contra 6.000 sorteios de entradas ao acaso nos mesmos horários, não o tamanho da amostra.
+- **A escolha da versão só de venda** foi tomada depois de um relatório que já mostrava o período de teste. A assimetria já aparecia no treino sozinho (vendas +0,850 contra compras +0,028), mas quem lê precisa saber que essa decisão não foi cega.
+- **Stop curto é mais sensível à execução:** o motor supõe stop e alvo executados no preço exato, e conta como stop quando os dois acontecem no mesmo minuto. Com stop de 200 pontos, deslizamento de poucos pontos por operação já consome parte da vantagem — o teste G mostra o que sobra com 25 e 30 pontos de custo.
+- **O vídeo não desconta custo** nos 289 trades dele, e opera os dois lados.
 - **Poucos anos de dados** (desde out/2021) e **sem imposto** (day trade paga 20% sobre o lucro).
 
 ## Como o teste foi feito

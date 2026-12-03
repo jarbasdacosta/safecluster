@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · das 9h às 16h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "95% de acerto, vários testes (500 trades)"](https://youtu.be/GGi3PKhC0Jo) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 11:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "95% de acerto, vários testes (500 trades)"](https://youtu.be/GGi3PKhC0Jo) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 13:35 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 134.329** arriscando **1% do capital** por operação (+6% ao ano · pior queda −11% · cauda −16%)
@@ -40,6 +40,24 @@ tags: [setup, win]
 | **3. Filtro** | a vela fecha **acima** da média aritmética de 300 | fecha **abaixo** da média de 300 |
 | **Entrada** | ordem de compra na **máxima** da vela (válida na vela seguinte) | ordem de venda na **mínima** |
 | **Alvo · stop** | 2.000 · 400 pts no vídeo → em ATR aqui | igual |
+
+### Ficha técnica da versão publicada
+
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,21 / 1,03**), a mesma que a bateria testou em 28/11/2026. Os valores em pontos usam o ATR de 3.962 pts e o preço de 173.650 do último dado (02/12/2026 18:31) e mudam todo dia.*
+
+| Item | Na versão publicada |
+|---|---|
+| **Ativo e gráfico** | Mini índice (WIN) · velas de 15 minutos |
+| **Lados operados** | compra e venda |
+| **Dias da semana** | todos os pregões |
+| **Velas de sinal** | das 9h00 às 16h00 (horário de abertura da vela) |
+| **Stop** | 0,206 ATR · ≈ 816 pts hoje |
+| **Alvo** | 1,029 ATR · ≈ 4.078 pts hoje (5,0× o stop) |
+| **Break even** | não usa |
+| **Stop móvel** | não usa |
+| **Saída no tempo** | se não bateu stop nem alvo, zera às 18h20 |
+| **Operações** | uma de cada vez, sem limite por dia |
+| **Custo considerado** | 15 pts por operação, já descontados de todo resultado |
 
 - **Versão principal (escolhida só pelo treino): ATR 0,21 / 1,03** — stop 0,206 ATR · alvo 1,029 ATR (5,0× o stop); hoje ≈ 816 pts de stop e 4.078 pts de alvo.
 - **ATR** = quanto o índice costuma andar num dia: a média da distância entre a máxima e a mínima dos últimos 14 pregões (hoje ≈ 3.962 pts). Usar múltiplos do ATR em vez de pontos fixos faz o setup acompanhar o mercado quando ele fica mais calmo ou mais agitado.

@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · dia escolhido pelo autor · Mini índice (WIN) · gráfico de 80 minutos · só a primeira vela do dia (9h00–10h20)
 
-🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 11:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 13:35 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 392.517** arriscando **1% do capital** por operação (+31% ao ano · pior queda −18% · cauda −22%)
@@ -41,6 +41,25 @@ tags: [setup, win]
 | **Stop · alvo** | 600 · 2.500 pts no vídeo → em ATR aqui | igual |
 | **Break even** | quando uma vela de 80 min fecha no lucro, o stop vai para o preço de entrada | igual |
 | **Stop móvel** | depois de uma vela fechar com 300+ pts de lucro, stop na mínima de cada vela que fecha | na máxima de cada vela que fecha |
+
+### Ficha técnica da versão publicada
+
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,15 / 1,28**), a mesma que a bateria testou em 28/11/2026. Os valores em pontos usam o ATR de 3.962 pts e o preço de 173.650 do último dado (02/12/2026 18:31) e mudam todo dia.*
+
+| Item | Na versão publicada |
+|---|---|
+| **Ativo e gráfico** | Mini índice (WIN) · velas de M80 |
+| **Lados operados** | compra e venda |
+| **Dias da semana** | só terça, quarta, quinta |
+| **Velas de sinal** | a vela das 9h00 (horário de abertura da vela) |
+| **Stop** | 0,154 ATR · ≈ 611 pts hoje |
+| **Alvo** | 1,285 ATR · ≈ 5.090 pts hoje (8,3× o stop) |
+| **Break even** | gatilho em zero (veja a linha de break even nas regras acima) |
+| **Stop móvel** | a partir de 0,771 ATR · ≈ 3.054 pts hoje de lucro o stop passa a acompanhar as velas |
+| **Saída no tempo** | se não bateu stop nem alvo, zera às 18h20 |
+| **Sombra da vela usada no filtro** | 300 pts no vídeo = 0,154 ATR · ≈ 611 pts hoje |
+| **Operações** | uma de cada vez, sem limite por dia |
+| **Custo considerado** | 15 pts por operação, já descontados de todo resultado |
 
 - **Versão principal (escolhida só pelo treino): ATR 0,15 / 1,28** — stop 0,154 ATR · alvo 1,285 ATR (8,3× o stop); hoje ≈ 611 pts de stop e 5.090 pts de alvo.
 - **ATR** = quanto o índice costuma andar num dia: a média da distância entre a máxima e a mínima dos últimos 14 pregões (hoje ≈ 3.962 pts). Usar múltiplos do ATR em vez de pontos fixos faz o setup acompanhar o mercado quando ele fica mais calmo ou mais agitado.

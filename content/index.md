@@ -6,7 +6,7 @@ description: "Setups de day trade no índice futuro, testados um por um contra o
 
 **Setups de day trade no mini índice, testados um por um contra o acaso.** As regras vêm prontas de um vídeo ou livro e não são ajustadas olhando os nossos dados. Cada uma é convertida para ATR, treinada até 2023 e testada de 2024 até hoje — e só aparece aqui se o resultado no teste não puder ser explicado por sorte.
 
-*Atualizado em 03/12/2026 11:44 BRT · 17 setups no ar · dados de 01/11/2021 a 02/12/2026 · 15 pts de custo por operação já descontados.*
+*Atualizado em 03/12/2026 13:35 BRT · 17 setups no ar · dados de 01/11/2021 a 02/12/2026 · 15 pts de custo por operação já descontados.*
 
 ## A carteira recomendada
 
@@ -16,7 +16,7 @@ Operar vários setups juntos só vale se eles **ganharem juntos sem afundar junt
 |---|---|---|
 | [**MACD na Tendência**](setups/macd-na-tendencia) | ·TEN | Dia já forte (longe da abertura e além do extremo de ontem) com o MACD subindo a favor: entra com break even. |
 | [**Pullback na Média**](setups/pullback-na-media) | ·PUL | Compra a volta da correção: em dia já a favor, o preço encosta na média de 45, retoma e rompe a vela anterior. |
-| [**Reversão com as Duas Médias**](setups/reversao-duas-medias) | ·DUA | Com as médias de 50 e 200 dizendo qual é a tendência de fundo, entra CONTRA o movimento do momento: vende a vela negativa que fechou acima da máxima de ontem, esperando a reversão. |
+| [**Reversão com as Duas Médias**](setups/reversao-duas-medias) | ·DUA | Quando as médias de 50 e 200 dizem que a tendência de fundo é de queda, vende a vela negativa que fechou ACIMA da máxima de ontem — entra contra o movimento do momento, apostando que ele volta para a direção do fundo. |
 | [**Rompimento da Bollinger**](setups/rompimento-da-bollinger) | ·TEN | Três velas (a favor, contra, a favor) e a última rompe a banda de Bollinger a favor das médias de 50 e 200: stop curto e alvo 6× maior. |
 
 Arriscando **1% do capital por operação**, dividido entre os 4: **+44% ao ano**, pior queda −3%, 44 dias no vermelho na pior sequência e −2% na pior janela de 60 dias. No mesmo período o CDI rendeu +13% ao ano e o Ibovespa comprado +10%, com queda de −22%.

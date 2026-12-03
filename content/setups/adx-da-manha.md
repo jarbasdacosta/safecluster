@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · só as velas das 10h00, 10h15, 10h30, 10h45 e 11h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "esse indicador é bizarro no mini índice"](https://youtu.be/D9mwdxexECE) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 11:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "esse indicador é bizarro no mini índice"](https://youtu.be/D9mwdxexECE) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 13:35 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 696.307** arriscando **1% do capital** por operação (+46% ao ano · pior queda −35% · cauda −54%)
@@ -43,6 +43,24 @@ tags: [setup, win]
 | **Stop** | **0,15%** abaixo da entrada (≈ 260 pts hoje) | 0,15% acima da entrada |
 | **Alvo** | **1,30%** acima da entrada (≈ 2.257 pts hoje) | 1,30% abaixo da entrada |
 | **Fim do dia** | se não bateu stop nem alvo, zera às 18h20 | igual |
+
+### Ficha técnica da versão publicada
+
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**filtro 0,89%**), a mesma que a bateria testou em 28/11/2026. Os valores em pontos usam o ATR de 3.962 pts e o preço de 173.650 do último dado (02/12/2026 18:31) e mudam todo dia.*
+
+| Item | Na versão publicada |
+|---|---|
+| **Ativo e gráfico** | Mini índice (WIN) · velas de 15 minutos |
+| **Lados operados** | compra e venda |
+| **Dias da semana** | todos os pregões |
+| **Velas de sinal** | das 10h00 às 11h00 (horário de abertura da vela) |
+| **Stop** | 0,15% do preço · ≈ 260 pts hoje |
+| **Alvo** | 1,30% do preço · ≈ 2.257 pts hoje (8,7× o stop) |
+| **Break even** | não usa |
+| **Stop móvel** | não usa |
+| **Saída no tempo** | se não bateu stop nem alvo, zera às 18h20 |
+| **Operações** | uma de cada vez, sem limite por dia |
+| **Custo considerado** | 15 pts por operação, já descontados de todo resultado |
 
 - **Versão principal (escolhida só pelo treino): filtro 0,89%** — stop 0,15% · alvo 1,30% do preço; hoje ≈ 260 pts de stop e 2.257 pts de alvo.
 - **Uma operação de cada vez.** Se tomar stop cedo, pode entrar de novo numa vela seguinte ainda dentro da janela das 10h às 11h.
