@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · dia escolhido pelo autor · Mini índice (WIN) · gráfico de 80 minutos · só a primeira vela do dia (9h00–10h20)
 
-🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 13:35 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 03/12/2026 14:09 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 392.517** arriscando **1% do capital** por operação (+31% ao ano · pior queda −18% · cauda −22%)
@@ -54,7 +54,7 @@ tags: [setup, win]
 | **Velas de sinal** | a vela das 9h00 (horário de abertura da vela) |
 | **Stop** | 0,154 ATR · ≈ 611 pts hoje |
 | **Alvo** | 1,285 ATR · ≈ 5.090 pts hoje (8,3× o stop) |
-| **Break even** | gatilho em zero (veja a linha de break even nas regras acima) |
+| **Break even** | qualquer vela que feche no lucro leva o stop para o preço de entrada (gatilho em zero) |
 | **Stop móvel** | a partir de 0,771 ATR · ≈ 3.054 pts hoje de lucro o stop passa a acompanhar as velas |
 | **Saída no tempo** | se não bateu stop nem alvo, zera às 18h20 |
 | **Sombra da vela usada no filtro** | 300 pts no vídeo = 0,154 ATR · ≈ 611 pts hoje |
