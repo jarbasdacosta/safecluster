@@ -1,12 +1,12 @@
 ---
 title: "Auditoria dos dados"
-date: 2026-12-03
+date: 2026-12-04
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
 # ✅ Dados íntegros
 
-*Medido em 03/12/2026 às 20:20 · último pregão no acervo: 03/12/2026*
+*Medido em 04/12/2026 às 18:48 · último pregão no acervo: 04/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -20,10 +20,10 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 561 | 564 | 09:05 ⚠ | 18:31 | 1 min | **não** ⚠ |
+| WINSN | 563 | 563 | 09:03 | 18:31 | 1 min | **não** ⚠ |
 | WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | **não** ⚠ |
-| DI1SN | 540 | 532 | 09:00 | 17:59 | 1 min | **não** ⚠ |
-| IBOV | 493 | 494 | 10:00 | 18:17 | 1 min | **não** ⚠ |
+| DI1SN | 530 | 534 | 09:04 ⚠ | 17:59 | 3 min | **não** ⚠ |
+| IBOV | 494 | 493 | 10:00 | 18:18 | 1 min | **não** ⚠ |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
@@ -53,15 +53,14 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | CSMG3 | B3 | 32 | 0 | 0 | 2026.12.02: bate |
 | EMBJ3 | B3 | 33 | 6 | 0 | 2026.12.02: bate |
 | ENEV3 | B3 | 32 | 5 | 0 | 2026.12.02: bate |
-| EQTL3 | B3 | 32 | 5 | 0 | 2026.12.02: bate |
+| EQTL3 | B3 | 32 | 3 | 29 | 2026.12.02: série **ajustada** (fator 0.9949) — não é divergência |
 | GGBR4 | B3 | 32 | 5 | 12 | 2026.12.02: bate |
-| IBOV | MT5 · IBOV | 128 | 3 | 0 | 2026.12.02: bate |
+| IBOV | MT5 · IBOV | 129 | 3 | 0 | 2026.12.03: bate |
 | ITSA4 | B3 | 32 | 30 | 0 | 2026.12.02: bate |
 | ITUB4 | B3 | 32 | 30 | 0 | 2026.12.02: bate |
 | PETR3 | B3 | 32 | 4 | 0 | 2026.12.02: bate |
 | PETR4 | B3 | 32 | 6 | 0 | 2026.12.02: bate |
 | PRIO3 | B3 | 32 | 6 | 0 | 2026.12.02: bate |
-| RAIL3 | B3 | 31 | 0 | 0 | 2026.12.01: bate |
 | RDOR3 | B3 | 33 | 5 | 0 | 2026.12.02: bate |
 | RENT3 | B3 | 32 | 6 | 0 | 2026.12.02: bate |
 | SBSP3 | B3 | 32 | 11 | 7 | 2026.12.02: bate |
@@ -71,7 +70,7 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | VBBR3 | B3 | 32 | 6 | 0 | 2026.12.02: bate |
 | VIVT3 | B3 | 32 | 0 | 1 | 2026.12.02: bate |
 | WEGE3 | B3 | 32 | 6 | 0 | 2026.12.02: bate |
-| WIN$N | MT5 · WINSN | 97 | 1 | 0 | 2026.12.02: bate |
+| WIN$N | MT5 · WINSN | 98 | 1 | 0 | 2026.12.03: bate |
 
 Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondamento — aconteceu em 04, 05 e 06/11/2026 e em mais nenhum dos 125 pregões comparáveis. No WIN, onde o tick vale 5 pontos, qualquer diferença conta.
 
@@ -88,29 +87,15 @@ Medido em **03/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 03/12/2026 às 20:20.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 04/12/2026 às 18:48.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
 ## Conta real × sinal
 
-Pregão de 03/12/2026 · **1** sinal(is) da regra · **1** posição(ões) na conta.
+Pregão de 04/12/2026 · **0** sinal(is) da regra · **0** posição(ões) na conta.
 
-### Sinal sem negócio — a regra mandou e a conta não operou
-
-Perda silenciosa: não aparece em nenhum outro lugar do site.
-
-| Horário | Setup | Lado | Resultado que a regra previa |
-|---|---|---|---:|
-| 14:15 | IFR de Tendência | venda | -357,06 pts |
-
-### Operações fora do robô
-
-Não é alarme: são posições que nunca passaram pela carteira de setups — mão própria ou outro robô na mesma conta. Ficam aqui para o resultado do dia fechar com o extrato da corretora.
-
-| Entrada | De quem | Contratos | Pontos | Saída | Resultado |
-|---|---|---:|---:|---|---:|
-| 14:15 | fora do robô | 1 | -345 | stop | R$ -69,00 |
+**Tudo que a regra mandou foi feito, e o robô não operou nada além disso.**
 
 ## Incidentes registrados
 
@@ -144,6 +129,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 03/12/2026 20:20 | 2026.12.03 | 0 | 0 |
 | 02/12/2026 22:12 | 2026.12.02 | 3 | 0 |
 | 02/12/2026 21:22 | 2026.12.02 | 3 | 0 |
 | 02/12/2026 20:42 | 2026.12.02 | 3 | 5 |
@@ -163,7 +149,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 29/11/2026 16:25 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 16:19 | 2026.11.27 | 2 | 0 |
 | 28/11/2026 08:21 | 2026.11.27 | 2 | 0 |
-| 27/11/2026 20:25 | 2026.11.27 | 2 | 5 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 

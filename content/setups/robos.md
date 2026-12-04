@@ -1,12 +1,12 @@
 ---
 title: Robôs
-date: 2026-12-03
+date: 2026-12-04
 tags: [setup]
 ---
 
 **Qual arquivo de robô (EA do MetaTrader 5) opera quais setups.** O nome do arquivo traz a versão, e a mesma versão aparece na primeira linha do quadro do robô no gráfico. [Voltar para os setups](./)
 
-*Página gerada em 03/12/2026 20:17 BRT · ranking do motor de 03/12/2026 20:17.*
+*Página gerada em 04/12/2026 18:44 BRT · ranking do motor de 04/12/2026 18:44.*
 
 ## Em uso
 

@@ -1,6 +1,6 @@
 ---
 title: Entender o método
-date: 2026-12-03
+date: 2026-12-04
 description: "Do problema à carteira escolhida, uma etapa por vez"
 tags: [entender]
 ---
@@ -39,7 +39,7 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 ## O que está em jogo
 |  |  |
 |---|---|
-| Período estudado | 26/10/2021 a 03/12/2026 (5,1 anos, 1.268 dias de bolsa) |
+| Período estudado | 26/10/2021 a 04/12/2026 (5,1 anos, 1.269 dias de bolsa) |
 | Setups testados | 17 — 15 entram nas combinações |
 | Combinações avaliadas | 30.826 (de 1 a 10 setups cada) — 85 cabem no limite de perda |
 | Capital de partida | R\$ 100.000 |
@@ -52,4 +52,4 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 >
 > Por isso as duas linhas acima são diferentes, e é a segunda que vale para quem vai operar. A [etapa 10](entender/limites) mostra a medição.
 
-*Gerado em 03/12/2026 20:20 a partir dos dados de 03/12/2026.*
+*Gerado em 04/12/2026 18:47 a partir dos dados de 04/12/2026.*

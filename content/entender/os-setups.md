@@ -1,6 +1,6 @@
 ---
 title: 2 · Os setups, um por um
-date: 2026-12-03
+date: 2026-12-04
 description: "As regras de cada setup e a ficha completa"
 tags: [entender]
 ---
@@ -20,13 +20,13 @@ São **17 setups** testados. As regras de cada um vêm prontas de um vídeo ou l
 Cada medida responde a uma pergunta diferente. Nenhuma delas sozinha diz se o setup presta.
 | Medida | A pergunta que ela responde | No Donchian com Médias |
 |---|---|---|
-| **[Operações](glossario#operações)** | Com que frequência a regra dispara | 1.335 em 5,1 anos (262 por ano) |
+| **[Operações](glossario#operações)** | Com que frequência a regra dispara | 1.336 em 5,1 anos (262 por ano) |
 | **[Taxa de acerto](glossario#taxa-de-acerto)** | De cada 100 operações, quantas dão certo | 20% |
-| **[Payoff](glossario#payoff)** | Quando dá certo, ganha quantas vezes o que perde quando dá errado | 5,39× |
+| **[Payoff](glossario#payoff)** | Quando dá certo, ganha quantas vezes o que perde quando dá errado | 5,37× |
 | **[Expectativa](glossario#expectativa)** | Juntando as duas: ganha ou perde, por operação | 0,22 do valor arriscado |
 | **[Fator de lucro](glossario#fator-de-lucro)** | Para cada real perdido, quantos foram ganhos | 1,32× |
 | **[Pior queda](glossario#pior-queda)** | Quanto devolveu do melhor momento | -26% |
-| **[Cauda](glossario#cauda)** | O azar que não aconteceu mas podia | -37% |
+| **[Cauda](glossario#cauda)** | O azar que não aconteceu mas podia | -40% |
 | **[Tempo abaixo do topo](glossario#tempo-abaixo-do-topo)** | Quanto tempo esperando voltar ao melhor momento | 272 dias |
 | **[Meses positivos](glossario#meses-positivos)** | De cada 100 meses, quantos fecham no azul | 65% |
 
@@ -40,7 +40,7 @@ Arriscando **1% do capital por operação**, partindo de R\$ 100.000. Clique no 
 
 | Setup | Ops/ano | Acerto | Payoff | Expect. | Virou | Por ano | Pior queda | Cauda |
 |---|---|---|---|---|---|---|---|---|
-| [Donchian com Médias](../setups/donchian-com-medias) | 262 | 20% | 5,39 | 0,22 | R\$ 1.183.648 | +62% | -26% | -37% |
+| [Donchian com Médias](../setups/donchian-com-medias) | 262 | 20% | 5,37 | 0,22 | R\$ 1.195.172 | +63% | -26% | -40% |
 | [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 348 | 35% | 2,30 | 0,13 | R\$ 823.339 | +51% | -26% | -33% |
 | [GPS de Médias](../setups/gps-de-medias) | 244 | 23% | 4,21 | 0,20 | R\$ 742.625 | +48% | -25% | -43% |
 | [ADX da Manhã](../setups/adx-da-manha) | 357 | 18% | 5,23 | 0,14 | R\$ 696.307 | +46% | -35% | -54% |
@@ -57,7 +57,7 @@ Arriscando **1% do capital por operação**, partindo de R\$ 100.000. Clique no 
 | [Rompimento da Média de 200](../setups/rompe-media-200) | 40 | 39% | 2,02 | 0,16 | R\$ 134.329 | +6% | -11% | -16% |
 | [Primeira Vela de Quinta](../setups/primeira-vela-de-quinta) ⚠️ | 22 | 63% | 0,93 | 0,21 | R\$ 125.274 | +5% | -6% | -7% |
 | [Pullback no 50% do dia](../setups/fibo-50-do-dia) | 44 | 42% | 1,87 | 0,08 | R\$ 116.895 | +3% | -4% | -7% |
-| *CDI (sem operar nada)* | — | — | — | — | R\$ 183.315 | +13% | — | — |
+| *CDI (sem operar nada)* | — | — | — | — | R\$ 183.408 | +13% | — | — |
 | *Ibovespa comprado e parado (BOVA11)* | — | — | — | — | R\$ 197.252 | +14% | -21% | — |
 
 As duas últimas linhas são as referências: o dinheiro parado na renda fixa e o dinheiro comprado no índice sem operar. Um setup que não bate a primeira não vale o trabalho.

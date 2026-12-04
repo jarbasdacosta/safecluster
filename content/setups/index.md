@@ -1,12 +1,12 @@
 ---
 title: Setups
-date: 2026-12-03
+date: 2026-12-04
 tags: [setup]
 ---
 
 **Setups de day trade no mini índice que passaram nos nossos testes, cada um com as estatísticas completas e comparado com o CDI e com o Ibovespa comprado.**
 
-*Atualizado em 03/12/2026 20:17 BRT · dados de 01/11/2021 a 03/12/2026 · resultados com 15 pts de custo por operação e R\$ 10.000 por contrato, capital no CDI.*
+*Atualizado em 04/12/2026 18:44 BRT · dados de 01/11/2021 a 04/12/2026 · resultados com 15 pts de custo por operação e R\$ 10.000 por contrato, capital no CDI.*
 
 | Setup | Em uma frase | 1 contrato: ao ano · queda | Risco 1%: ao ano · queda | Treino → teste (pts/op) | Vídeo |
 |---|---|---|---|---|---|
@@ -37,8 +37,8 @@ tags: [setup]
 | Setup | Sharpe | Retorno ÷ queda | Dias no vermelho | Teste ÷ treino · meses > CDI | Correlação · op./mês |
 |---|---|---|---|---|---|
 | **1º** [IFR](ifr-de-tendencia) ·TEN | 1,51 | 2,9 | 69 d | 150% · 69% | 0,26 · 12,6 |
-| **2º** [Bollinger](rompimento-da-bollinger) ·TEN | 1,62 | 2,1 | 84 d | 150% · 65% | 0,25 · 4,2 |
-| **3º** [Donchian](donchian-com-medias) ·TEN | 1,34 | 2,2 | 188 d | 111% · 66% | 0,30 · 21,2 |
+| **2º** [Bollinger](rompimento-da-bollinger) ·TEN | 1,61 | 2,1 | 84 d | 150% · 65% | 0,25 · 4,2 |
+| **3º** [Donchian](donchian-com-medias) ·TEN | 1,34 | 2,2 | 188 d | 112% · 66% | 0,30 · 21,2 |
 | **4º** [ADX](adx-da-manha) ·ADX | 1,09 | 1,4 | 198 d | 150% · 65% | 0,22 · 28,9 |
 | **5º** [1ª vela 80](primeira-vela-80-min) ·VEL | 1,16 | 1,2 | 298 d | 150% · 63% | 0,14 · 7,7 |
 | **6º** [Duas Médias](reversao-duas-medias) ·DUA | 1,57 | 2,6 | 217 d | 95% · 48% | −0,02 · 2,5 |
@@ -50,9 +50,9 @@ tags: [setup]
 | **12º** [Onda](vai-na-onda) ·OND | 0,81 | 0,7 | 471 d | 150% · 58% | 0,14 · 19,1 |
 | **13º** [Extremos sem](extremos-da-semana-virada) ·EXT | 0,66 | 0,4 | 545 d | 150% · 61% | 0,19 · 9,4 |
 | **14º** [VWAP](bandas-de-vwap) ·TEN | 0,45 | 0,2 | 511 d | 143% · 56% | 0,34 · 25,1 |
-| **15º** [Quinta](primeira-vela-de-quinta) ·QUI | 0,77 | 0,4 | 201 d | 47% · 48% | −0,07 · 1,8 |
+| **15º** [Quinta](primeira-vela-de-quinta) ·QUI | 0,77 | 0,4 | 202 d | 47% · 48% | −0,07 · 1,8 |
 | **16º** [Fibo 50%](fibo-50-do-dia) ·FIB | 0,65 | 0,4 | 223 d | 30% · 53% | 0,21 · 3,6 |
-| **17º** [Rompe 200](rompe-media-200) ·ROM | 0,40 | 0,2 | 209 d | 17% · 44% | 0,15 · 3,3 |
+| **17º** [Rompe 200](rompe-media-200) ·ROM | 0,40 | 0,2 | 210 d | 17% · 44% | 0,15 · 3,3 |
 
 **Resultado: 1 contrato por R\$ 10 mil × arriscando 1% por operação**
 
@@ -60,7 +60,7 @@ tags: [setup]
 |---|---|---|---|---|---|
 | **1º** [IFR](ifr-de-tendencia) | +41% | **+64%** | −9% | **−11%** | 23 op · −0,27R |
 | **2º** [Bollinger](rompimento-da-bollinger) | +26% | **+52%** | −6% | **−7%** | 3 op · +1,28R |
-| **3º** [Donchian](donchian-com-medias) | +43% | **+85%** | −12% | **−24%** | 25 op · +0,69R |
+| **3º** [Donchian](donchian-com-medias) | +43% | **+85%** | −12% | **−24%** | 26 op · +0,71R |
 | **4º** [ADX](adx-da-manha) | +40% | **+69%** | −17% | **−31%** | 37 op · +0,47R |
 | **5º** [1ª vela 80](primeira-vela-80-min) | +34% | **+48%** | −16% | **−14%** | 12 op · +0,74R |
 | **6º** [Duas Médias](reversao-duas-medias) | +26% | **+45%** | −5% | **−8%** | 6 op · +1,76R |
@@ -102,9 +102,9 @@ tags: [setup]
 |---|---|---|---|---|---|
 | ⭐ **Recomendada** (1ª do ranking) | MACD + Pullback + Duas Médias + Bollinger | **+181% · −14,7%** | +44% · −3,2% | +27% · −3,5% | 2,31 → 1,93 |
 | 📈 Maior retorno | Tendência | **+72% · −23,6%** | +72% · −23,6% | +48% · −16,1% | 1,58 → 1,19 |
-| 🛡️ Menor queda | Pullback + Duas Médias + Bollinger | **+129% · −14,3%** | +44% · −4,4% | +26% · −1,5% | 2,77 → 2,17 |
+| 🛡️ Menor queda | Pullback + Duas Médias + Bollinger | **+129% · −14,3%** | +44% · −4,4% | +26% · −1,5% | 2,77 → 2,16 |
 
-*R\$ 10 mil viraram, na recomendada: R\$ 33.948 com 1 contrato por R\$ 10 mil · R\$ 61.797 com 1% dividido entre os setups · **R\$ 1.826.826 arriscando 1% por setup**. Nomes: Tendência = Tendência Forte do Dia · ADX = ADX da Manhã · IFR = IFR de Tendência · Pullback = Pullback na Média · VWAP = Bandas de VWAP · Donchian = Donchian com Médias · BB explosão = Explosão da Bollinger · Extremos sem = Extremos da Semana (virada de mão) · Fibo 50% = Pullback no 50% do dia · GPS médias = GPS de Médias · MACD = MACD na Tendência · 1ª vela 80 = Primeira Vela de 80 Minutos · Quinta = Primeira Vela de Quinta · Duas Médias = Reversão com as Duas Médias · Rompe 200 = Rompimento da Média de 200 · Bollinger = Rompimento da Bollinger · Onda = Vai na Onda.*
+*R\$ 10 mil viraram, na recomendada: R\$ 33.965 com 1 contrato por R\$ 10 mil · R\$ 61.828 com 1% dividido entre os setups · **R\$ 1.827.764 arriscando 1% por setup**. Nomes: Tendência = Tendência Forte do Dia · ADX = ADX da Manhã · IFR = IFR de Tendência · Pullback = Pullback na Média · VWAP = Bandas de VWAP · Donchian = Donchian com Médias · BB explosão = Explosão da Bollinger · Extremos sem = Extremos da Semana (virada de mão) · Fibo 50% = Pullback no 50% do dia · GPS médias = GPS de Médias · MACD = MACD na Tendência · 1ª vela 80 = Primeira Vela de 80 Minutos · Quinta = Primeira Vela de Quinta · Duas Médias = Reversão com as Duas Médias · Rompe 200 = Rompimento da Média de 200 · Bollinger = Rompimento da Bollinger · Onda = Vai na Onda.*
 
 A página da [carteira](carteira) explica a escolha, mostra as 9403 combinações, se os setups se ajudam e o [tamanho de posição](carteira#tamanho-de-posição) sugerido: **arriscar 1% do capital por operação** (Kelly e Larry Williams comparados, com calculadora de contratos).
 
