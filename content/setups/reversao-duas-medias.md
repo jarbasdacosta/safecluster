@@ -8,7 +8,7 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · sinais das 9h às 12h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "duas médias móveis bizarras no day trade"](https://youtu.be/yRx4xexriLY) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 05/12/2026 18:11 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "duas médias móveis bizarras no day trade"](https://youtu.be/yRx4xexriLY) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 05/12/2026 18:23 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 526.594** arriscando **1% do capital** por operação (+38% ao ano · pior queda −15% · cauda −17%)

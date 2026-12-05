@@ -6,7 +6,7 @@ tags: [setup]
 
 **Qual arquivo de robô (EA do MetaTrader 5) opera quais setups.** O nome do arquivo traz a versão, e a mesma versão aparece na primeira linha do quadro do robô no gráfico. [Voltar para os setups](./)
 
-*Página gerada em 05/12/2026 18:11 BRT · ranking do motor de 05/12/2026 18:11.*
+*Página gerada em 05/12/2026 18:23 BRT · ranking do motor de 05/12/2026 18:11.*
 
 ## Em uso
 

@@ -10,6 +10,8 @@ tags: [entender]
 > **Entre os 10% de combinações que mais renderam no período de treino, escolhe-se a que menos balançou.**
 >
 > Nem a que mais rendeu, nem a que menos balançou no geral: a mais lisa entre as boas. São 40 combinações no grupo de cima, de 150 que cabem no limite de perda — que por sua vez saíram de 15.913 combinações possíveis.
+>
+> **Nesta rodada o corte da cauda ficou de fora.** Nos dois cortes do treino, a queda e a cauda, cabiam menos combinações que o mínimo que o método precisa para comparar as regras. Por isso o universo desta rodada é o das 150 que cabem pela queda; o limite de perda de 24% e o veto de 33% continuam valendo.
 
 
 > [!info] As regras fixas desta rodada
