@@ -1,6 +1,6 @@
 ---
 title: Vai na Onda
-date: 2026-12-04
+date: 2026-12-05
 tags: [setup, win]
 ---
 
@@ -8,13 +8,13 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · velas das 9h45 às 16h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "achei um padrão bizarro no mini índice"](https://youtu.be/5JZC82O-0Nc) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 04/12/2026 18:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "achei um padrão bizarro no mini índice"](https://youtu.be/5JZC82O-0Nc) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 05/12/2026 18:11 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
-> - **R\$ 319.828** arriscando **1% do capital** por operação (+26% ao ano · pior queda −27% · cauda −33%)
-> - **R\$ 754.641** arriscando **2% do capital** por operação (+49% ao ano · pior queda −50% · cauda −56%)
+> - **R\$ 319.828** arriscando **1% do capital** por operação (+26% ao ano · pior queda −27% · cauda −32%)
+> - **R\$ 754.641** arriscando **2% do capital** por operação (+49% ao ano · pior queda −50% · cauda −55%)
 >
-> - **R\$ 183.408** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
+> - **R\$ 183.335** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
 > - **R\$ 197.252** Ibovespa comprado e parado (BOVA11) — +14% ao ano, pior queda −21%
 >
 > Contratos **inteiros** (mínimo 1, teto de 2000), 15 pts de custo já descontados de cada operação, sem imposto. As duas últimas linhas são as alternativas a operar: o dinheiro parado na renda fixa e comprado no índice.
@@ -43,7 +43,7 @@ tags: [setup, win]
 
 ### Ficha técnica da versão publicada
 
-*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,21 / 1,03**), a mesma que a bateria testou em 28/11/2026. Os valores em pontos usam o ATR de 4.146 pts e o preço de 170.965 do último dado (04/12/2026 18:31) e mudam todo dia.*
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,21 / 1,03**), a mesma que a bateria testou em 05/12/2026. Os valores em pontos usam o ATR de 4.146 pts e o preço de 170.965 do último dado (04/12/2026 18:31) e mudam todo dia.*
 
 | Item | Na versão publicada |
 |---|---|
@@ -328,27 +328,27 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 ## O que os testes mostraram
 
-*Testes de robustez rodados em 28/11/2026.*
+*Testes de robustez rodados em 05/12/2026.*
 
 | Pergunta | Resposta |
 |---|---|
-| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 1774 operações, 53% de acerto e fator de lucro 1,13. O vídeo mostra: ~3.078 operações · 54% de acerto · fator de lucro 1,22 · payoff 1,01 (desde 2016, sem as sextas, sem custo). |
-| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,03R por operação no treino (p 0,340) e +0,18R no teste (p 0,001). |
+| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 1780 operações, 53% de acerto e fator de lucro 1,13. O vídeo mostra: ~3.078 operações · 54% de acerto · fator de lucro 1,22 · payoff 1,01 (desde 2016, sem as sextas, sem custo). |
+| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,03R por operação no treino (p 0,261) e +0,19R no teste (p 0,000). |
 | **É sorte de parâmetro?** | 6 de 12 combinações de stop × alvo deram lucro no treino **e** no teste (−0,05 a +0,24R por operação). |
-| **Cada condição importa?** | COMPLETO (versão principal): +0,03 → +0,18R · sem o volume: +0,02 → +0,13R · sem renovar o extremo do dia: +0,07 → +0,11R · 2 velas em vez de 3: +0,01 → +0,12R · 4 velas em vez de 3: +0,04 → +0,20R · volume com média de 20: +0,01 → +0,15R · sem o horário (velas das 9h00 às 17h30): +0,05 → +0,12R (treino → teste). |
+| **Cada condição importa?** | COMPLETO (versão principal): +0,03 → +0,19R · sem o volume: +0,02 → +0,14R · sem renovar o extremo do dia: +0,07 → +0,11R · 2 velas em vez de 3: +0,01 → +0,12R · 4 velas em vez de 3: +0,04 → +0,21R · volume com média de 20: +0,01 → +0,15R · sem o horário (velas das 9h00 às 17h30): +0,05 → +0,13R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
-| **E se o custo for maior?** | 15 pts: +0,03 → +0,18R · 25 pts: +0,01 → +0,16R · 30 pts: −0,00 → +0,15R (treino → teste). |
+| **E se o custo for maior?** | 15 pts: +0,03 → +0,19R · 25 pts: +0,01 → +0,16R · 30 pts: −0,00 → +0,15R (treino → teste). |
 
 ### O que falta para virar ✅ aprovado
 
-*Conta da bateria de 28/11/2026, refeita todo sábado com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
+*Conta da bateria de 05/12/2026, refeita todo sábado com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
 
 | Exigência | Hoje | Precisa | Situação |
 |---|---|---|---|
 | Resultado no treino (2021–2023) | +0,03R por operação | acima de zero | ✅ cumpre |
-| Ganha do acaso no treino | p 0,340 | p abaixo de 0,08 | ❌ não cumpre |
-| Resultado no teste (2024 em diante) | +0,18R por operação | acima de zero | ✅ cumpre |
-| Ganha do acaso no teste | p 0,001 | p abaixo de 0,04 | ✅ cumpre |
+| Ganha do acaso no treino | p 0,261 | p abaixo de 0,08 | ❌ não cumpre |
+| Resultado no teste (2024 em diante) | +0,19R por operação | acima de zero | ✅ cumpre |
+| Ganha do acaso no teste | p abaixo de 0,001 | p abaixo de 0,04 | ✅ cumpre |
 | Parâmetros vizinhos que ganham | 6 de 12 | pelo menos 8 de 12 | ❌ não cumpre |
 
 *p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
@@ -363,11 +363,11 @@ Leitura: fraco no treino e forte no teste é o contrário do setup ajustado dema
 |---|---|---|---|
 | Operações desde 03/12/2026 | 1 | pelo menos 50 | ❌ ainda não |
 | Resultado ao vivo | −1,02R por operação | acima de zero | ❌ ainda não |
-| Ganha do acaso ao vivo | ainda sem medida | p abaixo de 0,04 | ❌ ainda não |
+| Ganha do acaso ao vivo | p 1,000 | p abaixo de 0,04 | ❌ ainda não |
 
-*Operações e resultado são contados todo dia, até a última operação registrada (03/12/2026 10:00); o p é medido na bateria de sábado (a última foi em 28/11/2026). Se a versão principal do setup mudar, a contagem recomeça. Poucas operações não provam nada: por isso o mínimo é alto e o prazo é de meses. O risco é de quem opera.*
+*Operações e resultado são contados todo dia, até a última operação registrada (03/12/2026 10:00); o p é medido na bateria de sábado (a última foi em 05/12/2026). Se a versão principal do setup mudar, a contagem recomeça. Poucas operações não provam nada: por isso o mínimo é alto e o prazo é de meses. O risco é de quem opera.*
 
-**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje 0,001), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 6 de 12).
+**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje abaixo de 0,001), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 6 de 12).
 
 ## Riscos e cuidados
 
@@ -411,12 +411,12 @@ Os três modos de risco lado a lado. **dividido** é 1% repartido entre os setup
 | Rentabilidade ao ano | +25,6% | +25,6% | +48,6% |
 | Pior queda do período | -27,1% | -27,1% | -50,3% |
 | Pior queda dentro de um ano | -19,3% | -19,3% | -36,6% |
-| Cauda — pior em 1 de 20 anos | -32,5% | -32,5% | -55,7% |
+| Cauda — pior em 1 de 20 anos | -31,9% | -31,9% | -54,8% |
 | Maior tempo sem novo topo (dias) | 617 | 617 | 639 |
 | Meses positivos | 63% | 63% | 63% |
-| Sharpe | 1,04 | 1,04 | 1,03 |
+| Sharpe | 1,04 | 1,04 | 1,04 |
 | Sortino | 3,21 | 3,21 | 3,21 |
-| Pregões para dobrar o capital | 799 | 799 | 713 |
+| Pregões para dobrar o capital | 798 | 798 | 712 |
 | Contratos na 1ª operação | 9 | 9 | 18 |
 | Maior lote | 36 | 36 | 143 |
 | Operações no teto de contratos | 0% | 0% | 0% |

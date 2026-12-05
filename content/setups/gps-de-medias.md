@@ -1,6 +1,6 @@
 ---
 title: GPS de Médias
-date: 2026-12-04
+date: 2026-12-05
 tags: [setup, win]
 ---
 
@@ -8,13 +8,13 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · 10h–11h e 14h–16h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "criei um GPS BRUTAL de médias"](https://youtu.be/g0FJNSNubW8) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 04/12/2026 18:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "criei um GPS BRUTAL de médias"](https://youtu.be/g0FJNSNubW8) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 05/12/2026 18:11 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 742.625** arriscando **1% do capital** por operação (+48% ao ano · pior queda −25% · cauda −43%)
 > - **R\$ 2.185.979** arriscando **2% do capital** por operação (+83% ao ano · pior queda −45% · cauda −69%)
 >
-> - **R\$ 183.408** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
+> - **R\$ 183.335** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
 > - **R\$ 197.252** Ibovespa comprado e parado (BOVA11) — +14% ao ano, pior queda −21%
 >
 > Contratos **inteiros** (mínimo 1, teto de 2000), 15 pts de custo já descontados de cada operação, sem imposto. As duas últimas linhas são as alternativas a operar: o dinheiro parado na renda fixa e comprado no índice.
@@ -44,7 +44,7 @@ tags: [setup, win]
 
 ### Ficha técnica da versão publicada
 
-*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,10 / 1,29**), a mesma que a bateria testou em 28/11/2026. Os valores em pontos usam o ATR de 4.146 pts e o preço de 170.965 do último dado (04/12/2026 18:31) e mudam todo dia.*
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,10 / 1,29**), a mesma que a bateria testou em 05/12/2026. Os valores em pontos usam o ATR de 4.146 pts e o preço de 170.965 do último dado (04/12/2026 18:31) e mudam todo dia.*
 
 | Item | Na versão publicada |
 |---|---|
@@ -329,16 +329,16 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 ## O que os testes mostraram
 
-*Testes de robustez rodados em 28/11/2026.*
+*Testes de robustez rodados em 05/12/2026.*
 
 | Pergunta | Resposta |
 |---|---|
-| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 1180 operações, 29% de acerto e fator de lucro 1,20. O vídeo mostra: 2.374 operações · 27% de acerto · payoff 3,48 (desde 2015, sem custo). |
-| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,25R por operação no treino (p 0,012) e +0,19R no teste (p 0,003). |
+| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 1183 operações, 29% de acerto e fator de lucro 1,20. O vídeo mostra: 2.374 operações · 27% de acerto · payoff 3,48 (desde 2015, sem custo). |
+| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,25R por operação no treino (p 0,011) e +0,19R no teste (p 0,008). |
 | **É sorte de parâmetro?** | 9 de 12 combinações de stop × alvo deram lucro no treino **e** no teste (−0,02 a +0,25R por operação). |
-| **Cada condição importa?** | COMPLETO (versão principal): +0,25 → +0,19R · sem exigir o alinhamento das médias: +0,25 → +0,19R · sem exigir estar acima da nuvem: +0,25 → +0,19R · sem a Bollinger (só a nuvem): −0,03 → +0,01R · o dia todo (9h–17h): +0,11 → +0,05R (treino → teste). |
+| **Cada condição importa?** | COMPLETO (versão principal): +0,25 → +0,19R · sem exigir o alinhamento das médias: +0,25 → +0,18R · sem exigir estar acima da nuvem: +0,25 → +0,19R · sem a Bollinger (só a nuvem): −0,03 → +0,01R · o dia todo (9h–17h): +0,11 → +0,05R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
-| **E se o custo for maior?** | 15 pts: +0,25 → +0,19R · 25 pts: +0,20 → +0,14R · 30 pts: +0,17 → +0,12R (treino → teste). |
+| **E se o custo for maior?** | 15 pts: +0,25 → +0,19R · 25 pts: +0,20 → +0,14R · 30 pts: +0,17 → +0,11R (treino → teste). |
 
 ## Riscos e cuidados
 
@@ -388,8 +388,8 @@ Os três modos de risco lado a lado. **dividido** é 1% repartido entre os setup
 | Maior tempo sem novo topo (dias) | 304 | 304 | 306 |
 | Meses positivos | 63% | 63% | 63% |
 | Sharpe | 1,18 | 1,18 | 1,13 |
-| Sortino | 4,97 | 4,97 | 4,79 |
-| Pregões para dobrar o capital | 349 | 349 | 313 |
+| Sortino | 4,98 | 4,98 | 4,79 |
+| Pregões para dobrar o capital | 348 | 348 | 312 |
 | Contratos na 1ª operação | 17 | 17 | 35 |
 | Maior lote | 127 | 127 | 688 |
 | Operações no teto de contratos | 0% | 0% | 0% |

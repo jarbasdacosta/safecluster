@@ -1,6 +1,6 @@
 ---
 title: IFR de Tendência
-date: 2026-12-04
+date: 2026-12-05
 tags: [setup, win]
 ---
 
@@ -8,13 +8,13 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · velas das 10h00 às 11h00 e das 14h00 às 16h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "só precisei de 1 indicador no mini índice"](https://youtu.be/sswleA6JTvY) · testado de forma independente nos nossos dados em 28/11/2026 · página gerada em 04/12/2026 18:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "só precisei de 1 indicador no mini índice"](https://youtu.be/sswleA6JTvY) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 05/12/2026 18:11 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 644.712** arriscando **1% do capital** por operação (+44% ao ano · pior queda −12% · cauda −24%)
 > - **R\$ 2.923.368** arriscando **2% do capital** por operação (+94% ao ano · pior queda −23% · cauda −43%)
 >
-> - **R\$ 183.408** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
+> - **R\$ 183.335** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
 > - **R\$ 197.252** Ibovespa comprado e parado (BOVA11) — +14% ao ano, pior queda −21%
 >
 > Contratos **inteiros** (mínimo 1, teto de 2000), 15 pts de custo já descontados de cada operação, sem imposto. As duas últimas linhas são as alternativas a operar: o dinheiro parado na renda fixa e comprado no índice.
@@ -45,7 +45,7 @@ tags: [setup, win]
 
 ### Ficha técnica da versão publicada
 
-*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**manhã + tarde**), a mesma que a bateria testou em 28/11/2026. Os valores em pontos usam o ATR de 4.146 pts e o preço de 170.965 do último dado (04/12/2026 18:31) e mudam todo dia.*
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**manhã + tarde**), a mesma que a bateria testou em 05/12/2026. Os valores em pontos usam o ATR de 4.146 pts e o preço de 170.965 do último dado (04/12/2026 18:31) e mudam todo dia.*
 
 | Item | Na versão publicada |
 |---|---|
@@ -287,23 +287,23 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 ## O que os testes mostraram
 
-*Testes de robustez rodados em 28/11/2026.*
+*Testes de robustez rodados em 05/12/2026.*
 
 | Pergunta | Resposta |
 |---|---|
-| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 788 operações, 32% de acerto e fator de lucro 1,51. O vídeo mostra: 826 operações · 33% de acerto · payoff 2,90 (sem custo). |
-| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,25R por operação no treino (p 0,007) e +0,30R no teste (p 0,000). |
-| **É sorte de parâmetro?** | 9 de 9 combinações de stop × alvo deram lucro no treino **e** no teste (+0,13 a +0,45R por operação). |
-| **Cada condição importa?** | COMPLETO (versão principal): +0,25 → +0,30R · acompanhando o horário de verão dos EUA (janela segue Nova York): +0,22 → +0,26R · sem o IFR (só a cor da vela): +0,02 → +0,02R · sem a cor da vela (só o IFR): +0,21 → +0,22R · sem o horário (velas das 9h15 às 16h45): +0,14 → +0,13R · níveis 80/20: +0,41 → +0,38R (treino → teste). |
+| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 791 operações, 32% de acerto e fator de lucro 1,50. O vídeo mostra: 826 operações · 33% de acerto · payoff 2,90 (sem custo). |
+| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,25R por operação no treino (p 0,006) e +0,29R no teste (p 0,000). |
+| **É sorte de parâmetro?** | 9 de 9 combinações de stop × alvo deram lucro no treino **e** no teste (+0,13 a +0,44R por operação). |
+| **Cada condição importa?** | COMPLETO (versão principal): +0,25 → +0,29R · acompanhando o horário de verão dos EUA (janela segue Nova York): +0,22 → +0,25R · sem o IFR (só a cor da vela): +0,02 → +0,02R · sem a cor da vela (só o IFR): +0,21 → +0,22R · sem o horário (velas das 9h15 às 16h45): +0,14 → +0,12R · níveis 80/20: +0,41 → +0,40R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu manter como no vídeo. |
-| **E se o custo for maior?** | 15 pts: +0,25 → +0,30R · 25 pts: +0,21 → +0,27R · 30 pts: +0,18 → +0,25R (treino → teste). |
+| **E se o custo for maior?** | 15 pts: +0,25 → +0,29R · 25 pts: +0,21 → +0,26R · 30 pts: +0,18 → +0,24R (treino → teste). |
 
 ## Riscos e cuidados
 
 - **Fases ruins:** a pior queda da versão manhã + tarde foi de −R\$ 1.076 por contrato (começou em mai/2026, recuperada em jul/2026); 15 perdas seguidas aconteceram no período.
 - **Mês a mês é quase cara ou coroa:** a versão manhã + tarde + CDI ficou abaixo do CDI em 31% dos meses. O resultado aparece no ano.
 - **Anos negativos:** 2021.
-- **As compras carregam o setup:** compras +0,43R × vendas +0,12R por operação.
+- **As compras carregam o setup:** compras +0,43R × vendas +0,11R por operação.
 - **Acerto de ~32%:** a maioria das operações dá stop; sequências de stops são normais.
 - **As compras carregam o setup:** +0,45R por operação contra +0,13R nas vendas. Num mercado de queda longa, o resultado pode ser menor.
 - **Acerto de ~33%:** dois terços das operações dão stop; sequências de stops são normais.
@@ -346,9 +346,9 @@ Os três modos de risco lado a lado. **dividido** é 1% repartido entre os setup
 | Cauda — pior em 1 de 20 anos | -24,1% | -24,1% | -42,9% |
 | Maior tempo sem novo topo (dias) | 106 | 106 | 127 |
 | Meses positivos | 68% | 68% | 68% |
-| Sharpe | 1,52 | 1,52 | 1,50 |
+| Sharpe | 1,53 | 1,53 | 1,50 |
 | Sortino | 4,74 | 4,74 | 4,73 |
-| Pregões para dobrar o capital | 486 | 486 | 246 |
+| Pregões para dobrar o capital | 485 | 485 | 245 |
 | Contratos na 1ª operação | 21 | 21 | 43 |
 | Maior lote | 99 | 99 | 1.028 |
 | Operações no teto de contratos | 0% | 0% | 0% |

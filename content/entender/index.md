@@ -1,6 +1,6 @@
 ---
 title: Entender o método
-date: 2026-12-04
+date: 2026-12-05
 description: "Do problema à carteira escolhida, uma etapa por vez"
 tags: [entender]
 ---
@@ -9,9 +9,9 @@ tags: [entender]
 
 **safecluster** é *cluster* — agrupamento — e *safe* — seguro. Um agrupamento escolhido pela segurança.
 
-As duas metades do nome são as duas metades da ideia, e nenhuma funciona sozinha. **Cluster** porque um setup isolado, por bom que seja, tem períodos ruins concentrados que ninguém atravessa com calma; vários juntos erram em momentos diferentes e o conjunto fica raso onde cada um era fundo. **Safe** porque nenhum agrupamento é comparado pelo que rendeu solto: o risco de cada um é ajustado até ele cair 24%, que é o limite de perda declarado, e só então se compara o retorno. E o que passa de 33% quando testado fora do período em que foi escolhido sai da lista.
+As duas metades do nome são as duas metades da ideia, e nenhuma funciona sozinha. **Cluster** porque um setup isolado, por bom que seja, tem períodos ruins concentrados que ninguém atravessa com calma; vários juntos erram em momentos diferentes e o conjunto fica raso onde cada um era fundo. **Safe** porque entre os agrupamentos possíveis, o que se escolhe não é o que mais rendeu — é o que menos balança entre os que rendem bem.
 
-E há um terceiro sentido, que é o menos óbvio e o mais importante: **neste trabalho, segurança não é o oposto de rentabilidade — é como se chega nela.** Uma carteira lisa permite apostar mais alto pelo mesmo desconforto, e apostar mais alto é o que vira dinheiro. Nesta rodada a regra que melhor se saiu no teste foi *topo por retorno* — mas com todas as carteiras ajustadas para doerem igual; sem esse ajuste, quem persegue retorno só escolhe a mais alavancada. Isso está medido na etapa [6 · O método de escolha](o-metodo), e é a razão de o site existir.
+E há um terceiro sentido, que é o menos óbvio e o mais importante: **neste trabalho, segurança não é o oposto de rentabilidade — é como se chega nela.** Uma carteira lisa permite apostar mais alto pelo mesmo desconforto, e apostar mais alto é o que vira dinheiro. Quem escolhe perseguindo retorno termina atrás de quem escolhe perseguindo estabilidade. Isso está medido na etapa [6 · O método de escolha](o-metodo), e é a razão de o site existir.
 
 ## A trilha
 
@@ -24,7 +24,7 @@ Abaixo está o raciocínio completo: **por que juntar setups, como escolher quai
 | Etapa | O que ela responde |
 |---|---|
 | [1 · O problema](o-problema) | O que incomoda em operar um setup sozinho |
-| [2 · Os setups, um por um](os-setups) | Os 17 setups testados, as regras de cada um e a ficha completa |
+| [2 · Os setups, um por um](os-setups) | Os 16 setups testados, as regras de cada um e a ficha completa |
 | [3 · Por que combinar](por-que-combinar) | O que se ganha juntando — e não é retorno |
 | [4 · Por que a carteira mais lisa rende mais](suavidade) | A ideia central: suavidade vira dinheiro |
 | [5 · O que o passado consegue prever](o-que-o-passado-preve) | O que se repete do passado para o futuro e o que não |
@@ -39,17 +39,17 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 ## O que está em jogo
 |  |  |
 |---|---|
-| Período estudado | 26/10/2021 a 04/12/2026 (5,1 anos, 1.269 dias de bolsa) |
-| Setups testados | 17 — 15 entram nas combinações |
-| Combinações avaliadas | 30.826 (de 1 a 10 setups cada) — 85 cabem no limite de perda |
+| Período estudado | 26/10/2021 a 04/12/2026 (5,1 anos, 1.268 dias de bolsa) |
+| Setups testados | 16 — 14 entram nas combinações |
+| Combinações avaliadas | 15.913 (de 1 a 10 setups cada) — 150 cabem no limite de perda |
 | Capital de partida | R\$ 100.000 |
 | Custo por operação | 15 pontos, já descontados de todo resultado |
 | Alvo de calibração da queda | 24% do patrimônio (33% no extremo) |
-| Queda esperada operando à frente | **29%** — o alvo vezes a degradação medida (1,19×) |
+| Queda esperada operando à frente | **30%** — o alvo vezes a degradação medida (1,24×) |
 
 > [!warning] O alvo de queda não é uma promessa
 > 24% é o número para o qual o risco de cada carteira é calibrado **usando o passado**. Quando esse mesmo procedimento é testado de verdade — calibrar só com os dados antigos e aplicar adiante — a queda que vem é maior.
 >
 > Por isso as duas linhas acima são diferentes, e é a segunda que vale para quem vai operar. A [etapa 10](entender/limites) mostra a medição.
 
-*Gerado em 04/12/2026 18:47 a partir dos dados de 04/12/2026.*
+*Gerado em 05/12/2026 18:14 a partir dos dados de 05/12/2026.*

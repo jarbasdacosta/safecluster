@@ -46,3 +46,994 @@ medido_em;pregao;o_que;antes;depois;diferenca
 02/12/2026 20:42;02/12/2026;operações tendencia-forte-do-dia;1 op · -609,38 pts líq;3 op · -703,75 pts líq;-94,38 pts
 02/12/2026 20:42;02/12/2026;operações tendencia-forte-do-dia#1;1 op · -847,12 pts líq;2 op · -30 pts líq;+817,12 pts
 02/12/2026 20:42;02/12/2026;operações tendencia-forte-do-dia#2;3 op · -445 pts líq;6 op · -90 pts líq;+355 pts
+05/12/2026 09:51;01/08/2025;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;01/08/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;01/08/2025;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;01/08/2025;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;01/08/2025;operações reversao-duas-medias#6;1 op · 1.466,53 pts líq;1 op · 1.960,38 pts líq;+493,84 pts
+05/12/2026 09:51;01/11/2023;operações reversao-duas-medias;1 op · -215 pts líq;2 op · -330 pts líq;-115 pts
+05/12/2026 09:51;01/11/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;01/11/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;01/11/2023;operações reversao-duas-medias#4;2 op · -330 pts líq;1 op · -215 pts líq;+115 pts
+05/12/2026 09:51;01/11/2023;operações reversao-duas-medias#6;1 op · -190,96 pts líq;2 op · -293,95 pts líq;-102,98 pts
+05/12/2026 09:51;01/12/2021;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;01/12/2021;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;01/12/2021;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;01/12/2021;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;01/12/2021;operações reversao-duas-medias#6;1 op · -264,98 pts líq;1 op · -202,49 pts líq;+62,5 pts
+05/12/2026 09:51;01/12/2025;operações reversao-duas-medias#1;2 op · -205 pts líq;deixou de existir;+205 pts
+05/12/2026 09:51;01/12/2025;operações reversao-duas-medias#2;2 op · -5 pts líq;2 op · -205 pts líq;-200 pts
+05/12/2026 09:51;01/12/2025;operações reversao-duas-medias#4;2 op · 45 pts líq;deixou de existir;-45 pts
+05/12/2026 09:51;01/12/2025;operações reversao-duas-medias#5;2 op · 130 pts líq;deixou de existir;-130 pts
+05/12/2026 09:51;02/01/2023;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;02/01/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;02/01/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;02/01/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;02/01/2024;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;02/04/2026;operações reversao-duas-medias#1;2 op · 570 pts líq;deixou de existir;-570 pts
+05/12/2026 09:51;02/04/2026;operações reversao-duas-medias#2;3 op · -645 pts líq;2 op · 570 pts líq;+1.215 pts
+05/12/2026 09:51;02/04/2026;operações reversao-duas-medias#3;5 op · -1.075 pts líq;3 op · -645 pts líq;+430 pts
+05/12/2026 09:51;02/04/2026;operações reversao-duas-medias#4;5 op · -825 pts líq;deixou de existir;+825 pts
+05/12/2026 09:51;02/04/2026;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;02/07/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;02/07/2025;operações reversao-duas-medias#2;1 op · 740 pts líq;1 op · 985 pts líq;+245 pts
+05/12/2026 09:51;02/07/2025;operações reversao-duas-medias#4;1 op · 740 pts líq;deixou de existir;-740 pts
+05/12/2026 09:51;02/07/2025;operações reversao-duas-medias#5;1 op · 780 pts líq;deixou de existir;-780 pts
+05/12/2026 09:51;02/07/2026;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;02/07/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;02/07/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;02/07/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;02/07/2026;operações reversao-duas-medias#6;1 op · -311,29 pts líq;1 op · -237,22 pts líq;+74,07 pts
+05/12/2026 09:51;02/08/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;02/08/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;02/08/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;02/08/2024;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;02/09/2022;operações reversao-duas-medias;3 op · 1.055 pts líq;3 op · 880 pts líq;-175 pts
+05/12/2026 09:51;02/09/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;3 op · 1.055 pts líq;+1.470 pts
+05/12/2026 09:51;02/09/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;02/09/2022;operações reversao-duas-medias#3;3 op · 1.055 pts líq;2 op · -430 pts líq;-1.485 pts
+05/12/2026 09:51;02/09/2022;operações reversao-duas-medias#4;3 op · 880 pts líq;2 op · -430 pts líq;-1.310 pts
+05/12/2026 09:51;02/09/2022;operações reversao-duas-medias#5;3 op · -645 pts líq;4 op · 840 pts líq;+1.485 pts
+05/12/2026 09:51;02/09/2022;operações reversao-duas-medias#6;3 op · 1.044,29 pts líq;3 op · 882,92 pts líq;-161,37 pts
+05/12/2026 09:51;02/09/2025;operações reversao-duas-medias#1;2 op · 570 pts líq;deixou de existir;-570 pts
+05/12/2026 09:51;02/09/2025;operações reversao-duas-medias#2;2 op · 265 pts líq;2 op · 570 pts líq;+305 pts
+05/12/2026 09:51;02/09/2025;operações reversao-duas-medias#4;2 op · 315 pts líq;deixou de existir;-315 pts
+05/12/2026 09:51;02/09/2025;operações reversao-duas-medias#5;2 op · 325 pts líq;deixou de existir;-325 pts
+05/12/2026 09:51;02/10/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;02/10/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;02/10/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;02/10/2023;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;02/12/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;02/12/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;02/12/2026;operações reversao-duas-medias#3;2 op · -430 pts líq;1 op · -215 pts líq;+215 pts
+05/12/2026 09:51;02/12/2026;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;02/12/2026;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;03/01/2022;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;03/01/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;03/01/2022;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;03/01/2022;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;03/01/2022;operações reversao-duas-medias#6;1 op · 1.260,91 pts líq;1 op · 1.686,21 pts líq;+425,3 pts
+05/12/2026 09:51;03/02/2025;operações reversao-duas-medias#1;1 op · 175 pts líq;deixou de existir;-175 pts
+05/12/2026 09:51;03/02/2025;operações reversao-duas-medias#2;2 op · -155 pts líq;1 op · 175 pts líq;+330 pts
+05/12/2026 09:51;03/02/2025;operações reversao-duas-medias#4;3 op · -495 pts líq;deixou de existir;+495 pts
+05/12/2026 09:51;03/02/2025;operações reversao-duas-medias#5;2 op · -100 pts líq;deixou de existir;+100 pts
+05/12/2026 09:51;03/04/2023;operações reversao-duas-medias#1;2 op · 95 pts líq;deixou de existir;-95 pts
+05/12/2026 09:51;03/04/2023;operações reversao-duas-medias#2;2 op · 295 pts líq;2 op · 95 pts líq;-200 pts
+05/12/2026 09:51;03/04/2023;operações reversao-duas-medias#4;2 op · 345 pts líq;deixou de existir;-345 pts
+05/12/2026 09:51;03/04/2023;operações reversao-duas-medias#5;3 op · 90 pts líq;deixou de existir;-90 pts
+05/12/2026 09:51;03/08/2023;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;03/08/2023;operações reversao-duas-medias#1;2 op · -830 pts líq;2 op · -430 pts líq;+400 pts
+05/12/2026 09:51;03/08/2023;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;03/08/2023;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;03/08/2023;operações reversao-duas-medias#6;2 op · -407,36 pts líq;2 op · -313,02 pts líq;+94,34 pts
+05/12/2026 09:51;03/10/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;03/10/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;03/10/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;03/10/2024;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;03/11/2022;operações reversao-duas-medias#1;2 op · 1.970 pts líq;deixou de existir;-1.970 pts
+05/12/2026 09:51;03/11/2022;operações reversao-duas-medias#2;2 op · 2.970 pts líq;2 op · 1.970 pts líq;-1.000 pts
+05/12/2026 09:51;03/11/2022;operações reversao-duas-medias#4;2 op · 1.260 pts líq;deixou de existir;-1.260 pts
+05/12/2026 09:51;03/11/2022;operações reversao-duas-medias#5;2 op · 2.970 pts líq;deixou de existir;-2.970 pts
+05/12/2026 09:51;03/12/2024;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;03/12/2024;operações reversao-duas-medias#1;1 op · 30 pts líq;1 op · -215 pts líq;-245 pts
+05/12/2026 09:51;03/12/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 30 pts líq;+245 pts
+05/12/2026 09:51;03/12/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;03/12/2024;operações reversao-duas-medias#6;1 op · -192,99 pts líq;1 op · -148,49 pts líq;+44,5 pts
+05/12/2026 09:51;04/02/2025;operações reversao-duas-medias#1;1 op · 190 pts líq;deixou de existir;-190 pts
+05/12/2026 09:51;04/02/2025;operações reversao-duas-medias#4;1 op · 190 pts líq;deixou de existir;-190 pts
+05/12/2026 09:51;04/02/2025;operações reversao-duas-medias#5;1 op · 220 pts líq;deixou de existir;-220 pts
+05/12/2026 09:51;04/02/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;04/02/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;04/02/2026;operações reversao-duas-medias#4;1 op · -195 pts líq;deixou de existir;+195 pts
+05/12/2026 09:51;04/02/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;04/03/2022;operações reversao-duas-medias#1;2 op · -830 pts líq;deixou de existir;+830 pts
+05/12/2026 09:51;04/03/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;04/03/2022;operações reversao-duas-medias#3;3 op · -645 pts líq;2 op · -430 pts líq;+215 pts
+05/12/2026 09:51;04/03/2022;operações reversao-duas-medias#4;3 op · -510 pts líq;deixou de existir;+510 pts
+05/12/2026 09:51;04/03/2022;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;04/05/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · -235 pts líq;-1.220 pts
+05/12/2026 09:51;04/05/2023;operações reversao-duas-medias#2;1 op · -235 pts líq;1 op · 985 pts líq;+1.220 pts
+05/12/2026 09:51;04/06/2025;operações reversao-duas-medias;3 op · 1.055 pts líq;3 op · 1.115 pts líq;+60 pts
+05/12/2026 09:51;04/06/2025;operações reversao-duas-medias#1;2 op · -830 pts líq;3 op · 1.055 pts líq;+1.885 pts
+05/12/2026 09:51;04/06/2025;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;04/06/2025;operações reversao-duas-medias#3;3 op · 1.055 pts líq;2 op · -430 pts líq;-1.485 pts
+05/12/2026 09:51;04/06/2025;operações reversao-duas-medias#4;3 op · 1.115 pts líq;2 op · -430 pts líq;-1.545 pts
+05/12/2026 09:51;04/06/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;3 op · 1.055 pts líq;+1.485 pts
+05/12/2026 09:51;04/06/2025;operações reversao-duas-medias#6;3 op · 1.174,46 pts líq;3 op · 1.082,42 pts líq;-92,04 pts
+05/12/2026 09:51;04/09/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;04/09/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;04/09/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;04/09/2026;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;04/11/2026;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;04/11/2026;operações reversao-duas-medias#1;2 op · -830 pts líq;2 op · -430 pts líq;+400 pts
+05/12/2026 09:51;04/11/2026;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;04/11/2026;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;04/11/2026;operações reversao-duas-medias#6;2 op · -929,6 pts líq;2 op · -704,7 pts líq;+224,9 pts
+05/12/2026 09:51;04/12/2024;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;04/12/2024;operações reversao-duas-medias#1;1 op · 410 pts líq;1 op · -215 pts líq;-625 pts
+05/12/2026 09:51;04/12/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 410 pts líq;+625 pts
+05/12/2026 09:51;04/12/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;04/12/2024;operações reversao-duas-medias#6;1 op · -194,02 pts líq;1 op · -149,26 pts líq;+44,75 pts
+05/12/2026 09:51;05/01/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;05/01/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;05/01/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;05/01/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;05/01/2023;operações reversao-duas-medias#5;2 op · -430 pts líq;3 op · -645 pts líq;-215 pts
+05/12/2026 09:51;05/01/2023;operações reversao-duas-medias#6;1 op · -269,02 pts líq;1 op · -205,52 pts líq;+63,51 pts
+05/12/2026 09:51;05/04/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;05/04/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;05/04/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;05/04/2022;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;05/04/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;05/04/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;05/04/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;05/04/2023;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;05/04/2024;operações reversao-duas-medias#1;2 op · -400 pts líq;deixou de existir;+400 pts
+05/12/2026 09:51;05/04/2024;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -400 pts líq;+30 pts
+05/12/2026 09:51;05/04/2024;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;05/04/2024;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;05/05/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;05/05/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;05/05/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;05/05/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;05/07/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;05/07/2023;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;05/07/2023;operações reversao-duas-medias#4;1 op · 920 pts líq;deixou de existir;-920 pts
+05/12/2026 09:51;05/07/2023;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;05/07/2024;operações reversao-duas-medias#1;1 op · 585 pts líq;deixou de existir;-585 pts
+05/12/2026 09:51;05/07/2024;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;05/07/2024;operações reversao-duas-medias#5;1 op · 595 pts líq;deixou de existir;-595 pts
+05/12/2026 09:51;05/09/2023;operações reversao-duas-medias#1;1 op · 385 pts líq;deixou de existir;-385 pts
+05/12/2026 09:51;05/09/2023;operações reversao-duas-medias#2;2 op · 45 pts líq;1 op · 385 pts líq;+340 pts
+05/12/2026 09:51;05/09/2023;operações reversao-duas-medias#4;2 op · 95 pts líq;deixou de existir;-95 pts
+05/12/2026 09:51;05/09/2023;operações reversao-duas-medias#5;2 op · 260 pts líq;deixou de existir;-260 pts
+05/12/2026 09:51;05/11/2026;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;05/11/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;05/11/2026;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;05/11/2026;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;06/02/2024;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;06/02/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;06/02/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;06/02/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;06/02/2024;operações reversao-duas-medias#6;1 op · -190,78 pts líq;1 op · -146,84 pts líq;+43,95 pts
+05/12/2026 09:51;06/03/2025;operações reversao-duas-medias;3 op · -645 pts líq;3 op · -495 pts líq;+150 pts
+05/12/2026 09:51;06/03/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;3 op · -645 pts líq;-230 pts
+05/12/2026 09:51;06/03/2025;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;06/03/2025;operações reversao-duas-medias#3;3 op · -645 pts líq;2 op · -430 pts líq;+215 pts
+05/12/2026 09:51;06/03/2025;operações reversao-duas-medias#4;3 op · -495 pts líq;2 op · -430 pts líq;+65 pts
+05/12/2026 09:51;06/03/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;4 op · -860 pts líq;-430 pts
+05/12/2026 09:51;06/03/2025;operações reversao-duas-medias#6;3 op · -614,57 pts líq;3 op · -472,18 pts líq;+142,39 pts
+05/12/2026 09:51;06/05/2026;operações reversao-duas-medias;2 op · 1.270 pts líq;2 op · 1.820 pts líq;+550 pts
+05/12/2026 09:51;06/05/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;2 op · 1.270 pts líq;+285 pts
+05/12/2026 09:51;06/05/2026;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;06/05/2026;operações reversao-duas-medias#3;2 op · 1.270 pts líq;1 op · 1.485 pts líq;+215 pts
+05/12/2026 09:51;06/05/2026;operações reversao-duas-medias#4;2 op · 1.820 pts líq;1 op · 1.485 pts líq;-335 pts
+05/12/2026 09:51;06/05/2026;operações reversao-duas-medias#5;2 op · 1.270 pts líq;5 op · 2.325 pts líq;+1.055 pts
+05/12/2026 09:51;06/05/2026;operações reversao-duas-medias#6;2 op · 1.781,93 pts líq;1 op · 1.690 pts líq;-91,93 pts
+05/12/2026 09:51;06/06/2022;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;06/06/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;06/06/2022;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;06/06/2022;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;06/06/2022;operações reversao-duas-medias#6;1 op · 1.340,57 pts líq;1 op · 1.792,42 pts líq;+451,86 pts
+05/12/2026 09:51;06/06/2024;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;06/06/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;06/06/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;06/06/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;06/06/2024;operações reversao-duas-medias#6;1 op · -150,76 pts líq;1 op · -116,82 pts líq;+33,94 pts
+05/12/2026 09:51;06/07/2022;operações reversao-duas-medias;1 op · -215 pts líq;3 op · -530 pts líq;-315 pts
+05/12/2026 09:51;06/07/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · -215 pts líq;-1.200 pts
+05/12/2026 09:51;06/07/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;06/07/2022;operações reversao-duas-medias#4;3 op · -530 pts líq;1 op · -215 pts líq;+315 pts
+05/12/2026 09:51;06/07/2022;operações reversao-duas-medias#6;1 op · -238,41 pts líq;3 op · -565,12 pts líq;-326,71 pts
+05/12/2026 09:51;06/07/2026;operações reversao-duas-medias#1;2 op · -70 pts líq;deixou de existir;+70 pts
+05/12/2026 09:51;06/07/2026;operações reversao-duas-medias#2;2 op · 130 pts líq;2 op · -70 pts líq;-200 pts
+05/12/2026 09:51;06/07/2026;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;06/07/2026;operações reversao-duas-medias#5;2 op · 185 pts líq;deixou de existir;-185 pts
+05/12/2026 09:51;06/08/2026;operações reversao-duas-medias#1;2 op · -830 pts líq;deixou de existir;+830 pts
+05/12/2026 09:51;06/08/2026;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;06/08/2026;operações reversao-duas-medias#3;3 op · -645 pts líq;2 op · -430 pts líq;+215 pts
+05/12/2026 09:51;06/08/2026;operações reversao-duas-medias#4;3 op · -525 pts líq;deixou de existir;+525 pts
+05/12/2026 09:51;06/08/2026;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;06/09/2024;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;06/10/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;06/10/2026;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · 985 pts líq;+1.415 pts
+05/12/2026 09:51;06/10/2026;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;06/10/2026;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;07/01/2025;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;07/01/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;07/01/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;07/01/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;07/01/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;3 op · -645 pts líq;-215 pts
+05/12/2026 09:51;07/01/2025;operações reversao-duas-medias#6;1 op · -230,55 pts líq;1 op · -176,66 pts líq;+53,89 pts
+05/12/2026 09:51;07/01/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;07/02/2023;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.360 pts líq;-125 pts
+05/12/2026 09:51;07/02/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;07/02/2023;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;07/02/2023;operações reversao-duas-medias#4;1 op · 1.360 pts líq;1 op · 1.485 pts líq;+125 pts
+05/12/2026 09:51;07/02/2023;operações reversao-duas-medias#6;1 op · 1.596,63 pts líq;1 op · 1.360 pts líq;-236,63 pts
+05/12/2026 09:51;07/04/2026;operações reversao-duas-medias#1;3 op · -1.245 pts líq;deixou de existir;+1.245 pts
+05/12/2026 09:51;07/04/2026;operações reversao-duas-medias#2;3 op · -685 pts líq;3 op · -1.245 pts líq;-560 pts
+05/12/2026 09:51;07/04/2026;operações reversao-duas-medias#3;4 op · -1.065 pts líq;3 op · -685 pts líq;+380 pts
+05/12/2026 09:51;07/04/2026;operações reversao-duas-medias#4;4 op · -965 pts líq;deixou de existir;+965 pts
+05/12/2026 09:51;07/04/2026;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;07/05/2025;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 860 pts líq;-625 pts
+05/12/2026 09:51;07/05/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;07/05/2025;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;07/05/2025;operações reversao-duas-medias#4;1 op · 860 pts líq;1 op · 1.485 pts líq;+625 pts
+05/12/2026 09:51;07/05/2025;operações reversao-duas-medias#6;1 op · 1.249,06 pts líq;1 op · 860 pts líq;-389,06 pts
+05/12/2026 09:51;07/07/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;07/08/2024;operações reversao-duas-medias;3 op · -645 pts líq;3 op · -495 pts líq;+150 pts
+05/12/2026 09:51;07/08/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;3 op · -645 pts líq;-230 pts
+05/12/2026 09:51;07/08/2024;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;07/08/2024;operações reversao-duas-medias#3;3 op · -645 pts líq;2 op · -430 pts líq;+215 pts
+05/12/2026 09:51;07/08/2024;operações reversao-duas-medias#4;3 op · -495 pts líq;2 op · -430 pts líq;+65 pts
+05/12/2026 09:51;07/08/2024;operações reversao-duas-medias#5;2 op · -430 pts líq;3 op · -645 pts líq;-215 pts
+05/12/2026 09:51;07/08/2024;operações reversao-duas-medias#6;3 op · -539,71 pts líq;3 op · -416,03 pts líq;+123,68 pts
+05/12/2026 09:51;07/10/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 720 pts líq;-265 pts
+05/12/2026 09:51;07/10/2024;operações reversao-duas-medias#2;1 op · 720 pts líq;1 op · 985 pts líq;+265 pts
+05/12/2026 09:51;07/11/2022;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;07/11/2023;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;07/11/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;07/11/2025;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;07/11/2025;operações reversao-duas-medias#3;3 op · 1.055 pts líq;2 op · -430 pts líq;-1.485 pts
+05/12/2026 09:51;07/11/2025;operações reversao-duas-medias#4;3 op · 945 pts líq;deixou de existir;-945 pts
+05/12/2026 09:51;07/11/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;08/01/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;08/01/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;08/01/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;08/01/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;08/02/2024;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;08/03/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;08/03/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;08/03/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;08/03/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;08/03/2023;operações reversao-duas-medias#6;1 op · -218,56 pts líq;1 op · -167,67 pts líq;+50,89 pts
+05/12/2026 09:51;08/05/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;08/05/2024;operações reversao-duas-medias#2;1 op · 1.365 pts líq;1 op · 985 pts líq;-380 pts
+05/12/2026 09:51;08/05/2024;operações reversao-duas-medias#4;1 op · 1.365 pts líq;deixou de existir;-1.365 pts
+05/12/2026 09:51;08/05/2024;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;09/02/2022;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;09/02/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;09/02/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;09/02/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;09/02/2022;operações reversao-duas-medias#6;1 op · -201,62 pts líq;1 op · -154,97 pts líq;+46,66 pts
+05/12/2026 09:51;09/02/2023;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;09/02/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;09/02/2023;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;09/02/2023;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;09/02/2023;operações reversao-duas-medias#6;1 op · 1.602,97 pts líq;1 op · 2.142,3 pts líq;+539,32 pts
+05/12/2026 09:51;09/05/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;09/05/2024;operações reversao-duas-medias#2;1 op · 1.025 pts líq;1 op · 985 pts líq;-40 pts
+05/12/2026 09:51;09/05/2024;operações reversao-duas-medias#4;1 op · 1.025 pts líq;deixou de existir;-1.025 pts
+05/12/2026 09:51;09/05/2024;operações reversao-duas-medias#5;1 op · 1.030 pts líq;deixou de existir;-1.030 pts
+05/12/2026 09:51;09/06/2026;operações reversao-duas-medias;2 op · 1.270 pts líq;2 op · -330 pts líq;-1.600 pts
+05/12/2026 09:51;09/06/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;2 op · 1.270 pts líq;+285 pts
+05/12/2026 09:51;09/06/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;09/06/2026;operações reversao-duas-medias#3;2 op · 1.270 pts líq;1 op · -215 pts líq;-1.485 pts
+05/12/2026 09:51;09/06/2026;operações reversao-duas-medias#4;2 op · -330 pts líq;1 op · -215 pts líq;+115 pts
+05/12/2026 09:51;09/09/2022;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;09/09/2022;operações reversao-duas-medias#1;2 op · -830 pts líq;2 op · -430 pts líq;+400 pts
+05/12/2026 09:51;09/09/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;09/09/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;09/09/2022;operações reversao-duas-medias#6;2 op · -462,86 pts líq;2 op · -354,64 pts líq;+108,21 pts
+05/12/2026 09:51;09/10/2025;operações reversao-duas-medias;3 op · 410 pts líq;3 op · 510 pts líq;+100 pts
+05/12/2026 09:51;09/10/2025;operações reversao-duas-medias#1;2 op · 570 pts líq;3 op · 410 pts líq;-160 pts
+05/12/2026 09:51;09/10/2025;operações reversao-duas-medias#2;3 op · 410 pts líq;2 op · 570 pts líq;+160 pts
+05/12/2026 09:51;09/10/2025;operações reversao-duas-medias#4;3 op · 510 pts líq;3 op · 410 pts líq;-100 pts
+05/12/2026 09:51;09/10/2025;operações reversao-duas-medias#6;3 op · 424,19 pts líq;3 op · 520,64 pts líq;+96,45 pts
+05/12/2026 09:51;09/11/2021;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;09/11/2021;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · -215 pts líq;-1.200 pts
+05/12/2026 09:51;09/11/2021;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;09/11/2021;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;09/11/2026;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;09/11/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;2 op · -430 pts líq;-15 pts
+05/12/2026 09:51;09/11/2026;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;09/11/2026;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;09/11/2026;operações reversao-duas-medias#6;1 op · -452,38 pts líq;1 op · -343,03 pts líq;+109,34 pts
+05/12/2026 09:51;09/12/2021;operações reversao-duas-medias#1;2 op · -830 pts líq;deixou de existir;+830 pts
+05/12/2026 09:51;09/12/2021;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;09/12/2021;operações reversao-duas-medias#4;3 op · -495 pts líq;deixou de existir;+495 pts
+05/12/2026 09:51;09/12/2021;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;10/03/2023;operações reversao-duas-medias#1;2 op · -830 pts líq;deixou de existir;+830 pts
+05/12/2026 09:51;10/03/2023;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;10/03/2023;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;10/03/2023;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;10/03/2026;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;10/03/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;10/03/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;10/03/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;10/03/2026;operações reversao-duas-medias#6;1 op · -390,34 pts líq;1 op · -296,5 pts líq;+93,83 pts
+05/12/2026 09:51;10/04/2023;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;10/04/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;2 op · -430 pts líq;-15 pts
+05/12/2026 09:51;10/04/2023;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;10/04/2023;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;10/04/2023;operações reversao-duas-medias#6;1 op · -222,86 pts líq;2 op · -341,8 pts líq;-118,93 pts
+05/12/2026 09:51;10/04/2024;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;10/06/2025;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;10/06/2025;operações reversao-duas-medias#1;2 op · -150 pts líq;2 op · -430 pts líq;-280 pts
+05/12/2026 09:51;10/06/2025;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -150 pts líq;+280 pts
+05/12/2026 09:51;10/06/2025;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;10/06/2025;operações reversao-duas-medias#6;2 op · -493,14 pts líq;2 op · -377,35 pts líq;+115,78 pts
+05/12/2026 09:51;10/09/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;10/09/2025;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;10/09/2025;operações reversao-duas-medias#4;1 op · 980 pts líq;deixou de existir;-980 pts
+05/12/2026 09:51;10/09/2025;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;10/10/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;10/10/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;10/10/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;10/10/2022;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;11/07/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;11/07/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;11/07/2022;operações reversao-duas-medias#3;2 op · -430 pts líq;1 op · -215 pts líq;+215 pts
+05/12/2026 09:51;11/07/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;11/07/2022;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;11/09/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;11/09/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;11/09/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;11/09/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;11/09/2023;operações reversao-duas-medias#6;1 op · -187,69 pts líq;1 op · -144,52 pts líq;+43,17 pts
+05/12/2026 09:51;11/10/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;11/10/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;11/10/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;11/10/2022;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;11/10/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 395 pts líq;-590 pts
+05/12/2026 09:51;11/10/2024;operações reversao-duas-medias#2;1 op · 395 pts líq;1 op · 985 pts líq;+590 pts
+05/12/2026 09:51;11/10/2024;operações reversao-duas-medias#6;1 op · 1.157,27 pts líq;1 op · 395 pts líq;-762,27 pts
+05/12/2026 09:51;12/01/2024;operações reversao-duas-medias;1 op · 335 pts líq;1 op · -165 pts líq;-500 pts
+05/12/2026 09:51;12/01/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · 335 pts líq;+500 pts
+05/12/2026 09:51;12/01/2024;operações reversao-duas-medias#6;1 op · -163,29 pts líq;1 op · -126,22 pts líq;+37,07 pts
+05/12/2026 09:51;12/02/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;12/02/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;12/02/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;12/02/2025;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;12/03/2024;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;12/03/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;12/03/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;12/03/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;12/03/2024;operações reversao-duas-medias#6;1 op · -151,57 pts líq;1 op · -117,43 pts líq;+34,14 pts
+05/12/2026 09:51;12/04/2022;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;12/04/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;12/04/2022;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;12/04/2022;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;12/04/2022;operações reversao-duas-medias#6;1 op · 1.231,69 pts líq;1 op · 1.647,26 pts líq;+415,56 pts
+05/12/2026 09:51;12/06/2024;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;12/06/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;12/06/2024;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;12/06/2024;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;12/06/2024;operações reversao-duas-medias#6;1 op · 1.166,92 pts líq;1 op · 1.560,89 pts líq;+393,97 pts
+05/12/2026 09:51;12/07/2023;operações reversao-duas-medias;2 op · 1.270 pts líq;2 op · 1.240 pts líq;-30 pts
+05/12/2026 09:51;12/07/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;2 op · 1.270 pts líq;+285 pts
+05/12/2026 09:51;12/07/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;12/07/2023;operações reversao-duas-medias#3;2 op · 1.270 pts líq;1 op · -215 pts líq;-1.485 pts
+05/12/2026 09:51;12/07/2023;operações reversao-duas-medias#4;2 op · 1.240 pts líq;1 op · -215 pts líq;-1.455 pts
+05/12/2026 09:51;12/07/2023;operações reversao-duas-medias#5;2 op · -430 pts líq;3 op · 1.055 pts líq;+1.485 pts
+05/12/2026 09:51;12/07/2023;operações reversao-duas-medias#6;2 op · 1.286,72 pts líq;2 op · 1.238,07 pts líq;-48,65 pts
+05/12/2026 09:51;12/11/2021;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;12/11/2021;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;12/11/2021;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;12/11/2021;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;12/11/2026;operações reversao-duas-medias#1;3 op · -1.245 pts líq;deixou de existir;+1.245 pts
+05/12/2026 09:51;12/11/2026;operações reversao-duas-medias#2;3 op · -645 pts líq;3 op · -1.245 pts líq;-600 pts
+05/12/2026 09:51;12/11/2026;operações reversao-duas-medias#3;4 op · -895 pts líq;3 op · -645 pts líq;+250 pts
+05/12/2026 09:51;12/11/2026;operações reversao-duas-medias#4;4 op · -775 pts líq;deixou de existir;+775 pts
+05/12/2026 09:51;12/11/2026;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;12/12/2023;operações reversao-duas-medias#1;1 op · 140 pts líq;deixou de existir;-140 pts
+05/12/2026 09:51;12/12/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 140 pts líq;+355 pts
+05/12/2026 09:51;12/12/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;12/12/2023;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;12/12/2024;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;13/02/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;13/02/2023;operações reversao-duas-medias#1;1 op · -95 pts líq;1 op · -215 pts líq;-120 pts
+05/12/2026 09:51;13/02/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -95 pts líq;+120 pts
+05/12/2026 09:51;13/02/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;13/02/2023;operações reversao-duas-medias#6;1 op · -242,2 pts líq;1 op · -185,4 pts líq;+56,8 pts
+05/12/2026 09:51;13/02/2026;operações reversao-duas-medias#1;2 op · -830 pts líq;deixou de existir;+830 pts
+05/12/2026 09:51;13/02/2026;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;13/02/2026;operações reversao-duas-medias#3;3 op · 1.055 pts líq;2 op · -430 pts líq;-1.485 pts
+05/12/2026 09:51;13/02/2026;operações reversao-duas-medias#4;3 op · -500 pts líq;deixou de existir;+500 pts
+05/12/2026 09:51;13/02/2026;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;13/03/2024;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;13/03/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;13/03/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;13/03/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;13/03/2024;operações reversao-duas-medias#6;1 op · -155,17 pts líq;1 op · -120,13 pts líq;+35,04 pts
+05/12/2026 09:51;13/07/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;13/07/2023;operações reversao-duas-medias#1;1 op · 420 pts líq;1 op · -215 pts líq;-635 pts
+05/12/2026 09:51;13/07/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 420 pts líq;+635 pts
+05/12/2026 09:51;13/07/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;13/07/2023;operações reversao-duas-medias#6;1 op · -215,11 pts líq;1 op · -165,08 pts líq;+50,03 pts
+05/12/2026 09:51;13/09/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;13/09/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;13/09/2022;operações reversao-duas-medias#4;3 op · -495 pts líq;deixou de existir;+495 pts
+05/12/2026 09:51;13/09/2022;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;13/09/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 855 pts líq;-130 pts
+05/12/2026 09:51;13/09/2024;operações reversao-duas-medias#2;1 op · 855 pts líq;1 op · 985 pts líq;+130 pts
+05/12/2026 09:51;13/10/2026;operações reversao-duas-medias#1;3 op · 155 pts líq;deixou de existir;-155 pts
+05/12/2026 09:51;13/10/2026;operações reversao-duas-medias#2;3 op · -690 pts líq;3 op · 155 pts líq;+845 pts
+05/12/2026 09:51;13/10/2026;operações reversao-duas-medias#4;3 op · -590 pts líq;deixou de existir;+590 pts
+05/12/2026 09:51;13/10/2026;operações reversao-duas-medias#5;3 op · 1.055 pts líq;deixou de existir;-1.055 pts
+05/12/2026 09:51;14/02/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;14/02/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · -215 pts líq;-1.200 pts
+05/12/2026 09:51;14/02/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;14/02/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;14/02/2023;operações reversao-duas-medias#6;1 op · -240,36 pts líq;1 op · -184,02 pts líq;+56,34 pts
+05/12/2026 09:51;14/02/2025;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;14/02/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;14/02/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;14/02/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;14/02/2025;operações reversao-duas-medias#6;1 op · -210,3 pts líq;1 op · -161,47 pts líq;+48,82 pts
+05/12/2026 09:51;14/04/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;14/04/2023;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · 985 pts líq;+1.415 pts
+05/12/2026 09:51;14/04/2023;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;14/04/2023;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;14/08/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;14/08/2025;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;14/08/2025;operações reversao-duas-medias#4;1 op · 500 pts líq;deixou de existir;-500 pts
+05/12/2026 09:51;14/08/2025;operações reversao-duas-medias#5;3 op · 1.055 pts líq;deixou de existir;-1.055 pts
+05/12/2026 09:51;14/09/2026;operações reversao-duas-medias#1;2 op · 570 pts líq;deixou de existir;-570 pts
+05/12/2026 09:51;14/09/2026;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · 570 pts líq;+1.000 pts
+05/12/2026 09:51;14/09/2026;operações reversao-duas-medias#3;3 op · -645 pts líq;2 op · -430 pts líq;+215 pts
+05/12/2026 09:51;14/09/2026;operações reversao-duas-medias#4;3 op · -495 pts líq;deixou de existir;+495 pts
+05/12/2026 09:51;14/09/2026;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;14/10/2026;operações reversao-duas-medias#1;2 op · 570 pts líq;deixou de existir;-570 pts
+05/12/2026 09:51;14/10/2026;operações reversao-duas-medias#2;2 op · 1.270 pts líq;2 op · 570 pts líq;-700 pts
+05/12/2026 09:51;14/10/2026;operações reversao-duas-medias#4;2 op · 1.820 pts líq;deixou de existir;-1.820 pts
+05/12/2026 09:51;14/10/2026;operações reversao-duas-medias#5;2 op · 1.270 pts líq;deixou de existir;-1.270 pts
+05/12/2026 09:51;14/11/2022;operações reversao-duas-medias;1 op · -215 pts líq;2 op · -330 pts líq;-115 pts
+05/12/2026 09:51;14/11/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · -215 pts líq;-1.200 pts
+05/12/2026 09:51;14/11/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;14/11/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;1 op · -215 pts líq;+115 pts
+05/12/2026 09:51;14/11/2022;operações reversao-duas-medias#6;1 op · -384,53 pts líq;1 op · -292,15 pts líq;+92,38 pts
+05/12/2026 09:51;14/11/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;14/11/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;14/11/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;14/11/2025;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;15/01/2025;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;15/01/2025;operações reversao-duas-medias#1;2 op · -830 pts líq;2 op · -430 pts líq;+400 pts
+05/12/2026 09:51;15/01/2025;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;15/01/2025;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;15/01/2025;operações reversao-duas-medias#6;2 op · -353,56 pts líq;2 op · -272,67 pts líq;+80,89 pts
+05/12/2026 09:51;15/04/2026;operações reversao-duas-medias#1;2 op · -830 pts líq;deixou de existir;+830 pts
+05/12/2026 09:51;15/04/2026;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;15/04/2026;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;15/04/2026;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;15/06/2022;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · -165 pts líq;-1.650 pts
+05/12/2026 09:51;15/06/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;15/06/2022;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;15/06/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · 1.485 pts líq;+1.650 pts
+05/12/2026 09:51;15/06/2022;operações reversao-duas-medias#6;1 op · 1.464,33 pts líq;1 op · -162,93 pts líq;-1.627,26 pts
+05/12/2026 09:51;15/12/2022;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · -165 pts líq;-1.650 pts
+05/12/2026 09:51;15/12/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;15/12/2022;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;15/12/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · 1.485 pts líq;+1.650 pts
+05/12/2026 09:51;15/12/2022;operações reversao-duas-medias#6;1 op · 1.175 pts líq;1 op · -231,1 pts líq;-1.406,1 pts
+05/12/2026 09:51;16/01/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;16/01/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;16/01/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;16/01/2023;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;16/01/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;16/01/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;16/01/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;16/01/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;16/03/2022;operações reversao-duas-medias;3 op · 1.055 pts líq;3 op · -495 pts líq;-1.550 pts
+05/12/2026 09:51;16/03/2022;operações reversao-duas-medias#1;3 op · 155 pts líq;3 op · 1.055 pts líq;+900 pts
+05/12/2026 09:51;16/03/2022;operações reversao-duas-medias#2;3 op · 1.055 pts líq;3 op · 155 pts líq;-900 pts
+05/12/2026 09:51;16/03/2022;operações reversao-duas-medias#4;3 op · -495 pts líq;3 op · 1.055 pts líq;+1.550 pts
+05/12/2026 09:51;16/03/2022;operações reversao-duas-medias#6;3 op · -743,57 pts líq;3 op · -568,93 pts líq;+174,64 pts
+05/12/2026 09:51;16/04/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;16/04/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;16/04/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;16/04/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;16/04/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;16/05/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 625 pts líq;-360 pts
+05/12/2026 09:51;16/05/2024;operações reversao-duas-medias#2;1 op · 625 pts líq;1 op · 985 pts líq;+360 pts
+05/12/2026 09:51;16/05/2024;operações reversao-duas-medias#6;1 op · 625 pts líq;2 op · 117,92 pts líq;-507,08 pts
+05/12/2026 09:51;16/05/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;16/05/2025;operações reversao-duas-medias#2;1 op · 865 pts líq;1 op · 985 pts líq;+120 pts
+05/12/2026 09:51;16/05/2025;operações reversao-duas-medias#4;1 op · 865 pts líq;deixou de existir;-865 pts
+05/12/2026 09:51;16/05/2025;operações reversao-duas-medias#5;1 op · 1.005 pts líq;deixou de existir;-1.005 pts
+05/12/2026 09:51;16/06/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;16/06/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;16/06/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;16/06/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;16/07/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;16/07/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;16/07/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;16/07/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;16/11/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;16/11/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;16/11/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;16/11/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;16/12/2021;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;16/12/2021;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;16/12/2021;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;16/12/2021;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;16/12/2021;operações reversao-duas-medias#6;1 op · -253,11 pts líq;1 op · -193,58 pts líq;+59,53 pts
+05/12/2026 09:51;16/12/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;16/12/2025;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;16/12/2025;operações reversao-duas-medias#3;4 op · -860 pts líq;2 op · -430 pts líq;+430 pts
+05/12/2026 09:51;16/12/2025;operações reversao-duas-medias#4;4 op · -660 pts líq;deixou de existir;+660 pts
+05/12/2026 09:51;16/12/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;17/03/2022;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;17/03/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;17/03/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;17/03/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;17/03/2022;operações reversao-duas-medias#6;1 op · -257,19 pts líq;1 op · -196,64 pts líq;+60,55 pts
+05/12/2026 09:51;17/03/2026;operações reversao-duas-medias;1 op · 1.485 pts líq;3 op · -495 pts líq;-1.980 pts
+05/12/2026 09:51;17/03/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;17/03/2026;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;17/03/2026;operações reversao-duas-medias#4;3 op · -495 pts líq;1 op · 1.485 pts líq;+1.980 pts
+05/12/2026 09:51;17/04/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;17/04/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;17/04/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;17/04/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;17/08/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;17/08/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;17/08/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;17/08/2022;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;17/09/2024;operações reversao-duas-medias#1;1 op · 785 pts líq;deixou de existir;-785 pts
+05/12/2026 09:51;17/09/2024;operações reversao-duas-medias#4;1 op · 785 pts líq;deixou de existir;-785 pts
+05/12/2026 09:51;17/09/2024;operações reversao-duas-medias#5;1 op · 790 pts líq;deixou de existir;-790 pts
+05/12/2026 09:51;17/10/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;17/10/2023;operações reversao-duas-medias#2;1 op · -115 pts líq;1 op · 985 pts líq;+1.100 pts
+05/12/2026 09:51;17/10/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;17/10/2023;operações reversao-duas-medias#5;1 op · 65 pts líq;deixou de existir;-65 pts
+05/12/2026 09:51;17/10/2024;operações reversao-duas-medias#1;1 op · 870 pts líq;deixou de existir;-870 pts
+05/12/2026 09:51;17/10/2024;operações reversao-duas-medias#4;2 op · 435 pts líq;deixou de existir;-435 pts
+05/12/2026 09:51;17/10/2024;operações reversao-duas-medias#5;1 op · 875 pts líq;deixou de existir;-875 pts
+05/12/2026 09:51;17/12/2021;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;17/12/2021;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;17/12/2021;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;17/12/2021;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;18/01/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;18/01/2022;operações reversao-duas-medias#2;1 op · 925 pts líq;1 op · 985 pts líq;+60 pts
+05/12/2026 09:51;18/01/2022;operações reversao-duas-medias#4;1 op · 925 pts líq;deixou de existir;-925 pts
+05/12/2026 09:51;18/01/2022;operações reversao-duas-medias#5;1 op · 1.075 pts líq;deixou de existir;-1.075 pts
+05/12/2026 09:51;18/05/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;18/05/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;18/05/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;18/05/2022;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;18/07/2022;operações reversao-duas-medias;4 op · -860 pts líq;4 op · -660 pts líq;+200 pts
+05/12/2026 09:51;18/07/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;4 op · -860 pts líq;-445 pts
+05/12/2026 09:51;18/07/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;18/07/2022;operações reversao-duas-medias#3;4 op · -860 pts líq;2 op · -430 pts líq;+430 pts
+05/12/2026 09:51;18/07/2022;operações reversao-duas-medias#4;4 op · -660 pts líq;2 op · -430 pts líq;+230 pts
+05/12/2026 09:51;18/07/2022;operações reversao-duas-medias#5;1 op · -215 pts líq;4 op · 785 pts líq;+1.000 pts
+05/12/2026 09:51;18/07/2022;operações reversao-duas-medias#6;4 op · -826,63 pts líq;4 op · -634,97 pts líq;+191,66 pts
+05/12/2026 09:51;18/10/2022;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;18/10/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;2 op · -430 pts líq;-15 pts
+05/12/2026 09:51;18/10/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;18/10/2022;operações reversao-duas-medias#3;2 op · -430 pts líq;1 op · -215 pts líq;+215 pts
+05/12/2026 09:51;18/10/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;1 op · -215 pts líq;+115 pts
+05/12/2026 09:51;18/10/2022;operações reversao-duas-medias#5;3 op · -645 pts líq;4 op · -860 pts líq;-215 pts
+05/12/2026 09:51;18/10/2022;operações reversao-duas-medias#6;2 op · -534,59 pts líq;2 op · -408,45 pts líq;+126,15 pts
+05/12/2026 09:51;18/10/2023;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;18/11/2022;operações reversao-duas-medias;2 op · 1.270 pts líq;2 op · 1.820 pts líq;+550 pts
+05/12/2026 09:51;18/11/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;2 op · 1.270 pts líq;+1.685 pts
+05/12/2026 09:51;18/11/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;18/11/2022;operações reversao-duas-medias#3;2 op · 1.270 pts líq;1 op · -215 pts líq;-1.485 pts
+05/12/2026 09:51;18/11/2022;operações reversao-duas-medias#4;2 op · 1.820 pts líq;1 op · -215 pts líq;-2.035 pts
+05/12/2026 09:51;18/11/2022;operações reversao-duas-medias#5;2 op · -430 pts líq;3 op · 1.055 pts líq;+1.485 pts
+05/12/2026 09:51;18/11/2022;operações reversao-duas-medias#6;2 op · 1.822,34 pts líq;2 op · 1.914,26 pts líq;+91,91 pts
+05/12/2026 09:51;18/11/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;18/11/2025;operações reversao-duas-medias#2;1 op · 645 pts líq;1 op · 985 pts líq;+340 pts
+05/12/2026 09:51;18/11/2025;operações reversao-duas-medias#4;1 op · 645 pts líq;deixou de existir;-645 pts
+05/12/2026 09:51;18/11/2025;operações reversao-duas-medias#5;1 op · 680 pts líq;deixou de existir;-680 pts
+05/12/2026 09:51;19/01/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;19/01/2023;operações reversao-duas-medias#2;2 op · 1.270 pts líq;1 op · 985 pts líq;-285 pts
+05/12/2026 09:51;19/01/2023;operações reversao-duas-medias#4;2 op · 1.820 pts líq;deixou de existir;-1.820 pts
+05/12/2026 09:51;19/01/2023;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;19/02/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;19/02/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;19/02/2025;operações reversao-duas-medias#3;2 op · -430 pts líq;1 op · -215 pts líq;+215 pts
+05/12/2026 09:51;19/02/2025;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;19/02/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;19/08/2022;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;19/08/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;19/08/2026;operações reversao-duas-medias;2 op · 1.270 pts líq;2 op · 1.785 pts líq;+515 pts
+05/12/2026 09:51;19/08/2026;operações reversao-duas-medias#1;2 op · 570 pts líq;2 op · 1.270 pts líq;+700 pts
+05/12/2026 09:51;19/08/2026;operações reversao-duas-medias#2;2 op · 1.270 pts líq;2 op · 570 pts líq;-700 pts
+05/12/2026 09:51;19/08/2026;operações reversao-duas-medias#4;2 op · 1.785 pts líq;2 op · 1.270 pts líq;-515 pts
+05/12/2026 09:51;19/08/2026;operações reversao-duas-medias#6;2 op · 1.979,24 pts líq;2 op · 1.458,16 pts líq;-521,08 pts
+05/12/2026 09:51;19/12/2025;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;19/12/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;19/12/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;19/12/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;19/12/2025;operações reversao-duas-medias#6;1 op · -298,98 pts líq;1 op · -227,98 pts líq;+70,99 pts
+05/12/2026 09:51;20/01/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;20/01/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;20/01/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;20/01/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;20/05/2026;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;20/05/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;20/05/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;20/05/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;20/05/2026;operações reversao-duas-medias#6;1 op · -330,33 pts líq;1 op · -251,49 pts líq;+78,83 pts
+05/12/2026 09:51;20/06/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;20/06/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;20/06/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;20/06/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;20/09/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;20/09/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;20/09/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;20/09/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;20/09/2023;operações reversao-duas-medias#6;1 op · -166,23 pts líq;1 op · -128,42 pts líq;+37,81 pts
+05/12/2026 09:51;21/05/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;21/05/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;21/05/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;21/05/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;21/06/2022;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;21/06/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;21/06/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;21/06/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;21/06/2022;operações reversao-duas-medias#6;1 op · -225,18 pts líq;1 op · -172,64 pts líq;+52,55 pts
+05/12/2026 09:51;22/03/2024;operações reversao-duas-medias#1;2 op · -830 pts líq;deixou de existir;+830 pts
+05/12/2026 09:51;22/03/2024;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;22/03/2024;operações reversao-duas-medias#3;3 op · -645 pts líq;2 op · -430 pts líq;+215 pts
+05/12/2026 09:51;22/03/2024;operações reversao-duas-medias#4;3 op · -495 pts líq;deixou de existir;+495 pts
+05/12/2026 09:51;22/03/2024;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;22/06/2023;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;22/06/2026;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;22/06/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;22/06/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;22/06/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;22/06/2026;operações reversao-duas-medias#6;1 op · -306,44 pts líq;1 op · -233,58 pts líq;+72,86 pts
+05/12/2026 09:51;22/07/2025;operações reversao-duas-medias;2 op · 395 pts líq;2 op · 445 pts líq;+50 pts
+05/12/2026 09:51;22/07/2025;operações reversao-duas-medias#1;1 op · 985 pts líq;2 op · 395 pts líq;-590 pts
+05/12/2026 09:51;22/07/2025;operações reversao-duas-medias#2;2 op · 395 pts líq;1 op · 985 pts líq;+590 pts
+05/12/2026 09:51;22/07/2025;operações reversao-duas-medias#4;2 op · 445 pts líq;2 op · 395 pts líq;-50 pts
+05/12/2026 09:51;22/07/2025;operações reversao-duas-medias#6;2 op · 390,04 pts líq;2 op · 441,28 pts líq;+51,24 pts
+05/12/2026 09:51;22/07/2026;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;22/07/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;22/07/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;22/07/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;22/07/2026;operações reversao-duas-medias#6;1 op · -274,39 pts líq;1 op · -209,54 pts líq;+64,85 pts
+05/12/2026 09:51;22/08/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;22/08/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;22/08/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;22/08/2024;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;22/08/2025;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;22/08/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;2 op · -430 pts líq;-15 pts
+05/12/2026 09:51;22/08/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;22/08/2025;operações reversao-duas-medias#3;2 op · -430 pts líq;1 op · -215 pts líq;+215 pts
+05/12/2026 09:51;22/08/2025;operações reversao-duas-medias#4;2 op · -330 pts líq;1 op · -215 pts líq;+115 pts
+05/12/2026 09:51;22/08/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;3 op · -645 pts líq;-215 pts
+05/12/2026 09:51;22/08/2025;operações reversao-duas-medias#6;2 op · -431,62 pts líq;2 op · -331,21 pts líq;+100,4 pts
+05/12/2026 09:51;22/09/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;22/09/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;22/09/2025;operações reversao-duas-medias#3;2 op · 560 pts líq;1 op · -215 pts líq;-775 pts
+05/12/2026 09:51;22/09/2025;operações reversao-duas-medias#4;2 op · 610 pts líq;deixou de existir;-610 pts
+05/12/2026 09:51;22/09/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;22/09/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;22/09/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;22/09/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;22/09/2026;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;22/10/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;22/10/2026;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · 985 pts líq;+1.415 pts
+05/12/2026 09:51;22/10/2026;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;22/10/2026;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;22/11/2021;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;22/11/2021;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;22/11/2021;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;22/11/2021;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;22/11/2021;operações reversao-duas-medias#6;1 op · -272,99 pts líq;1 op · -208,5 pts líq;+64,5 pts
+05/12/2026 09:51;23/02/2022;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.780 pts líq;+295 pts
+05/12/2026 09:51;23/02/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;23/02/2022;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;23/02/2022;operações reversao-duas-medias#4;1 op · 1.780 pts líq;1 op · 1.485 pts líq;-295 pts
+05/12/2026 09:51;23/02/2022;operações reversao-duas-medias#6;1 op · 1.168,02 pts líq;1 op · 1.562,36 pts líq;+394,34 pts
+05/12/2026 09:51;23/02/2024;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;23/08/2022;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;23/08/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;2 op · -430 pts líq;-15 pts
+05/12/2026 09:51;23/08/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · -415 pts líq;+15 pts
+05/12/2026 09:51;23/08/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;23/08/2022;operações reversao-duas-medias#6;2 op · -421,91 pts líq;2 op · -323,94 pts líq;+97,98 pts
+05/12/2026 09:51;23/08/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;23/08/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;23/08/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;23/08/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;23/08/2023;operações reversao-duas-medias#6;1 op · -205,48 pts líq;1 op · -157,86 pts líq;+47,62 pts
+05/12/2026 09:51;23/09/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;23/09/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;23/09/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;23/09/2022;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;24/01/2022;operações reversao-duas-medias#1;2 op · -830 pts líq;deixou de existir;+830 pts
+05/12/2026 09:51;24/01/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;24/01/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;24/01/2022;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;24/01/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;24/01/2023;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;24/01/2023;operações reversao-duas-medias#4;1 op · 1.555 pts líq;deixou de existir;-1.555 pts
+05/12/2026 09:51;24/01/2023;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;24/01/2024;operações reversao-duas-medias;3 op · 1.055 pts líq;3 op · 1.165 pts líq;+110 pts
+05/12/2026 09:51;24/01/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;3 op · 1.055 pts líq;+70 pts
+05/12/2026 09:51;24/01/2024;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · 985 pts líq;+1.415 pts
+05/12/2026 09:51;24/01/2024;operações reversao-duas-medias#3;3 op · 1.055 pts líq;2 op · -430 pts líq;-1.485 pts
+05/12/2026 09:51;24/01/2024;operações reversao-duas-medias#4;3 op · 1.165 pts líq;2 op · -430 pts líq;-1.595 pts
+05/12/2026 09:51;24/01/2024;operações reversao-duas-medias#6;3 op · 935,54 pts líq;3 op · 1.197,58 pts líq;+262,04 pts
+05/12/2026 09:51;24/05/2022;operações reversao-duas-medias#1;2 op · 570 pts líq;deixou de existir;-570 pts
+05/12/2026 09:51;24/05/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · 570 pts líq;+1.000 pts
+05/12/2026 09:51;24/05/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;24/05/2022;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;24/05/2023;operações reversao-duas-medias#1;2 op · -830 pts líq;deixou de existir;+830 pts
+05/12/2026 09:51;24/05/2023;operações reversao-duas-medias#2;2 op · -450 pts líq;2 op · -830 pts líq;-380 pts
+05/12/2026 09:51;24/05/2023;operações reversao-duas-medias#3;3 op · -665 pts líq;2 op · -450 pts líq;+215 pts
+05/12/2026 09:51;24/05/2023;operações reversao-duas-medias#4;3 op · -565 pts líq;deixou de existir;+565 pts
+05/12/2026 09:51;24/05/2023;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;24/07/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;24/07/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;24/07/2026;operações reversao-duas-medias#3;3 op · -645 pts líq;1 op · -215 pts líq;+430 pts
+05/12/2026 09:51;24/07/2026;operações reversao-duas-medias#4;4 op · -665 pts líq;deixou de existir;+665 pts
+05/12/2026 09:51;24/07/2026;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;24/09/2024;operações reversao-duas-medias;3 op · 95 pts líq;3 op · 195 pts líq;+100 pts
+05/12/2026 09:51;24/09/2024;operações reversao-duas-medias#1;3 op · 155 pts líq;3 op · 95 pts líq;-60 pts
+05/12/2026 09:51;24/09/2024;operações reversao-duas-medias#2;3 op · 95 pts líq;3 op · 155 pts líq;+60 pts
+05/12/2026 09:51;24/09/2024;operações reversao-duas-medias#4;3 op · 195 pts líq;3 op · 95 pts líq;-100 pts
+05/12/2026 09:51;24/09/2024;operações reversao-duas-medias#6;3 op · 139,84 pts líq;3 op · 228,63 pts líq;+88,79 pts
+05/12/2026 09:51;24/10/2023;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;24/10/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;2 op · -430 pts líq;-15 pts
+05/12/2026 09:51;24/10/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;24/10/2023;operações reversao-duas-medias#3;2 op · -430 pts líq;1 op · -215 pts líq;+215 pts
+05/12/2026 09:51;24/10/2023;operações reversao-duas-medias#4;2 op · -330 pts líq;1 op · -215 pts líq;+115 pts
+05/12/2026 09:51;24/10/2023;operações reversao-duas-medias#5;2 op · -430 pts líq;3 op · -215 pts líq;+215 pts
+05/12/2026 09:51;24/10/2023;operações reversao-duas-medias#6;2 op · -366,57 pts líq;2 op · -282,43 pts líq;+84,14 pts
+05/12/2026 09:51;24/11/2022;operações reversao-duas-medias;3 op · -645 pts líq;3 op · -510 pts líq;+135 pts
+05/12/2026 09:51;24/11/2022;operações reversao-duas-medias#1;2 op · -830 pts líq;3 op · -645 pts líq;+185 pts
+05/12/2026 09:51;24/11/2022;operações reversao-duas-medias#2;3 op · -645 pts líq;2 op · -830 pts líq;-185 pts
+05/12/2026 09:51;24/11/2022;operações reversao-duas-medias#4;3 op · -510 pts líq;3 op · -645 pts líq;-135 pts
+05/12/2026 09:51;24/11/2022;operações reversao-duas-medias#6;2 op · -686,3 pts líq;3 op · -783,34 pts líq;-97,04 pts
+05/12/2026 09:51;24/11/2025;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;24/11/2025;operações reversao-duas-medias#1;1 op · -160 pts líq;1 op · -215 pts líq;-55 pts
+05/12/2026 09:51;24/11/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -160 pts líq;+55 pts
+05/12/2026 09:51;24/11/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;24/11/2025;operações reversao-duas-medias#6;1 op · -202,69 pts líq;1 op · -155,77 pts líq;+46,92 pts
+05/12/2026 09:51;24/11/2026;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;24/11/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;24/11/2026;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;24/11/2026;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;24/11/2026;operações reversao-duas-medias#6;1 op · 2.095,53 pts líq;1 op · 2.580 pts líq;+484,47 pts
+05/12/2026 09:51;25/05/2023;operações reversao-duas-medias;2 op · 360 pts líq;2 op · 410 pts líq;+50 pts
+05/12/2026 09:51;25/05/2023;operações reversao-duas-medias#1;2 op · 160 pts líq;2 op · 360 pts líq;+200 pts
+05/12/2026 09:51;25/05/2023;operações reversao-duas-medias#2;2 op · 360 pts líq;2 op · 160 pts líq;-200 pts
+05/12/2026 09:51;25/05/2023;operações reversao-duas-medias#4;2 op · 410 pts líq;2 op · 360 pts líq;-50 pts
+05/12/2026 09:51;25/05/2023;operações reversao-duas-medias#6;2 op · 366,76 pts líq;2 op · 415,07 pts líq;+48,31 pts
+05/12/2026 09:51;25/05/2026;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;25/05/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · -215 pts líq;-1.200 pts
+05/12/2026 09:51;25/05/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 985 pts líq;+1.200 pts
+05/12/2026 09:51;25/05/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;25/05/2026;operações reversao-duas-medias#6;1 op · -324,3 pts líq;1 op · -246,97 pts líq;+77,32 pts
+05/12/2026 09:51;25/08/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;25/08/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;25/08/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;25/08/2023;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;25/09/2025;operações reversao-duas-medias#5;3 op · -645 pts líq;deixou de existir;+645 pts
+05/12/2026 09:51;25/10/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;25/10/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;25/10/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;25/10/2022;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;26/03/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;26/03/2026;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;26/03/2026;operações reversao-duas-medias#4;3 op · -595 pts líq;deixou de existir;+595 pts
+05/12/2026 09:51;26/03/2026;operações reversao-duas-medias#5;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;26/04/2024;operações reversao-duas-medias;1 op · -215 pts líq;2 op · -330 pts líq;-115 pts
+05/12/2026 09:51;26/04/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;26/04/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;26/04/2024;operações reversao-duas-medias#4;2 op · -330 pts líq;1 op · -215 pts líq;+115 pts
+05/12/2026 09:51;26/04/2024;operações reversao-duas-medias#6;1 op · -205,3 pts líq;2 op · -315,45 pts líq;-110,15 pts
+05/12/2026 09:51;26/06/2024;operações reversao-duas-medias#1;3 op · 155 pts líq;deixou de existir;-155 pts
+05/12/2026 09:51;26/06/2024;operações reversao-duas-medias#2;3 op · 695 pts líq;3 op · 155 pts líq;-540 pts
+05/12/2026 09:51;26/06/2024;operações reversao-duas-medias#4;3 op · 795 pts líq;deixou de existir;-795 pts
+05/12/2026 09:51;26/06/2024;operações reversao-duas-medias#5;3 op · 750 pts líq;deixou de existir;-750 pts
+05/12/2026 09:51;26/07/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;26/07/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;26/07/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;26/07/2023;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;26/07/2024;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;26/07/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;26/07/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;26/07/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;26/07/2024;operações reversao-duas-medias#6;1 op · -131,61 pts líq;1 op · -102,46 pts líq;+29,15 pts
+05/12/2026 09:51;26/08/2025;operações reversao-duas-medias#1;1 op · 655 pts líq;deixou de existir;-655 pts
+05/12/2026 09:51;26/08/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · 655 pts líq;+870 pts
+05/12/2026 09:51;26/08/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;26/08/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;26/11/2021;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;27/01/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;27/01/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;27/01/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;27/01/2023;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;27/03/2023;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;27/03/2023;operações reversao-duas-medias#1;1 op · -190 pts líq;2 op · -430 pts líq;-240 pts
+05/12/2026 09:51;27/03/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -190 pts líq;+25 pts
+05/12/2026 09:51;27/03/2023;operações reversao-duas-medias#3;2 op · -430 pts líq;1 op · -215 pts líq;+215 pts
+05/12/2026 09:51;27/03/2023;operações reversao-duas-medias#4;2 op · -330 pts líq;1 op · -215 pts líq;+115 pts
+05/12/2026 09:51;27/03/2023;operações reversao-duas-medias#5;1 op · -215 pts líq;2 op · -430 pts líq;-215 pts
+05/12/2026 09:51;27/03/2023;operações reversao-duas-medias#6;2 op · -465,8 pts líq;2 op · -356,85 pts líq;+108,95 pts
+05/12/2026 09:51;27/03/2026;operações reversao-duas-medias#3;1 op · 1.485 pts líq;deixou de existir;-1.485 pts
+05/12/2026 09:51;27/03/2026;operações reversao-duas-medias#4;3 op · -495 pts líq;deixou de existir;+495 pts
+05/12/2026 09:51;27/03/2026;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;27/06/2022;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;27/06/2022;operações reversao-duas-medias#1;2 op · -830 pts líq;2 op · -430 pts líq;+400 pts
+05/12/2026 09:51;27/06/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · -830 pts líq;-400 pts
+05/12/2026 09:51;27/06/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;27/06/2022;operações reversao-duas-medias#6;2 op · -499,02 pts líq;2 op · -381,76 pts líq;+117,25 pts
+05/12/2026 09:51;27/06/2023;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;27/06/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;27/06/2023;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;27/06/2023;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;27/06/2023;operações reversao-duas-medias#6;1 op · 1.235,83 pts líq;1 op · 1.652,77 pts líq;+416,94 pts
+05/12/2026 09:51;27/07/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;27/07/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;27/07/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;27/07/2023;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;27/08/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;27/08/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;27/08/2026;operações reversao-duas-medias#4;1 op · -195 pts líq;deixou de existir;+195 pts
+05/12/2026 09:51;27/08/2026;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;27/12/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;27/12/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · 985 pts líq;+1.415 pts
+05/12/2026 09:51;27/12/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;27/12/2022;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;28/02/2023;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.985 pts líq;+500 pts
+05/12/2026 09:51;28/02/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;28/02/2023;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;28/02/2023;operações reversao-duas-medias#4;1 op · 1.985 pts líq;1 op · 1.485 pts líq;-500 pts
+05/12/2026 09:51;28/02/2023;operações reversao-duas-medias#6;1 op · 1.543,43 pts líq;1 op · 2.062,91 pts líq;+519,48 pts
+05/12/2026 09:51;28/03/2022;operações reversao-duas-medias#1;1 op · 555 pts líq;deixou de existir;-555 pts
+05/12/2026 09:51;28/03/2022;operações reversao-duas-medias#4;1 op · 555 pts líq;deixou de existir;-555 pts
+05/12/2026 09:51;28/03/2022;operações reversao-duas-medias#5;1 op · 575 pts líq;deixou de existir;-575 pts
+05/12/2026 09:51;28/03/2025;operações reversao-duas-medias#1;2 op · 570 pts líq;deixou de existir;-570 pts
+05/12/2026 09:51;28/03/2025;operações reversao-duas-medias#2;2 op · -430 pts líq;2 op · 570 pts líq;+1.000 pts
+05/12/2026 09:51;28/03/2025;operações reversao-duas-medias#4;2 op · -330 pts líq;deixou de existir;+330 pts
+05/12/2026 09:51;28/03/2025;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;28/04/2022;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;28/04/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;2 op · -430 pts líq;-1.415 pts
+05/12/2026 09:51;28/04/2022;operações reversao-duas-medias#2;2 op · -430 pts líq;1 op · 985 pts líq;+1.415 pts
+05/12/2026 09:51;28/04/2022;operações reversao-duas-medias#4;2 op · -330 pts líq;2 op · -430 pts líq;-100 pts
+05/12/2026 09:51;28/04/2022;operações reversao-duas-medias#6;2 op · -390,31 pts líq;2 op · -300,23 pts líq;+90,08 pts
+05/12/2026 09:51;28/04/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;28/04/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;28/04/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;28/04/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;28/04/2023;operações reversao-duas-medias#6;1 op · -210,66 pts líq;1 op · -161,75 pts líq;+48,92 pts
+05/12/2026 09:51;28/05/2024;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.715 pts líq;+230 pts
+05/12/2026 09:51;28/05/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;28/05/2024;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;28/05/2024;operações reversao-duas-medias#4;1 op · 1.715 pts líq;1 op · 1.485 pts líq;-230 pts
+05/12/2026 09:51;28/05/2024;operações reversao-duas-medias#6;2 op · 922,19 pts líq;5 op · -624,34 pts líq;-1.546,53 pts
+05/12/2026 09:51;28/05/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;28/05/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;28/05/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;28/05/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;28/08/2024;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;28/08/2024;operações reversao-duas-medias#2;1 op · 1.175 pts líq;1 op · 985 pts líq;-190 pts
+05/12/2026 09:51;28/08/2024;operações reversao-duas-medias#4;2 op · 875 pts líq;deixou de existir;-875 pts
+05/12/2026 09:51;28/08/2024;operações reversao-duas-medias#5;1 op · 1.195 pts líq;deixou de existir;-1.195 pts
+05/12/2026 09:51;28/10/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;28/10/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;28/10/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;28/10/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;28/12/2021;operações reversao-duas-medias;1 op · 915 pts líq;1 op · -165 pts líq;-1.080 pts
+05/12/2026 09:51;28/12/2021;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 915 pts líq;-70 pts
+05/12/2026 09:51;28/12/2021;operações reversao-duas-medias#2;1 op · 915 pts líq;1 op · 985 pts líq;+70 pts
+05/12/2026 09:51;28/12/2021;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · 915 pts líq;+1.080 pts
+05/12/2026 09:51;28/12/2021;operações reversao-duas-medias#6;1 op · 1.278,27 pts líq;1 op · -144,33 pts líq;-1.422,6 pts
+05/12/2026 09:51;29/01/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;29/01/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;29/01/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;29/01/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;29/02/2024;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;29/04/2022;operações reversao-duas-medias;2 op · 1.270 pts líq;2 op · 1.820 pts líq;+550 pts
+05/12/2026 09:51;29/04/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;2 op · 1.270 pts líq;+285 pts
+05/12/2026 09:51;29/04/2022;operações reversao-duas-medias#2;2 op · 1.270 pts líq;1 op · 985 pts líq;-285 pts
+05/12/2026 09:51;29/04/2022;operações reversao-duas-medias#4;2 op · 1.820 pts líq;2 op · 1.270 pts líq;-550 pts
+05/12/2026 09:51;29/04/2022;operações reversao-duas-medias#6;2 op · 1.141 pts líq;2 op · 1.636,43 pts líq;+495,42 pts
+05/12/2026 09:51;29/05/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;29/05/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;29/05/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;29/05/2025;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;29/07/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;29/07/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;29/07/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;29/07/2026;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;29/09/2023;operações reversao-duas-medias;1 op · 60 pts líq;3 op · -495 pts líq;-555 pts
+05/12/2026 09:51;29/09/2023;operações reversao-duas-medias#4;3 op · -495 pts líq;1 op · 60 pts líq;+555 pts
+05/12/2026 09:51;29/09/2023;operações reversao-duas-medias#6;3 op · -517,22 pts líq;3 op · -399,16 pts líq;+118,05 pts
+05/12/2026 09:51;29/09/2025;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;29/09/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;29/09/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;29/09/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;29/09/2025;operações reversao-duas-medias#6;1 op · -194,68 pts líq;1 op · -149,76 pts líq;+44,92 pts
+05/12/2026 09:51;29/11/2021;operações reversao-duas-medias;3 op · 335 pts líq;3 op · 435 pts líq;+100 pts
+05/12/2026 09:51;29/11/2021;operações reversao-duas-medias#1;2 op · 570 pts líq;3 op · 335 pts líq;-235 pts
+05/12/2026 09:51;29/11/2021;operações reversao-duas-medias#2;3 op · 335 pts líq;2 op · 570 pts líq;+235 pts
+05/12/2026 09:51;29/11/2021;operações reversao-duas-medias#4;3 op · 435 pts líq;3 op · 335 pts líq;-100 pts
+05/12/2026 09:51;29/11/2021;operações reversao-duas-medias#6;3 op · 243,05 pts líq;3 op · 366,04 pts líq;+122,99 pts
+05/12/2026 09:51;30/03/2026;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;30/03/2026;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;30/03/2026;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;30/03/2026;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;30/03/2026;operações reversao-duas-medias#6;1 op · -442,23 pts líq;1 op · -335,42 pts líq;+106,81 pts
+05/12/2026 09:51;30/04/2025;operações reversao-duas-medias#1;2 op · 570 pts líq;deixou de existir;-570 pts
+05/12/2026 09:51;30/04/2025;operações reversao-duas-medias#2;2 op · 250 pts líq;2 op · 570 pts líq;+320 pts
+05/12/2026 09:51;30/04/2025;operações reversao-duas-medias#4;3 op · -495 pts líq;deixou de existir;+495 pts
+05/12/2026 09:51;30/04/2025;operações reversao-duas-medias#5;2 op · 390 pts líq;deixou de existir;-390 pts
+05/12/2026 09:51;30/05/2022;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;30/05/2022;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;30/05/2022;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;30/05/2022;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;30/05/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;30/05/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;30/05/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;30/05/2023;operações reversao-duas-medias#5;1 op · -215 pts líq;deixou de existir;+215 pts
+05/12/2026 09:51;30/06/2023;operações reversao-duas-medias;1 op · 1.485 pts líq;1 op · 1.805 pts líq;+320 pts
+05/12/2026 09:51;30/06/2023;operações reversao-duas-medias#1;1 op · 985 pts líq;1 op · 1.485 pts líq;+500 pts
+05/12/2026 09:51;30/06/2023;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;30/06/2023;operações reversao-duas-medias#4;1 op · 1.805 pts líq;1 op · 1.485 pts líq;-320 pts
+05/12/2026 09:51;30/06/2023;operações reversao-duas-medias#6;1 op · 1.310,8 pts líq;1 op · 1.752,73 pts líq;+441,93 pts
+05/12/2026 09:51;30/06/2025;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;30/06/2025;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;30/06/2025;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;30/06/2025;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;30/06/2025;operações reversao-duas-medias#6;1 op · -203,31 pts líq;1 op · -156,23 pts líq;+47,08 pts
+05/12/2026 09:51;30/06/2026;operações reversao-duas-medias#1;1 op · 985 pts líq;deixou de existir;-985 pts
+05/12/2026 09:51;30/06/2026;operações reversao-duas-medias#2;1 op · 1.485 pts líq;1 op · 985 pts líq;-500 pts
+05/12/2026 09:51;30/06/2026;operações reversao-duas-medias#4;3 op · -495 pts líq;deixou de existir;+495 pts
+05/12/2026 09:51;30/06/2026;operações reversao-duas-medias#5;3 op · 90 pts líq;deixou de existir;-90 pts
+05/12/2026 09:51;30/09/2026;operações reversao-duas-medias;2 op · 1.270 pts líq;2 op · 1.820 pts líq;+550 pts
+05/12/2026 09:51;30/09/2026;operações reversao-duas-medias#1;2 op · 570 pts líq;2 op · 1.270 pts líq;+700 pts
+05/12/2026 09:51;30/09/2026;operações reversao-duas-medias#2;1 op · 1.485 pts líq;2 op · 570 pts líq;-915 pts
+05/12/2026 09:51;30/09/2026;operações reversao-duas-medias#3;2 op · 1.270 pts líq;1 op · 1.485 pts líq;+215 pts
+05/12/2026 09:51;30/09/2026;operações reversao-duas-medias#4;2 op · 1.820 pts líq;1 op · 1.485 pts líq;-335 pts
+05/12/2026 09:51;30/09/2026;operações reversao-duas-medias#5;3 op · -645 pts líq;4 op · -860 pts líq;-215 pts
+05/12/2026 09:51;30/09/2026;operações reversao-duas-medias#6;1 op · -338,59 pts líq;1 op · -257,7 pts líq;+80,9 pts
+05/12/2026 09:51;30/10/2024;operações reversao-duas-medias#1;1 op · -90 pts líq;deixou de existir;+90 pts
+05/12/2026 09:51;30/10/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -90 pts líq;+125 pts
+05/12/2026 09:51;30/10/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;30/10/2024;operações reversao-duas-medias#5;1 op · 25 pts líq;deixou de existir;-25 pts
+05/12/2026 09:51;31/01/2023;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;31/01/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;31/01/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;31/01/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;31/01/2023;operações reversao-duas-medias#6;1 op · -221,21 pts líq;1 op · -169,66 pts líq;+51,55 pts
+05/12/2026 09:51;31/07/2023;operações reversao-duas-medias;2 op · -430 pts líq;2 op · -330 pts líq;+100 pts
+05/12/2026 09:51;31/07/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;2 op · -430 pts líq;-15 pts
+05/12/2026 09:51;31/07/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;31/07/2023;operações reversao-duas-medias#3;2 op · -430 pts líq;1 op · -215 pts líq;+215 pts
+05/12/2026 09:51;31/07/2023;operações reversao-duas-medias#4;2 op · -330 pts líq;1 op · -215 pts líq;+115 pts
+05/12/2026 09:51;31/07/2023;operações reversao-duas-medias#5;2 op · -430 pts líq;3 op · -645 pts líq;-215 pts
+05/12/2026 09:51;31/07/2023;operações reversao-duas-medias#6;2 op · -431,84 pts líq;2 op · -331,38 pts líq;+100,46 pts
+05/12/2026 09:51;31/07/2024;operações reversao-duas-medias;1 op · -215 pts líq;1 op · -165 pts líq;+50 pts
+05/12/2026 09:51;31/07/2024;operações reversao-duas-medias#1;1 op · -415 pts líq;1 op · -215 pts líq;+200 pts
+05/12/2026 09:51;31/07/2024;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;31/07/2024;operações reversao-duas-medias#4;1 op · -165 pts líq;1 op · -215 pts líq;-50 pts
+05/12/2026 09:51;31/07/2024;operações reversao-duas-medias#6;1 op · -136,65 pts líq;1 op · -106,23 pts líq;+30,41 pts
+05/12/2026 09:51;31/08/2023;operações reversao-duas-medias#1;1 op · -415 pts líq;deixou de existir;+415 pts
+05/12/2026 09:51;31/08/2023;operações reversao-duas-medias#2;1 op · -215 pts líq;1 op · -415 pts líq;-200 pts
+05/12/2026 09:51;31/08/2023;operações reversao-duas-medias#4;1 op · -165 pts líq;deixou de existir;+165 pts
+05/12/2026 09:51;31/08/2023;operações reversao-duas-medias#5;2 op · -430 pts líq;deixou de existir;+430 pts
+05/12/2026 09:51;31/10/2022;operações reversao-duas-medias;2 op · 1.230 pts líq;2 op · 1.730 pts líq;+500 pts
+05/12/2026 09:51;31/10/2022;operações reversao-duas-medias#1;1 op · 985 pts líq;2 op · 1.230 pts líq;+245 pts
+05/12/2026 09:51;31/10/2022;operações reversao-duas-medias#2;2 op · 1.230 pts líq;1 op · 985 pts líq;-245 pts
+05/12/2026 09:51;31/10/2022;operações reversao-duas-medias#4;2 op · 1.730 pts líq;2 op · 1.230 pts líq;-500 pts
+05/12/2026 09:51;31/10/2022;operações reversao-duas-medias#6;1 op · 2.058,59 pts líq;2 op · -477,36 pts líq;-2.535,95 pts

@@ -1,6 +1,6 @@
 ---
 title: 3 · Por que combinar
-date: 2026-12-04
+date: 2026-12-05
 description: "O que se ganha juntando setups — e não é retorno"
 tags: [entender]
 ---
@@ -21,8 +21,8 @@ Nos nossos dados, a 1% por operação:
 |  | Pior queda |
 |---|---|
 | Setup sozinho, o que cai mais | -37% |
-| Setup sozinho, o do meio da lista | -18% |
-| Carteira de vários setups, a do meio das 20 escolhidas | -19% |
+| Setup sozinho, o do meio da lista | -23% |
+| Carteira de vários setups, a do meio das 20 escolhidas | -24% |
 
 > [!note] Isso tem nome, e o nome não importa muito
 > O efeito se chama **diversificação**, e a palavra costuma vir junto com a promessa de que ela reduz risco de graça. Não é de graça e não é mágica: ela funciona na medida em que os setups são diferentes entre si de verdade.
@@ -35,16 +35,16 @@ Vale ser explícito, porque é contraintuitivo: o melhor setup sozinho (Donchian
 O que a combinação compra é **suavidade**. E a etapa seguinte mostra por que suavidade, no fim, vira mais dinheiro do que retorno bruto — o que faz toda a diferença e é a ideia menos óbvia deste site.
 
 ## Quantos setups juntar
-Testamos combinações de 1 a 10 setups — 30.826 no total. Mais do que isso tem dois problemas: cada setup novo acrescenta menos suavidade que o anterior (os períodos ruins começam a se sobrepor), e na prática você precisa acompanhar todos eles todos os dias.
+Testamos combinações de 1 a 10 setups — 15.913 no total. Mais do que isso tem dois problemas: cada setup novo acrescenta menos suavidade que o anterior (os períodos ruins começam a se sobrepor), e na prática você precisa acompanhar todos eles todos os dias.
 
 
 A página da [carteira](../setups/carteira) mostra um total menor de combinações. Não é outro dado: lá as carteiras são montadas com menos setups e ordenadas pela nota de sobrevivência, que é uma segunda opinião. A recomendada sai daqui, da busca completa, e a página da carteira diz o seu limite e o seu total.
 | Setups na carteira | Quantas entre as escolhidas |
 |---|---|
 | 3 | 3 |
-| 4 | 9 |
-| 5 | 6 |
-| 6 | 2 |
+| 4 | 7 |
+| 5 | 7 |
+| 6 | 3 |
 
 Entre as carteiras que o método escolheu, a distribuição acima mostra quantos setups ele preferiu juntar.
 
