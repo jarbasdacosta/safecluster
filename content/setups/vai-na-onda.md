@@ -1,6 +1,6 @@
 ---
 title: Vai na Onda
-date: 2026-12-05
+date: 2026-12-06
 tags: [setup, win]
 ---
 
@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · velas das 9h45 às 16h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "achei um padrão bizarro no mini índice"](https://youtu.be/5JZC82O-0Nc) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 05/12/2026 18:23 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "achei um padrão bizarro no mini índice"](https://youtu.be/5JZC82O-0Nc) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 06/12/2026 11:05 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 319.828** arriscando **1% do capital** por operação (+26% ao ano · pior queda −27% · cauda −32%)
@@ -62,7 +62,7 @@ tags: [setup, win]
 - **Versão principal (escolhida só pelo treino): ATR 0,21 / 1,03** — stop 0,206 ATR · alvo 1,029 ATR (5,0× o stop); hoje ≈ 853 pts de stop e 4.266 pts de alvo.
 - **ATR** = quanto o índice costuma andar num dia: a média da distância entre a máxima e a mínima dos últimos 14 pregões (hoje ≈ 4.146 pts). Usar múltiplos do ATR em vez de pontos fixos faz o setup acompanhar o mercado quando ele fica mais calmo ou mais agitado.
 - **Uma operação de cada vez.** Se não bateu stop nem alvo, zera às 18h20.
-- **Testado pela bateria padrão** (a mesma para todos os setups): réplica do vídeo, pontos/% × ATR, vizinhança, peça por peça, custo e comparação com o acaso. Veredito por regras fixas, refeito todo sábado com os dados novos.
+- **Testado pela bateria padrão** (a mesma para todos os setups): réplica do vídeo, pontos/% × ATR, vizinhança, peça por peça, custo e comparação com o acaso. Veredito por regras fixas, refeito toda sexta à noite com os dados novos.
 
 ### As versões testadas
 
@@ -341,7 +341,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 ### O que falta para virar ✅ aprovado
 
-*Conta da bateria de 05/12/2026, refeita todo sábado com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
+*Conta da bateria de 05/12/2026, refeita toda sexta à noite com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
 
 | Exigência | Hoje | Precisa | Situação |
 |---|---|---|---|
@@ -365,7 +365,7 @@ Leitura: fraco no treino e forte no teste é o contrário do setup ajustado dema
 | Resultado ao vivo | −1,02R por operação | acima de zero | ❌ ainda não |
 | Ganha do acaso ao vivo | p 1,000 | p abaixo de 0,04 | ❌ ainda não |
 
-*Operações e resultado são contados todo dia, até a última operação registrada (03/12/2026 10:00); o p é medido na bateria de sábado (a última foi em 05/12/2026). Se a versão principal do setup mudar, a contagem recomeça. Poucas operações não provam nada: por isso o mínimo é alto e o prazo é de meses. O risco é de quem opera.*
+*Operações e resultado são contados todo dia, até a última operação registrada (03/12/2026 10:00); o p é medido na bateria semanal, de sexta à noite (a última foi em 05/12/2026). Se a versão principal do setup mudar, a contagem recomeça. Poucas operações não provam nada: por isso o mínimo é alto e o prazo é de meses. O risco é de quem opera.*
 
 **O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje abaixo de 0,001), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 6 de 12).
 

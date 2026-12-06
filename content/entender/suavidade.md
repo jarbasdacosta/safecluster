@@ -1,6 +1,6 @@
 ---
 title: 4 · Por que a carteira mais lisa rende mais
-date: 2026-12-05
+date: 2026-12-06
 description: "A ideia central do método, em um exemplo"
 tags: [entender]
 ---

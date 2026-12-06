@@ -1,6 +1,6 @@
 ---
 title: 10 · O que pode dar errado
-date: 2026-12-05
+date: 2026-12-06
 description: "Onde este estudo pode estar errado"
 tags: [entender]
 ---

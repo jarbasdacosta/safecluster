@@ -1,6 +1,6 @@
 ---
 title: Reversão com as Duas Médias
-date: 2026-12-05
+date: 2026-12-06
 tags: [setup, win]
 ---
 
@@ -8,7 +8,7 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · sinais das 9h às 12h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "duas médias móveis bizarras no day trade"](https://youtu.be/yRx4xexriLY) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 05/12/2026 18:23 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "duas médias móveis bizarras no day trade"](https://youtu.be/yRx4xexriLY) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 06/12/2026 11:05 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 526.594** arriscando **1% do capital** por operação (+38% ao ano · pior queda −15% · cauda −17%)
@@ -68,7 +68,7 @@ tags: [setup, win]
 - **Acerta pouco de propósito:** 29% das operações dão certo. O que paga a conta é o tamanho do acerto, alvo de 1.500 contra stop de 200 pontos — payoff de 5,9. Quem não suportar sete erros seguidos não consegue operar este setup, mesmo ele sendo lucrativo na medição.
 - **Duas regras do vídeo foram medidas e descartadas:** o limite de 3 operações por dia custou resultado nos dois períodos, e o stop literalmente na estrutura da vela (que é o que o autor descreve em palavras) ficou pior que o stop fixo, porque sobe para 492 pontos em média.
 - **Por que 200 e não 150:** na vizinhança, stop 150 mede ainda melhor (+1,219 no treino). Foi publicado 200 porque stop curto depende mais da suposição de execução no preço exato — preferimos errar para o lado conservador.
-- **Testado pela bateria padrão** (a mesma para todos os setups): réplica do vídeo, pontos/% × ATR, vizinhança, peça por peça, custo e comparação com o acaso. Veredito por regras fixas, refeito todo sábado com os dados novos.
+- **Testado pela bateria padrão** (a mesma para todos os setups): réplica do vídeo, pontos/% × ATR, vizinhança, peça por peça, custo e comparação com o acaso. Veredito por regras fixas, refeito toda sexta à noite com os dados novos.
 
 ### As versões testadas
 

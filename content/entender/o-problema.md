@@ -1,6 +1,6 @@
 ---
 title: 1 · O problema
-date: 2026-12-05
+date: 2026-12-06
 description: "O que incomoda em operar um setup sozinho"
 tags: [entender]
 ---

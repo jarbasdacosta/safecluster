@@ -1,6 +1,6 @@
 ---
 title: Entender o método
-date: 2026-12-05
+date: 2026-12-06
 description: "Do problema à carteira escolhida, uma etapa por vez"
 tags: [entender]
 ---
@@ -52,4 +52,4 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 >
 > Por isso as duas linhas acima são diferentes, e é a segunda que vale para quem vai operar. A [etapa 10](entender/limites) mostra a medição.
 
-*Gerado em 05/12/2026 18:26 a partir dos dados de 05/12/2026.*
+*Gerado em 06/12/2026 11:07 a partir dos dados de 05/12/2026.*

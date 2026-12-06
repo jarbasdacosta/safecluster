@@ -1,6 +1,6 @@
 ---
 title: 2 · Os setups, um por um
-date: 2026-12-05
+date: 2026-12-06
 description: "As regras de cada setup e a ficha completa"
 tags: [entender]
 ---
