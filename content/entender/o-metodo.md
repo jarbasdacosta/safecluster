@@ -1,6 +1,6 @@
 ---
 title: 6 · O método de escolha
-date: 2026-12-06
+date: 2026-12-07
 description: "A regra adotada, as outras testadas, e o que não funcionou"
 tags: [entender]
 ---
@@ -39,15 +39,15 @@ Entre as regras está o **sorteio**: escolher 20 ao acaso. É a régua. Uma regr
 ## O resultado das 11 regras
 | Regra | Quantas vezes o sorteio | Faixa de incerteza | Risco/op | Erro da promessa | Furaram 33% |
 |---|---|---|---|---|---|
-| grupo de cima + mais rende no limite | 1,76× | 1,34 a 2,46 | 0,93% | 1,36× | 9 de 20 |
-| topo por retorno | 1,62× | 1,10 a 2,21 | 0,90% | 1,38× | 10 de 20 |
-| no limite + maior retorno | 1,62× | 1,10 a 2,13 | 0,90% | 1,38× | 10 de 20 |
-| grupo de cima + menor queda | 1,59× | 1,32 a 1,91 | 0,95% | 1,37× | 9 de 20 |
-| peneira 10 setups + grupo de cima + menor queda | 1,59× | 1,28 a 1,90 | 0,95% | 1,37× | 9 de 20 |
-| peneira 11 setups + grupo de cima + menor queda | 1,59× | 1,28 a 1,90 | 0,95% | 1,37× | 9 de 20 |
-| **grupo de cima + menor cauda** | 1,37× | 1,28 a 1,53 | 0,96% | 1,28× | 5 de 20 |
+| grupo de cima + mais rende no limite | 1,76× | 1,34 a 2,41 | 0,93% | 1,36× | 9 de 20 |
+| topo por retorno | 1,62× | 1,10 a 2,16 | 0,90% | 1,38× | 10 de 20 |
+| no limite + maior retorno | 1,62× | 1,10 a 2,11 | 0,90% | 1,38× | 10 de 20 |
+| grupo de cima + menor queda | 1,58× | 1,32 a 1,89 | 0,95% | 1,37× | 9 de 20 |
+| peneira 10 setups + grupo de cima + menor queda | 1,58× | 1,28 a 1,89 | 0,95% | 1,37× | 9 de 20 |
+| peneira 11 setups + grupo de cima + menor queda | 1,58× | 1,28 a 1,89 | 0,95% | 1,37× | 9 de 20 |
+| **grupo de cima + menor cauda** | 1,36× | 1,28 a 1,53 | 0,96% | 1,28× | 5 de 20 |
 | peneira 8 setups + grupo de cima + menor queda | 1,11× | 1,00 a 1,29 | 1,20% | 1,33× | 5 de 20 |
-| *sorteio (a régua)* | 1,00× | 0,81 a 1,32 | 1,08% | 1,32× | 8 de 20 |
+| *sorteio (a régua)* | 1,00× | 0,81 a 1,31 | 1,06% | 1,34× | 8 de 20 |
 | menor cauda | 0,67× | 0,46 a 0,89 | 1,75% | 1,11× | 6 de 20 |
 | menor queda | 0,64× | 0,45 a 0,76 | 1,72% | 1,34× | 8 de 20 |
 
@@ -67,14 +67,14 @@ O motivo é desconfortável: **carteira que quase não cai é carteira que quase
 > Dos critérios isolados, 2 de 3 ficam abaixo do sorteio nesta rodada. **O que funciona é o meio**: delimitar as boas pelo retorno e, dentro delas, preferir a mais lisa.
 
 ## Quanto dessa conclusão é sólido
-A regra adotada deu **1,37× o sorteio**. Mas a faixa de incerteza desse número vai de **1,28 a 1,53** — e isso precisa ser dito com a mesma ênfase que o resultado.
+A regra adotada deu **1,36× o sorteio**. Mas a faixa de incerteza desse número vai de **1,28 a 1,53** — e isso precisa ser dito com a mesma ênfase que o resultado.
 
 Com 20 escolhas de resultados muito dispersos, não é possível afirmar com firmeza que *esta* regra rende exatamente *tantas* vezes o sorteio.
 
 > [!abstract] Então o que é sólido?
 > **O padrão entre as regras, não o número de nenhuma delas.**
 >
-> 4 regras diferentes que combinam retorno com uma medida de risco caem todas entre 1,37× e 1,76× o sorteio. E 2 das 3 regras que usam um critério só ficam **abaixo** do sorteio.
+> 4 regras diferentes que combinam retorno com uma medida de risco caem todas entre 1,36× e 1,76× o sorteio. E 2 das 3 regras que usam um critério só ficam **abaixo** do sorteio.
 >
 > Vários caminhos independentes chegando no mesmo lugar, e os extremos caindo longe, vale mais que a precisão de uma medida isolada. **O jeito de escolher importa; o tamanho exato da vantagem, não sabemos.**
 
@@ -84,7 +84,7 @@ Entre as 5 regras que empatam em retorno, o desempate foi por **menor erro de ca
 
 A tabela da etapa [2 · Os setups](os-setups#quais-setups-entregam-o-que-prometem) mostra quais setups fazem a promessa de risco falhar. O passo natural seria **tirá-los do universo antes de escolher**. Testamos, com 3 cortes diferentes.
 
-Não funcionou: os cortes discordam entre si — a vencedora seria o corte sorteado. O espalhamento entre os cortes foi de 1,44× no retorno e 1,03× no cumprimento da promessa. Cortes vizinhos dando resultados tão diferentes significa que a 'vencedora' seria o corte sorteado, não a ideia.
+Não funcionou: os cortes discordam entre si — a vencedora seria o corte sorteado. O espalhamento entre os cortes foi de 1,43× no retorno e 1,03× no cumprimento da promessa. Cortes vizinhos dando resultados tão diferentes significa que a 'vencedora' seria o corte sorteado, não a ideia.
 
 > [!example] Por que isso está no site
 > Porque uma tentativa que falhou é informação, e esconder tentativas falhadas é o jeito mais fácil de fazer um método parecer melhor do que é.
@@ -92,7 +92,7 @@ Não funcionou: os cortes discordam entre si — a vencedora seria o corte sorte
 > Se você só visse as regras que funcionaram, não teria como saber quantas foram tentadas — e quanto mais regras se tenta, mais fácil uma delas parecer boa por acaso.
 
 ## O preço do método
-Nesta rodada a regra adotada **cumpriu a promessa de risco melhor que o sorteio**: erro de 1,28× contra 1,32×. Calibradas as duas para 24%, a regra entregou 31% e o sorteio 32%.
+Nesta rodada a regra adotada **cumpriu a promessa de risco melhor que o sorteio**: erro de 1,28× contra 1,34×. Calibradas as duas para 24%, a regra entregou 31% e o sorteio 32%.
 
 Não conte com isso. O efeito que costuma aparecer é o inverso — o que se escolhe por ser extremo tende a voltar para o meio, e o sorteio não escolhe extremo nenhum. Quando a regra fica à frente também no cumprimento, ela está levando as duas coisas, e levar as duas é o tipo de resultado que não se repete.
 

@@ -1,6 +1,6 @@
 ---
 title: 2 · Os setups, um por um
-date: 2026-12-06
+date: 2026-12-07
 description: "As regras de cada setup e a ficha completa"
 tags: [entender]
 ---
@@ -20,15 +20,15 @@ São **16 setups** testados. As regras de cada um vêm prontas de um vídeo ou l
 Cada medida responde a uma pergunta diferente. Nenhuma delas sozinha diz se o setup presta.
 | Medida | A pergunta que ela responde | No Donchian com Médias |
 |---|---|---|
-| **[Operações](glossario#operações)** | Com que frequência a regra dispara | 1.336 em 5,1 anos (262 por ano) |
+| **[Operações](glossario#operações)** | Com que frequência a regra dispara | 1.337 em 5,1 anos (261 por ano) |
 | **[Taxa de acerto](glossario#taxa-de-acerto)** | De cada 100 operações, quantas dão certo | 20% |
-| **[Payoff](glossario#payoff)** | Quando dá certo, ganha quantas vezes o que perde quando dá errado | 5,37× |
+| **[Payoff](glossario#payoff)** | Quando dá certo, ganha quantas vezes o que perde quando dá errado | 5,36× |
 | **[Expectativa](glossario#expectativa)** | Juntando as duas: ganha ou perde, por operação | 0,22 do valor arriscado |
 | **[Fator de lucro](glossario#fator-de-lucro)** | Para cada real perdido, quantos foram ganhos | 1,32× |
 | **[Pior queda](glossario#pior-queda)** | Quanto devolveu do melhor momento | -26% |
-| **[Cauda](glossario#cauda)** | O azar que não aconteceu mas podia | -40% |
+| **[Cauda](glossario#cauda)** | O azar que não aconteceu mas podia | -39% |
 | **[Tempo abaixo do topo](glossario#tempo-abaixo-do-topo)** | Quanto tempo esperando voltar ao melhor momento | 272 dias |
-| **[Meses positivos](glossario#meses-positivos)** | De cada 100 meses, quantos fecham no azul | 65% |
+| **[Meses positivos](glossario#meses-positivos)** | De cada 100 meses, quantos fecham no azul | 67% |
 
 > [!tip] A medida que importa é a expectativa
 > Taxa de acerto sozinha engana nos dois sentidos. Um setup que acerta 20% das vezes pode ser excelente, se nas 20 ele ganha muito e nas 80 perde pouco. Um que acerta 70% pode ser ruinoso, se nas 30 restantes devolve tudo.
@@ -40,23 +40,23 @@ Arriscando **1% do capital por operação**, partindo de R\$ 100.000. Clique no 
 
 | Setup | Ops/ano | Acerto | Payoff | Expect. | Virou | Por ano | Pior queda | Cauda |
 |---|---|---|---|---|---|---|---|---|
-| [Donchian com Médias](../setups/donchian-com-medias) | 262 | 20% | 5,37 | 0,22 | R\$ 1.195.172 | +63% | -26% | -40% |
-| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 348 | 35% | 2,30 | 0,13 | R\$ 823.339 | +51% | -26% | -33% |
-| [GPS de Médias](../setups/gps-de-medias) | 244 | 23% | 4,21 | 0,20 | R\$ 742.625 | +48% | -25% | -43% |
-| [ADX da Manhã](../setups/adx-da-manha) | 357 | 18% | 5,23 | 0,14 | R\$ 696.307 | +46% | -35% | -54% |
+| [Donchian com Médias](../setups/donchian-com-medias) | 261 | 20% | 5,36 | 0,22 | R\$ 1.215.942 | +63% | -26% | -39% |
+| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 348 | 35% | 2,30 | 0,13 | R\$ 815.131 | +51% | -26% | -32% |
+| [GPS de Médias](../setups/gps-de-medias) | 244 | 23% | 4,20 | 0,20 | R\$ 747.953 | +48% | -25% | -39% |
+| [ADX da Manhã](../setups/adx-da-manha) | 356 | 18% | 5,23 | 0,14 | R\$ 689.348 | +46% | -35% | -51% |
 | [IFR de Tendência](../setups/ifr-de-tendencia) | 155 | 32% | 2,94 | 0,26 | R\$ 644.712 | +44% | -12% | -24% |
 | [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 32 | 23% | 8,33 | 1,12 | R\$ 526.594 | +38% | -15% | -17% |
 | [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | 51 | 37% | 3,42 | 0,61 | R\$ 442.363 | +34% | -9% | -15% |
 | [Primeira Vela de 80 Minutos](../setups/primeira-vela-80-min) ⚠️ | 95 | 22% | 5,49 | 0,31 | R\$ 388.683 | +30% | -18% | -23% |
-| [Vai na Onda](../setups/vai-na-onda) | 236 | 35% | 2,15 | 0,11 | R\$ 319.828 | +26% | -27% | -32% |
-| [Explosão da Bollinger](../setups/explosao-da-bollinger) | 239 | 26% | 3,31 | 0,12 | R\$ 308.548 | +25% | -37% | -44% |
-| [MACD na Tendência](../setups/macd-na-tendencia) | 180 | 22% | 4,74 | 0,13 | R\$ 285.218 | +23% | -12% | -21% |
+| [Vai na Onda](../setups/vai-na-onda) | 236 | 35% | 2,15 | 0,11 | R\$ 313.533 | +25% | -27% | -31% |
+| [Explosão da Bollinger](../setups/explosao-da-bollinger) | 239 | 26% | 3,30 | 0,12 | R\$ 310.556 | +25% | -37% | -42% |
+| [MACD na Tendência](../setups/macd-na-tendencia) | 179 | 22% | 4,74 | 0,13 | R\$ 285.218 | +23% | -12% | -22% |
 | [Pullback na Média](../setups/pullback-na-media) | 60 | 38% | 2,38 | 0,28 | R\$ 218.833 | +17% | -12% | -15% |
-| [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | 116 | 36% | 2,21 | 0,14 | R\$ 202.655 | +15% | -23% | -26% |
+| [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | 117 | 35% | 2,21 | 0,13 | R\$ 198.808 | +14% | -23% | -26% |
 | [Bandas de VWAP](../setups/bandas-de-vwap) | 310 | 25% | 3,30 | 0,04 | R\$ 165.289 | +10% | -27% | -29% |
 | [Primeira Vela de Quinta](../setups/primeira-vela-de-quinta) ⚠️ | 22 | 63% | 0,93 | 0,21 | R\$ 125.274 | +5% | -6% | -7% |
 | [Pullback no 50% do dia](../setups/fibo-50-do-dia) | 44 | 42% | 1,87 | 0,08 | R\$ 116.895 | +3% | -4% | -7% |
-| *CDI (sem operar nada)* | — | — | — | — | R\$ 183.335 | +13% | — | — |
+| *CDI (sem operar nada)* | — | — | — | — | R\$ 183.428 | +13% | — | — |
 | *Ibovespa comprado e parado (BOVA11)* | — | — | — | — | R\$ 197.252 | +14% | -21% | — |
 
 As duas últimas linhas são as referências: o dinheiro parado na renda fixa e o dinheiro comprado no índice sem operar. Um setup que não bate a primeira não vale o trabalho.
@@ -95,7 +95,7 @@ Esta tabela não é sobre quanto cada setup rende. É sobre **se a promessa de r
 O extremo de cima é claro: as combinações que incluem `tendencia-forte-do-dia` caem 5 pontos a mais do que as que não o incluem.
 
 > [!example] E o que fizemos com essa informação: nada
-> **Tentamos usar essa tabela e não funcionou.** Tirar os piores do universo foi testado com 3 cortes diferentes e os cortes discordaram entre si — 1,44× de espalhamento no retorno e 1,03× no erro de risco.
+> **Tentamos usar essa tabela e não funcionou.** Tirar os piores do universo foi testado com 3 cortes diferentes e os cortes discordaram entre si — 1,43× de espalhamento no retorno e 1,03× no erro de risco.
 >
 > Uma família cujos membros discordam não é uma regra, é um ajuste ao período. Então ela sai da disputa inteira. A medida é real; transformá-la em filtro, nesta rodada, não deu certo.
 >

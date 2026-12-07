@@ -1,12 +1,12 @@
 ---
 title: "Auditoria dos dados"
-date: 2026-12-05
+date: 2026-12-07
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ⚠ 16 ponto(s) de atenção
+# ⚠ 18 ponto(s) de atenção
 
-*Medido em 05/12/2026 às 18:14 · último pregão no acervo: 04/12/2026*
+*Medido em 07/12/2026 às 18:47 · último pregão no acervo: 07/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -20,10 +20,10 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 563 | 563 | 09:03 | 18:31 | 1 min | sim |
-| WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | sim |
-| DI1SN | 530 | 534 | 09:04 ⚠ | 17:59 | 3 min | sim |
-| IBOV | 494 | 493 | 10:00 | 18:18 | 1 min | sim |
+| WINSN | 563 | 563 | 09:03 | 18:31 | 1 min | **não** ⚠ |
+| WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | **não** ⚠ |
+| DI1SN | 514 ⚠ | 532 | 09:01 ⚠ | 17:59 | 4 min ⚠ | **não** ⚠ |
+| IBOV | 493 | 493 | 10:01 | 18:18 | 1 min | **não** ⚠ |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
@@ -33,6 +33,8 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 ### O que não está certo
 
+- DI1SN: 514 candles em 2026.12.07, mediana dos últimos 10 pregões é 532 — faltam 18
+- DI1SN: vão de 4 min dentro do pregão de 2026.12.07 (14:20 -> 14:24)
 - B3SA3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.04) — conferir QUAL DOS DOIS lados esta errado antes de mexer
 - BBAS3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.04) — conferir QUAL DOS DOIS lados esta errado antes de mexer
 - BBDC4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.04) — conferir QUAL DOS DOIS lados esta errado antes de mexer
@@ -74,7 +76,7 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | ENEV3 | B3 | 34 | 6 | 0 | 2026.12.04: **DIVERGE** — fechamento -0.04 |
 | EQTL3 | B3 | 34 | 4 | 30 | 2026.12.04: **DIVERGE** — fechamento -0.03 |
 | GGBR4 | B3 | 34 | 6 | 12 | 2026.12.04: **DIVERGE** — fechamento -0.01 |
-| IBOV | MT5 · IBOV | 130 | 3 | 0 | 2026.12.04: bate |
+| IBOV | MT5 · IBOV | 130 | 2 | 0 | 2026.12.04: bate |
 | ITSA4 | B3 | 34 | 7 | 24 | 2026.12.04: **DIVERGE** — fechamento +0.03 |
 | ITUB4 | B3 | 34 | 3 | 28 | 2026.12.04: **DIVERGE** — fechamento +0.04 |
 | PETR3 | B3 | 34 | 5 | 0 | 2026.12.04: **DIVERGE** — fechamento -0.09 |
@@ -122,13 +124,13 @@ Medido em **04/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 05/12/2026 às 18:14.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 07/12/2026 às 18:47.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
 ## Conta real × sinal
 
-Pregão de 04/12/2026 · **0** sinal(is) da regra · **0** posição(ões) na conta.
+Pregão de 07/12/2026 · **0** sinal(is) da regra · **0** posição(ões) na conta.
 
 **Tudo que a regra mandou foi feito, e o robô não operou nada além disso.**
 
@@ -164,6 +166,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 05/12/2026 18:14 | 2026.12.04 | 16 | 0 |
 | 05/12/2026 09:51 | 2026.12.04 | 0 | 230 |
 | 04/12/2026 18:48 | 2026.12.04 | 0 | 0 |
 | 03/12/2026 20:20 | 2026.12.03 | 0 | 0 |
@@ -183,7 +186,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 29/11/2026 17:13 | 2026.11.27 | 0 | 4 |
 | 29/11/2026 16:31 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 16:27 | 2026.11.27 | 0 | 0 |
-| 29/11/2026 16:25 | 2026.11.27 | 0 | 0 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
