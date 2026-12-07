@@ -6,6 +6,8 @@ description: "A contagem de negócios do WIN no MT5 vale cerca de um terço do o
 
 # 30% dos negócios
 
+> **Corrigido — conferido em 07/12/2026 às 14h28.** O monitor ao vivo e o resumo da noite passaram a decidir por **contratos**, o mesmo campo que o backtest usa. As quatro últimas rodadas registram “contratos (real_volume)”, e o candle das 14h00 de 07/12 traz 343.637 contratos. A contagem de negócios do MT5 continua valendo cerca de um terço do oficial, como esta página mede abaixo, mas nem o backtest nem o sinal ao vivo decidem mais por ela.
+
 *É o que o campo de volume que os setups leem entrega desde 23/10/2026. Medido em 01/12/2026 às 10h08 · 31 pregões, de 15/10 a 30/11/2026 · fonte: boletim `ConsolidatedTradesDerivatives` da B3, do acervo próprio.*
 
 > [!warning] Correção de 01/12/2026 às 10h45 — o elo que esta página afirmava estava errado
