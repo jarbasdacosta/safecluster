@@ -1,6 +1,6 @@
 ---
 title: 2 · Os setups, um por um
-date: 2026-12-07
+date: 2026-12-08
 description: "As regras de cada setup e a ficha completa"
 tags: [entender]
 ---
@@ -41,22 +41,22 @@ Arriscando **1% do capital por operação**, partindo de R\$ 100.000. Clique no 
 | Setup | Ops/ano | Acerto | Payoff | Expect. | Virou | Por ano | Pior queda | Cauda |
 |---|---|---|---|---|---|---|---|---|
 | [Donchian com Médias](../setups/donchian-com-medias) | 261 | 20% | 5,36 | 0,22 | R\$ 1.215.942 | +63% | -26% | -39% |
-| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 348 | 35% | 2,30 | 0,13 | R\$ 815.131 | +51% | -26% | -32% |
+| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 348 | 34% | 2,30 | 0,13 | R\$ 791.093 | +50% | -26% | -35% |
 | [GPS de Médias](../setups/gps-de-medias) | 244 | 23% | 4,20 | 0,20 | R\$ 747.953 | +48% | -25% | -39% |
-| [ADX da Manhã](../setups/adx-da-manha) | 356 | 18% | 5,23 | 0,14 | R\$ 689.348 | +46% | -35% | -51% |
-| [IFR de Tendência](../setups/ifr-de-tendencia) | 155 | 32% | 2,94 | 0,26 | R\$ 644.712 | +44% | -12% | -24% |
+| [ADX da Manhã](../setups/adx-da-manha) | 357 | 18% | 5,23 | 0,14 | R\$ 662.294 | +45% | -35% | -54% |
+| [IFR de Tendência](../setups/ifr-de-tendencia) | 155 | 32% | 2,94 | 0,26 | R\$ 638.282 | +44% | -12% | -25% |
 | [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 32 | 23% | 8,33 | 1,12 | R\$ 526.594 | +38% | -15% | -17% |
 | [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | 51 | 37% | 3,42 | 0,61 | R\$ 442.363 | +34% | -9% | -15% |
 | [Primeira Vela de 80 Minutos](../setups/primeira-vela-80-min) ⚠️ | 95 | 22% | 5,49 | 0,31 | R\$ 388.683 | +30% | -18% | -23% |
-| [Vai na Onda](../setups/vai-na-onda) | 236 | 35% | 2,15 | 0,11 | R\$ 313.533 | +25% | -27% | -31% |
+| [Vai na Onda](../setups/vai-na-onda) | 235 | 35% | 2,15 | 0,11 | R\$ 313.533 | +25% | -27% | -30% |
 | [Explosão da Bollinger](../setups/explosao-da-bollinger) | 239 | 26% | 3,30 | 0,12 | R\$ 310.556 | +25% | -37% | -42% |
-| [MACD na Tendência](../setups/macd-na-tendencia) | 179 | 22% | 4,74 | 0,13 | R\$ 285.218 | +23% | -12% | -22% |
+| [MACD na Tendência](../setups/macd-na-tendencia) | 180 | 22% | 4,74 | 0,13 | R\$ 285.170 | +23% | -12% | -24% |
 | [Pullback na Média](../setups/pullback-na-media) | 60 | 38% | 2,38 | 0,28 | R\$ 218.833 | +17% | -12% | -15% |
-| [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | 117 | 35% | 2,21 | 0,13 | R\$ 198.808 | +14% | -23% | -26% |
-| [Bandas de VWAP](../setups/bandas-de-vwap) | 310 | 25% | 3,30 | 0,04 | R\$ 165.289 | +10% | -27% | -29% |
+| [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | 116 | 35% | 2,21 | 0,13 | R\$ 198.808 | +14% | -23% | -27% |
+| [Bandas de VWAP](../setups/bandas-de-vwap) | 309 | 25% | 3,30 | 0,04 | R\$ 165.289 | +10% | -27% | -28% |
 | [Primeira Vela de Quinta](../setups/primeira-vela-de-quinta) ⚠️ | 22 | 63% | 0,93 | 0,21 | R\$ 125.274 | +5% | -6% | -7% |
-| [Pullback no 50% do dia](../setups/fibo-50-do-dia) | 44 | 42% | 1,87 | 0,08 | R\$ 116.895 | +3% | -4% | -7% |
-| *CDI (sem operar nada)* | — | — | — | — | R\$ 183.428 | +13% | — | — |
+| [Pullback no 50% do dia](../setups/fibo-50-do-dia) | 45 | 42% | 1,87 | 0,07 | R\$ 116.533 | +3% | -4% | -7% |
+| *CDI (sem operar nada)* | — | — | — | — | R\$ 183.521 | +13% | — | — |
 | *Ibovespa comprado e parado (BOVA11)* | — | — | — | — | R\$ 197.252 | +14% | -21% | — |
 
 As duas últimas linhas são as referências: o dinheiro parado na renda fixa e o dinheiro comprado no índice sem operar. Um setup que não bate a primeira não vale o trabalho.

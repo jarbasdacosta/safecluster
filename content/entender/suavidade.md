@@ -1,6 +1,6 @@
 ---
 title: 4 · Por que a carteira mais lisa rende mais
-date: 2026-12-07
+date: 2026-12-08
 description: "A ideia central do método, em um exemplo"
 tags: [entender]
 ---
@@ -17,10 +17,10 @@ Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma a
 
 | Carteira | Risco por operação para cair 24% | Virou (com teto) | Por ano (sem teto) |
 |---|---|---|---|
-| extremos + ifr + pullback + reversao + rompimento | **1,14%** | R\$ 26.632.337 | +328% |
-| fibo + pullback + reversao + tendencia | **0,89%** | R\$ 6.932.400 | +133% |
+| extremos + ifr + pullback + reversao + rompimento | **1,14%** | R\$ 26.481.157 | +327% |
+| fibo + pullback + reversao + tendencia | **0,89%** | R\$ 6.724.284 | +131% |
 
-Mesma dor exata — as duas caem 24% — e a primeira termina com **3,8 vezes mais dinheiro**.
+Mesma dor exata — as duas caem 24% — e a primeira termina com **3,9 vezes mais dinheiro**.
 
 A explicação está na coluna do meio: a primeira **suporta 1,3 vezes mais risco por operação** antes de chegar na mesma queda. Ela é mais lisa, e ser mais lisa é uma licença para apostar mais alto.
 
@@ -38,12 +38,12 @@ As seis melhores quando se compara a 1% fixo, e onde elas ficam quando todas sã
 
 | A 1% fixo | Carteira | Virou a 1% | Posição no ranking | Virou a 24% (com teto) |
 |---|---|---|---|---|
-| 1º | extremos + fibo + ifr + pullback + reversao + rompimento | R\$ 24.930.594 | 2º | R\$ 26.137.563 |
-| 2º | extremos + ifr + pullback + reversao + rompimento | R\$ 23.777.415 | 1º | R\$ 26.632.337 |
-| 3º | extremos + fibo + ifr + macd + pullback + reversao | R\$ 22.293.021 | 5º | R\$ 20.509.295 |
-| 4º | fibo + ifr + pullback + reversao + rompimento | R\$ 19.765.256 | 10º | R\$ 14.924.781 |
-| 5º | extremos + fibo + ifr + reversao + rompimento | R\$ 18.469.040 | 7º | R\$ 17.764.253 |
-| 6º | extremos + fibo + macd + pullback + reversao + rompimento | R\$ 18.374.194 | 4º | R\$ 19.134.375 |
+| 1º | extremos + fibo + ifr + pullback + reversao + rompimento | R\$ 24.684.854 | 2º | R\$ 25.881.392 |
+| 2º | extremos + ifr + pullback + reversao + rompimento | R\$ 23.626.235 | 1º | R\$ 26.481.157 |
+| 3º | extremos + fibo + ifr + macd + pullback + reversao | R\$ 22.049.614 | 5º | R\$ 20.277.871 |
+| 4º | fibo + ifr + pullback + reversao + rompimento | R\$ 19.539.280 | 10º | R\$ 14.729.882 |
+| 5º | extremos + fibo + macd + pullback + reversao + rompimento | R\$ 18.298.927 | 4º | R\$ 19.053.903 |
+| 6º | extremos + fibo + ifr + reversao + rompimento | R\$ 18.248.005 | 7º | R\$ 17.547.244 |
 
 6 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
 

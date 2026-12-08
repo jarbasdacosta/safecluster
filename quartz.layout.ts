@@ -6,7 +6,7 @@ import * as Component from "./quartz/components"
 const explorerDateSort = Component.Explorer({
   sortFn: (a, b) => {
     // SETUPS-ORDEM-INICIO (gerado por gerar_setups.py — não edite à mão)
-    const ordemSetups = ["carteira", "operacoes", "robos", "lote-inteiro", "testados", "ifr-de-tendencia", "rompimento-da-bollinger", "donchian-com-medias", "adx-da-manha", "primeira-vela-80-min", "macd-na-tendencia", "reversao-duas-medias", "tendencia-forte-do-dia", "gps-de-medias", "pullback-na-media", "explosao-da-bollinger", "vai-na-onda", "extremos-da-semana-virada", "bandas-de-vwap", "primeira-vela-de-quinta", "fibo-50-do-dia"]
+    const ordemSetups = ["carteira", "operacoes", "robos", "lote-inteiro", "testados", "ifr-de-tendencia", "rompimento-da-bollinger", "donchian-com-medias", "adx-da-manha", "primeira-vela-80-min", "macd-na-tendencia", "reversao-duas-medias", "gps-de-medias", "tendencia-forte-do-dia", "pullback-na-media", "explosao-da-bollinger", "vai-na-onda", "extremos-da-semana-virada", "bandas-de-vwap", "primeira-vela-de-quinta", "fibo-50-do-dia"]
     const sa = ordemSetups.indexOf(a.slugSegment), sb = ordemSetups.indexOf(b.slugSegment)
     if (sa !== -1 || sb !== -1) return (sa === -1 ? 999 : sa) - (sb === -1 ? 999 : sb)
     // SETUPS-ORDEM-FIM
