@@ -1,6 +1,6 @@
 ---
 title: Glossário
-date: 2026-12-08
+date: 2026-12-09
 description: "Todos os termos usados no site, em português claro"
 tags: [entender]
 ---

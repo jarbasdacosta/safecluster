@@ -1,6 +1,6 @@
 ---
 title: Setups testados
-date: 2026-12-08
+date: 2026-12-09
 tags: [setup]
 ---
 
@@ -76,5 +76,6 @@ tags: [setup]
 | **Candles (inside, outside, compasso) no nível 100% e no ZigZag** | ❌ reprovado | perdeu para o acaso |
 | **Virada da manhã com 71 médias móveis** | ❌ reprovado | nenhuma média se sustentou no teste |
 | **Scalp de 30, 50 e 120 pts do Tendência Forte do Dia** | ❌ reprovado | só funciona sem custo |
+| **Canal de −3σ de 10 anos em ações + filtro de dívida (ações, gráfico diário)** | ❌ reprovado | estudo de 09/12/2026, 2015 a 08/12/2026, filtro de dívida decidido na data: as aprovadas empataram com a taxa de base (+21,7% contra +21,5% por ano de posição) e, sem stop, a pior perda foi −67% (AZZA3) contra −62% nas reprovadas — o filtro não cortou a cauda |
 
 *Leitura educacional baseada em backtest. Não é recomendação de investimento.*
