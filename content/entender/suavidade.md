@@ -1,6 +1,6 @@
 ---
 title: 4 · Por que a carteira mais lisa rende mais
-date: 2026-12-09
+date: 2026-12-10
 description: "A ideia central do método, em um exemplo"
 tags: [entender]
 ---
@@ -17,10 +17,10 @@ Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma a
 
 | Carteira | Risco por operação para cair 24% | Virou (com teto) | Por ano (sem teto) |
 |---|---|---|---|
-| extremos + ifr + pullback + reversao + rompimento | **1,14%** | R\$ 26.242.434 | +325% |
-| fibo + pullback + reversao + tendencia | **0,89%** | R\$ 6.654.849 | +131% |
+| extremos + ifr + pullback + reversao + rompimento | **1,14%** | R\$ 26.242.434 | +324% |
+| fibo + pullback + reversao + tendencia | **0,89%** | R\$ 6.586.277 | +130% |
 
-Mesma dor exata — as duas caem 24% — e a primeira termina com **3,9 vezes mais dinheiro**.
+Mesma dor exata — as duas caem 24% — e a primeira termina com **4,0 vezes mais dinheiro**.
 
 A explicação está na coluna do meio: a primeira **suporta 1,3 vezes mais risco por operação** antes de chegar na mesma queda. Ela é mais lisa, e ser mais lisa é uma licença para apostar mais alto.
 

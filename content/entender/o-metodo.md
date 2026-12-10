@@ -1,6 +1,6 @@
 ---
 title: 6 · O método de escolha
-date: 2026-12-09
+date: 2026-12-10
 description: "A regra adotada, as outras testadas, e o que não funcionou"
 tags: [entender]
 ---
@@ -39,8 +39,8 @@ Entre as regras está o **sorteio**: escolher 20 ao acaso. É a régua. Uma regr
 ## O resultado das 11 regras
 | Regra | Quantas vezes o sorteio | Faixa de incerteza | Risco/op | Erro da promessa | Furaram 33% |
 |---|---|---|---|---|---|
-| grupo de cima + mais rende no limite | 1,74× | 1,34 a 2,41 | 0,93% | 1,36× | 9 de 20 |
-| topo por retorno | 1,61× | 1,10 a 2,14 | 0,90% | 1,38× | 10 de 20 |
+| grupo de cima + mais rende no limite | 1,74× | 1,34 a 2,40 | 0,93% | 1,36× | 9 de 20 |
+| topo por retorno | 1,61× | 1,10 a 2,13 | 0,90% | 1,38× | 10 de 20 |
 | no limite + maior retorno | 1,61× | 1,10 a 2,10 | 0,90% | 1,38× | 10 de 20 |
 | grupo de cima + menor queda | 1,57× | 1,33 a 1,90 | 0,95% | 1,37× | 9 de 20 |
 | peneira 10 setups + grupo de cima + menor queda | 1,57× | 1,29 a 1,89 | 0,95% | 1,37× | 9 de 20 |
