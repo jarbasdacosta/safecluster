@@ -1,6 +1,6 @@
 ---
 title: Entender o método
-date: 2026-12-10
+date: 2026-12-11
 description: "Do problema à carteira escolhida, uma etapa por vez"
 tags: [entender]
 ---
@@ -39,17 +39,17 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 ## O que está em jogo
 |  |  |
 |---|---|
-| Período estudado | 26/10/2021 a 10/12/2026 (5,1 anos, 1.272 dias de bolsa) |
+| Período estudado | 26/10/2021 a 11/12/2026 (5,1 anos, 1.273 dias de bolsa) |
 | Setups testados | 16 — 14 entram nas combinações |
 | Combinações avaliadas | 15.913 (de 1 a 10 setups cada) — 150 cabem no limite de perda (nesta rodada só pelo corte da queda: a cauda ficou de fora) |
 | Capital de partida | R\$ 100.000 |
 | Custo por operação | 15 pontos, já descontados de todo resultado |
 | Alvo de calibração da queda | 24% do patrimônio (33% no extremo) |
-| Queda esperada operando à frente | **30%** — o alvo vezes a degradação medida (1,24×) |
+| Queda esperada operando à frente | **30%** — o alvo vezes a degradação medida (1,25×) |
 
 > [!warning] O alvo de queda não é uma promessa
 > 24% é o número para o qual o risco de cada carteira é calibrado **usando o passado**. Quando esse mesmo procedimento é testado de verdade — calibrar só com os dados antigos e aplicar adiante — a queda que vem é maior.
 >
 > Por isso as duas linhas acima são diferentes, e é a segunda que vale para quem vai operar. A [etapa 10](entender/limites) mostra a medição.
 
-*Gerado em 10/12/2026 18:47 a partir dos dados de 10/12/2026.*
+*Gerado em 11/12/2026 18:46 a partir dos dados de 11/12/2026.*

@@ -1,6 +1,6 @@
 ---
 title: 4 · Por que a carteira mais lisa rende mais
-date: 2026-12-10
+date: 2026-12-11
 description: "A ideia central do método, em um exemplo"
 tags: [entender]
 ---
@@ -17,7 +17,7 @@ Duas carteiras das nossas 20. Vamos ajustar o risco por operação de cada uma a
 
 | Carteira | Risco por operação para cair 24% | Virou (com teto) | Por ano (sem teto) |
 |---|---|---|---|
-| extremos + ifr + pullback + reversao + rompimento | **1,14%** | R\$ 26.242.434 | +324% |
+| extremos + ifr + pullback + reversao + rompimento | **1,14%** | R\$ 26.082.296 | +323% |
 | fibo + pullback + reversao + tendencia | **0,89%** | R\$ 6.586.277 | +130% |
 
 Mesma dor exata — as duas caem 24% — e a primeira termina com **4,0 vezes mais dinheiro**.
@@ -38,12 +38,12 @@ As seis melhores quando se compara a 1% fixo, e onde elas ficam quando todas sã
 
 | A 1% fixo | Carteira | Virou a 1% | Posição no ranking | Virou a 24% (com teto) |
 |---|---|---|---|---|
-| 1º | extremos + fibo + ifr + pullback + reversao + rompimento | R\$ 24.446.131 | 2º | R\$ 25.642.669 |
-| 2º | extremos + ifr + pullback + reversao + rompimento | R\$ 23.387.512 | 1º | R\$ 26.242.434 |
+| 1º | extremos + fibo + ifr + pullback + reversao + rompimento | R\$ 24.285.992 | 2º | R\$ 25.482.531 |
+| 2º | extremos + ifr + pullback + reversao + rompimento | R\$ 23.227.374 | 1º | R\$ 26.082.296 |
 | 3º | extremos + fibo + ifr + macd + pullback + reversao | R\$ 21.972.214 | 5º | R\$ 20.200.471 |
-| 4º | fibo + ifr + pullback + reversao + rompimento | R\$ 19.300.557 | 10º | R\$ 14.512.035 |
-| 5º | extremos + fibo + macd + pullback + reversao + rompimento | R\$ 18.060.205 | 3º | R\$ 18.815.180 |
-| 6º | extremos + fibo + ifr + reversao + rompimento | R\$ 18.009.282 | 7º | R\$ 17.308.521 |
+| 4º | fibo + ifr + pullback + reversao + rompimento | R\$ 19.140.419 | 10º | R\$ 14.372.882 |
+| 5º | extremos + fibo + macd + pullback + reversao + rompimento | R\$ 17.900.066 | 3º | R\$ 18.655.042 |
+| 6º | extremos + fibo + ifr + reversao + rompimento | R\$ 17.849.143 | 7º | R\$ 17.148.383 |
 
 6 das 6 mudam de posição. A ordem a 1% fixo **não é a ordem que importa** para quem tem um limite de perda em mente.
 

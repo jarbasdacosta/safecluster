@@ -1,12 +1,12 @@
 ---
 title: "Auditoria dos dados"
-date: 2026-12-10
+date: 2026-12-11
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
 # ⚠ 2 ponto(s) de atenção
 
-*Medido em 10/12/2026 às 18:47 · último pregão no acervo: 10/12/2026*
+*Medido em 11/12/2026 às 18:47 · último pregão no acervo: 11/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -22,8 +22,8 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 |---|---:|---:|---|---|---:|---|
 | WINSN | 564 | 563 | 09:02 | 18:31 | 1 min | **não** ⚠ |
 | WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | **não** ⚠ |
-| DI1SN | 514 ⚠ | 531 | 09:00 | 17:59 | 4 min ⚠ | **não** ⚠ |
-| IBOV | 498 | 493 | 10:00 | 18:22 | 1 min | **não** ⚠ |
+| DI1SN | 459 ⚠ | 530 | 09:00 | 17:59 | 6 min ⚠ | **não** ⚠ |
+| IBOV | 496 | 494 | 10:01 | 18:21 | 1 min | **não** ⚠ |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
@@ -33,8 +33,8 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 ### O que não está certo
 
-- DI1SN: 514 candles em 2026.12.10, mediana dos últimos 10 pregões é 531 — faltam 17
-- DI1SN: vão de 4 min dentro do pregão de 2026.12.10 (15:46 -> 15:50)
+- DI1SN: 459 candles em 2026.12.11, mediana dos últimos 10 pregões é 530 — faltam 70
+- DI1SN: vão de 6 min dentro do pregão de 2026.12.11 (15:19 -> 15:25)
 
 ## O feed concorda com a barra diária?
 
@@ -48,33 +48,34 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 
 | Ativo | Referência | Pregões comparáveis | Divergentes | Ajustados | Último pregão |
 |---|---|---:|---:|---:|---|
-| ABEV3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| AXIA3 | B3 | 38 | 1 | 0 | 2026.12.09: bate |
-| B3SA3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| BBAS3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| BBDC4 | B3 | 37 | 3 | 28 | 2026.12.09: bate |
-| BPAC11 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| CPLE3 | B3 | 37 | 0 | 30 | 2026.12.09: bate |
-| EMBJ3 | B3 | 38 | 1 | 0 | 2026.12.09: bate |
-| ENEV3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| EQTL3 | B3 | 37 | 0 | 33 | 2026.12.09: bate |
-| GGBR4 | B3 | 37 | 0 | 17 | 2026.12.09: bate |
-| IBOV | MT5 · IBOV | 133 | 7 | 0 | 2026.12.09: bate |
-| ITSA4 | B3 | 37 | 6 | 24 | 2026.12.09: bate |
-| ITUB4 | B3 | 37 | 2 | 28 | 2026.12.09: bate |
-| PETR3 | B3 | 37 | 0 | 35 | 2026.12.09: bate |
-| PETR4 | B3 | 37 | 0 | 35 | 2026.12.09: bate |
-| PRIO3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| RDOR3 | B3 | 38 | 1 | 0 | 2026.12.09: bate |
-| RENT3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| SBSP3 | B3 | 37 | 2 | 16 | 2026.12.09: bate |
-| SUZB3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| UGPA3 | B3 | 37 | 0 | 25 | 2026.12.09: bate |
-| VALE3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| VBBR3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| VIVT3 | B3 | 37 | 0 | 1 | 2026.12.09: bate |
-| WEGE3 | B3 | 37 | 1 | 0 | 2026.12.09: bate |
-| WIN$N | MT5 · WINSN | 102 | 1 | 0 | 2026.12.09: bate |
+| ABEV3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| AXIA3 | B3 | 39 | 1 | 0 | 2026.12.10: bate |
+| B3SA3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| BBAS3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| BBDC4 | B3 | 38 | 3 | 28 | 2026.12.10: bate |
+| BPAC11 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| CPLE3 | B3 | 38 | 0 | 30 | 2026.12.10: bate |
+| CSMG3 | B3 | 35 | 0 | 0 | 2026.12.07: bate |
+| EMBJ3 | B3 | 39 | 1 | 0 | 2026.12.10: bate |
+| ENEV3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| EQTL3 | B3 | 38 | 0 | 33 | 2026.12.10: bate |
+| GGBR4 | B3 | 38 | 0 | 17 | 2026.12.10: bate |
+| IBOV | MT5 · IBOV | 134 | 7 | 0 | 2026.12.10: bate |
+| ITSA4 | B3 | 38 | 6 | 24 | 2026.12.10: bate |
+| ITUB4 | B3 | 38 | 2 | 28 | 2026.12.10: bate |
+| PETR3 | B3 | 38 | 0 | 35 | 2026.12.10: bate |
+| PETR4 | B3 | 38 | 0 | 35 | 2026.12.10: bate |
+| PRIO3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| RDOR3 | B3 | 39 | 1 | 0 | 2026.12.10: bate |
+| RENT3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| SBSP3 | B3 | 38 | 2 | 16 | 2026.12.10: bate |
+| SUZB3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| UGPA3 | B3 | 38 | 0 | 25 | 2026.12.10: bate |
+| VALE3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| VBBR3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| VIVT3 | B3 | 38 | 0 | 1 | 2026.12.10: bate |
+| WEGE3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
+| WIN$N | MT5 · WINSN | 103 | 1 | 0 | 2026.12.10: bate |
 
 Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondamento — aconteceu em 04, 05 e 06/11/2026 e em mais nenhum dos 125 pregões comparáveis. No WIN, onde o tick vale 5 pontos, qualquer diferença conta.
 
@@ -84,22 +85,36 @@ O site publica por um workflow do GitHub que tenta o deploy até três vezes, po
 
 | Site | Rodadas olhadas | Janela | Precisaram de retry |
 |---|---:|---|---:|
-| pendulodemercado | 10 | 09/12 17:30 a 09/12 18:47 | **0** |
-| safecluster | 10 | 03/12 17:41 a 09/12 18:47 | **0** |
+| pendulodemercado | 10 | 10/12 16:46 a 10/12 18:48 | **2** |
+| safecluster | 10 | 03/12 20:20 a 10/12 18:48 | **0** |
 
-Medido em **09/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
+Medido em **10/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 10/12/2026 às 18:47.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 11/12/2026 às 18:47.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
 ## Conta real × sinal
 
-Pregão de 10/12/2026 · **0** sinal(is) da regra · **0** posição(ões) na conta.
+Pregão de 11/12/2026 · **1** sinal(is) da regra · **1** posição(ões) na conta.
 
-**Tudo que a regra mandou foi feito, e o robô não operou nada além disso.**
+### Sinal sem negócio — a regra mandou e a conta não operou
+
+Perda silenciosa: não aparece em nenhum outro lugar do site.
+
+| Horário | Setup | Lado | Resultado que a regra previa |
+|---|---|---|---:|
+| 14:30 | Rompimento da Bollinger | venda | -371,85 pts |
+
+### Operações fora do robô
+
+Não é alarme: são posições que nunca passaram pela carteira de setups — mão própria ou outro robô na mesma conta. Ficam aqui para o resultado do dia fechar com o extrato da corretora.
+
+| Entrada | De quem | Contratos | Pontos | Saída | Resultado |
+|---|---|---:|---:|---|---:|
+| 14:30 | fora do robô | 1 | -355 | stop | R$ -71,00 |
 
 ## Incidentes registrados
 
@@ -133,6 +148,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 10/12/2026 18:47 | 2026.12.10 | 2 | 0 |
 | 09/12/2026 18:47 | 2026.12.09 | 3 | 0 |
 | 08/12/2026 18:47 | 2026.12.08 | 2 | 0 |
 | 07/12/2026 18:47 | 2026.12.07 | 18 | 0 |
@@ -152,7 +168,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 29/11/2026 20:31 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 17:46 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 17:22 | 2026.11.27 | 0 | 0 |
-| 29/11/2026 17:18 | 2026.11.27 | 0 | 0 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
