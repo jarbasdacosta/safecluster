@@ -6,7 +6,7 @@ description: "A série do pregão chegou inteira? O que já foi publicado contin
 
 # ✅ Dados íntegros
 
-*Medido em 12/12/2026 às 14:52 · último pregão no acervo: 11/12/2026*
+*Medido em 12/12/2026 às 20:39 · último pregão no acervo: 11/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -94,7 +94,7 @@ Medido em **11/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 12/12/2026 às 14:52.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 12/12/2026 às 20:39.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
@@ -146,10 +146,15 @@ Os 15 mais recentes. A lista completa está em [incidentes.csv](auditoria/incide
 
 Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi aceito pelo Telegram.
 
+## Algum reserva segurou a página?
+
+Nenhum fallback acionado hoje nem ontem nos geradores do site: toda leitura das rodadas de produção usou a fonte principal.
+
 ## Histórico das medições
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 12/12/2026 14:52 | 2026.12.11 | 0 | 0 |
 | 12/12/2026 14:30 | 2026.12.11 | 1 | 0 |
 | 12/12/2026 14:04 | 2026.12.11 | 16 | 0 |
 | 11/12/2026 21:36 | 2026.12.11 | 2 | 0 |
@@ -169,7 +174,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 01/12/2026 20:25 | 2026.12.01 | 6 | 1 |
 | 30/11/2026 20:25 | 2026.11.30 | 2 | 3 |
 | 30/11/2026 16:57 | 2026.11.27 | 0 | 0 |
-| 30/11/2026 10:43 | 2026.11.27 | 0 | 0 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
