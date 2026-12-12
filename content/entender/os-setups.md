@@ -83,14 +83,14 @@ Esta tabela não é sobre quanto cada setup rende. É sobre **se a promessa de r
 | Setup | Queda com ele | Sem ele | Diferença |  |
 |---|---|---|---|---|
 | [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | -28% | -23% | **-5 pontos** | decepciona |
-| [IFR de Tendência](../setups/ifr-de-tendencia) | -25% | -22% | **-3 pontos** | decepciona |
 | [MACD na Tendência](../setups/macd-na-tendencia) | -25% | -22% | **-3 pontos** | decepciona |
+| [IFR de Tendência](../setups/ifr-de-tendencia) | -25% | -22% | **-3 pontos** | neutro |
 | [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | -25% | -22% | **-3 pontos** | neutro |
-| [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | -24% | -23% | **-1 pontos** | neutro |
-| [Reversão com as Duas Médias](../setups/reversao-duas-medias) | -24% | -23% | **-1 pontos** | neutro |
+| [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | -24% | -24% | **-1 pontos** | neutro |
+| [Reversão com as Duas Médias](../setups/reversao-duas-medias) | -24% | -24% | **-0 pontos** | neutro |
 | [Pullback na Média](../setups/pullback-na-media) | -24% | -24% | **+1 pontos** | neutro |
 | [Pullback no 50% do dia](../setups/fibo-50-do-dia) | -23% | -24% | **+1 pontos** | neutro |
-| [Vai na Onda](../setups/vai-na-onda) | -22% | -24% | **+2 pontos** | neutro |
+| [Vai na Onda](../setups/vai-na-onda) | -22% | -24% | **+3 pontos** | neutro |
 
 O extremo de cima é claro: as combinações que incluem `tendencia-forte-do-dia` caem 5 pontos a mais do que as que não o incluem.
 

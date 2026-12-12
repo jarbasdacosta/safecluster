@@ -6,7 +6,7 @@ description: "A série do pregão chegou inteira? O que já foi publicado contin
 
 # ⚠ 2 ponto(s) de atenção
 
-*Medido em 11/12/2026 às 18:47 · último pregão no acervo: 11/12/2026*
+*Medido em 11/12/2026 às 21:36 · último pregão no acervo: 11/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -55,7 +55,7 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | BBDC4 | B3 | 38 | 3 | 28 | 2026.12.10: bate |
 | BPAC11 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
 | CPLE3 | B3 | 38 | 0 | 30 | 2026.12.10: bate |
-| CSMG3 | B3 | 35 | 0 | 0 | 2026.12.07: bate |
+| CSMG3 | B3 | 38 | 0 | 0 | 2026.12.10: bate |
 | EMBJ3 | B3 | 39 | 1 | 0 | 2026.12.10: bate |
 | ENEV3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
 | EQTL3 | B3 | 38 | 0 | 33 | 2026.12.10: bate |
@@ -85,14 +85,14 @@ O site publica por um workflow do GitHub que tenta o deploy até três vezes, po
 
 | Site | Rodadas olhadas | Janela | Precisaram de retry |
 |---|---:|---|---:|
-| pendulodemercado | 10 | 10/12 16:46 a 10/12 18:48 | **2** |
-| safecluster | 10 | 03/12 20:20 a 10/12 18:48 | **0** |
+| pendulodemercado | 10 | 11/12 17:00 a 11/12 18:47 | **0** |
+| safecluster | 10 | 04/12 18:48 a 11/12 18:47 | **0** |
 
-Medido em **10/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
+Medido em **11/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 11/12/2026 às 18:47.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 11/12/2026 às 21:36.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
@@ -148,6 +148,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 11/12/2026 18:47 | 2026.12.11 | 2 | 0 |
 | 10/12/2026 18:47 | 2026.12.10 | 2 | 0 |
 | 09/12/2026 18:47 | 2026.12.09 | 3 | 0 |
 | 08/12/2026 18:47 | 2026.12.08 | 2 | 0 |
@@ -167,7 +168,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 29/11/2026 20:38 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 20:31 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 17:46 | 2026.11.27 | 0 | 0 |
-| 29/11/2026 17:22 | 2026.11.27 | 0 | 0 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 

@@ -8,7 +8,7 @@ tags: [setup, win]
 
 🟡 promissor · dia escolhido pelo autor · Mini índice (WIN) · gráfico de 80 minutos · só a primeira vela do dia (9h00–10h20)
 
-🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 11/12/2026 18:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "encontrei algo muito estranho no mini índice"](https://youtu.be/UFLCVkzcghU) · testado de forma independente nos nossos dados em 11/12/2026 · página gerada em 11/12/2026 21:33 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 391.890** arriscando **1% do capital** por operação (+31% ao ano · pior queda −18% · cauda −22%)
@@ -44,7 +44,7 @@ tags: [setup, win]
 
 ### Ficha técnica da versão publicada
 
-*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,15 / 1,28**), a mesma que a bateria testou em 05/12/2026. Os valores em pontos usam o ATR de 4.131 pts e o preço de 165.595 do último dado (11/12/2026 18:31) e mudam todo dia.*
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,15 / 1,28**), a mesma que a bateria testou em 11/12/2026. Os valores em pontos usam o ATR de 4.131 pts e o preço de 165.595 do último dado (11/12/2026 18:31) e mudam todo dia.*
 
 | Item | Na versão publicada |
 |---|---|
@@ -307,12 +307,12 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 ## O que os testes mostraram
 
-*Testes de robustez rodados em 05/12/2026.*
+*Testes de robustez rodados em 11/12/2026.*
 
 | Pergunta | Resposta |
 |---|---|
 | **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 465 operações, 35% de acerto e fator de lucro 1,28. O vídeo mostra: stop 300: 677 operações, 21% de acerto, payoff 5,65; stop 600: fator de lucro 1,61, 27% de acerto (2018–2026, só terça a quinta, sem custo). |
-| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,14R por operação no treino (p 0,329) e +0,47R no teste (p 0,001). |
+| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,14R por operação no treino (p 0,329) e +0,47R no teste (p 0,002). |
 | **É sorte de parâmetro?** | 7 de 12 combinações de stop × alvo deram lucro no treino **e** no teste (−0,04 a +0,47R por operação). |
 | **Cada condição importa?** | COMPLETO (versão principal): +0,14 → +0,47R · sem o filtro da sombra: +0,03 → +0,33R · sombra máxima de 150: +0,56 → +0,40R · sombra máxima de 500: +0,07 → +0,36R · todos os dias da semana: +0,09 → +0,22R · sem break even: +0,14 → +0,47R · sem stop móvel: +0,15 → +0,45R · sem break even e sem stop móvel: +0,15 → +0,45R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
@@ -320,14 +320,14 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 ### O que falta para virar ✅ aprovado
 
-*Conta da bateria de 05/12/2026, refeita toda sexta à noite com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
+*Conta da bateria de 11/12/2026, refeita toda sexta à noite com os dados novos. Para subir de nível a regra exige passar com folga, para o veredito não mudar toda semana por oscilação.*
 
 | Exigência | Hoje | Precisa | Situação |
 |---|---|---|---|
 | Resultado no treino (2021–2023) | +0,14R por operação | acima de zero | ✅ cumpre |
 | Ganha do acaso no treino | p 0,329 | p abaixo de 0,08 | ❌ não cumpre |
 | Resultado no teste (2024 em diante) | +0,47R por operação | acima de zero | ✅ cumpre |
-| Ganha do acaso no teste | p abaixo de 0,001 | p abaixo de 0,04 | ✅ cumpre |
+| Ganha do acaso no teste | p 0,002 | p abaixo de 0,04 | ✅ cumpre |
 | Parâmetros vizinhos que ganham | 7 de 12 | pelo menos 8 de 12 | ❌ não cumpre |
 
 *p = chance de entradas ao acaso, nos mesmos horários, renderem igual ou mais que o setup.*
@@ -340,11 +340,11 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 |---|---|---|---|
 | Operações desde 03/12/2026 | 3 | pelo menos 50 | ❌ ainda não |
 | Resultado ao vivo | −0,05R por operação | acima de zero | ❌ ainda não |
-| Ganha do acaso ao vivo | p 1,000 | p abaixo de 0,04 | ❌ ainda não |
+| Ganha do acaso ao vivo | p 0,337 | p abaixo de 0,04 | ❌ ainda não |
 
-*Operações e resultado são contados todo dia, até a última operação registrada (10/12/2026 10:20); o p é medido na bateria semanal, de sexta à noite (a última foi em 05/12/2026). Se a versão principal do setup mudar, a contagem recomeça. Poucas operações não provam nada: por isso o mínimo é alto e o prazo é de meses. O risco é de quem opera.*
+*Operações e resultado são contados todo dia, até a última operação registrada (10/12/2026 10:20); o p é medido na bateria semanal, de sexta à noite (a última foi em 11/12/2026). Se a versão principal do setup mudar, a contagem recomeça. Poucas operações não provam nada: por isso o mínimo é alto e o prazo é de meses. O risco é de quem opera.*
 
-**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje abaixo de 0,001), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 7 de 12).
+**O que o tiraria do site:** chance de sorte no teste acima de 0,12 (hoje 0,002), resultado do teste negativo, ou menos da metade dos vizinhos ganhando (hoje 7 de 12).
 
 ## Riscos e cuidados
 

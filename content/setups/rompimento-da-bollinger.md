@@ -8,7 +8,7 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · velas das 10h15 às 11h00 e das 14h00 às 17h30
 
-🎬 **Vídeo de origem:** [Arthur 777 – "isso apareceu nos meus testes no mini índice"](https://youtu.be/2l5k3OyC7eQ) · testado de forma independente nos nossos dados em 05/12/2026 · página gerada em 11/12/2026 18:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "isso apareceu nos meus testes no mini índice"](https://youtu.be/2l5k3OyC7eQ) · testado de forma independente nos nossos dados em 11/12/2026 · página gerada em 11/12/2026 21:33 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 433.627** arriscando **1% do capital** por operação (+33% ao ano · pior queda −9% · cauda −14%)
@@ -43,7 +43,7 @@ tags: [setup, win]
 
 ### Ficha técnica da versão publicada
 
-*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,09 / 0,52**), a mesma que a bateria testou em 05/12/2026. Os valores em pontos usam o ATR de 4.131 pts e o preço de 165.595 do último dado (11/12/2026 18:31) e mudam todo dia.*
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,09 / 0,52**), a mesma que a bateria testou em 11/12/2026. Os valores em pontos usam o ATR de 4.131 pts e o preço de 165.595 do último dado (11/12/2026 18:31) e mudam todo dia.*
 
 | Item | Na versão publicada |
 |---|---|
@@ -282,16 +282,16 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 ## O que os testes mostraram
 
-*Testes de robustez rodados em 05/12/2026.*
+*Testes de robustez rodados em 11/12/2026.*
 
 | Pergunta | Resposta |
 |---|---|
-| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 261 operações, 37% de acerto e fator de lucro 2,03. O vídeo mostra: 197 operações · 36% de acerto · fator de lucro 4,19 (desde 2022, sem custo). |
-| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,43R por operação no treino (p 0,008) e +0,84R no teste (p 0,000). |
-| **É sorte de parâmetro?** | 16 de 16 combinações de stop × alvo deram lucro no treino **e** no teste (+0,09 a +0,85R por operação). |
-| **Cada condição importa?** | COMPLETO (versão principal): +0,43 → +0,84R · acompanhando o horário de verão dos EUA (janela segue Nova York): +0,37 → +0,63R · sem o padrão de 3 velas (só a última a favor): +0,23 → +0,17R · sem a Bollinger: +0,11 → +0,13R · sem a média de 50: +0,43 → +0,81R · sem a média de 200: +0,29 → +0,72R · sem as duas médias: +0,25 → +0,62R · sem o horário (velas das 9h15 às 17h30): +0,33 → +0,23R · Bollinger desvio 1,5: +0,21 → +0,55R · Bollinger desvio 2,5: +0,29 → +1,61R (treino → teste). |
+| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 263 operações, 37% de acerto e fator de lucro 2,00. O vídeo mostra: 197 operações · 36% de acerto · fator de lucro 4,19 (desde 2022, sem custo). |
+| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,43R por operação no treino (p 0,008) e +0,82R no teste (p 0,000). |
+| **É sorte de parâmetro?** | 16 de 16 combinações de stop × alvo deram lucro no treino **e** no teste (+0,09 a +0,83R por operação). |
+| **Cada condição importa?** | COMPLETO (versão principal): +0,43 → +0,82R · acompanhando o horário de verão dos EUA (janela segue Nova York): +0,37 → +0,62R · sem o padrão de 3 velas (só a última a favor): +0,23 → +0,17R · sem a Bollinger: +0,11 → +0,12R · sem a média de 50: +0,43 → +0,79R · sem a média de 200: +0,29 → +0,70R · sem as duas médias: +0,25 → +0,60R · sem o horário (velas das 9h15 às 17h30): +0,33 → +0,22R · Bollinger desvio 1,5: +0,21 → +0,53R · Bollinger desvio 2,5: +0,29 → +1,55R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
-| **E se o custo for maior?** | 15 pts: +0,43 → +0,84R · 25 pts: +0,37 → +0,78R · 30 pts: +0,34 → +0,75R (treino → teste). |
+| **E se o custo for maior?** | 15 pts: +0,43 → +0,82R · 25 pts: +0,37 → +0,76R · 30 pts: +0,34 → +0,73R (treino → teste). |
 
 ## Riscos e cuidados
 
@@ -299,7 +299,7 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 - **Mês a mês é quase cara ou coroa:** a versão ATR 0,09 / 0,52 + CDI ficou abaixo do CDI em 35% dos meses. O resultado aparece no ano.
 - **Stop curto** (~167 pts): o custo e o escorregão pesam mais — veja "E se o custo for maior?".
 - **Opera pouco** (~4,2 operações por mês): os números têm mais incerteza.
-- **As compras carregam o setup:** compras +0,90R × vendas +0,45R por operação.
+- **As compras carregam o setup:** compras +0,90R × vendas +0,42R por operação.
 - **Acerto de ~37%:** a maioria das operações dá stop; sequências de stops são normais.
 - **Poucos anos de dados** (desde out/2021) e **sem imposto** (day trade paga 20% sobre o lucro).
 
