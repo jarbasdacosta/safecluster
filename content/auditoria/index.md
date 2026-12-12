@@ -4,9 +4,9 @@ date: 2026-12-12
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ⚠ 1 ponto(s) de atenção
+# ✅ Dados íntegros
 
-*Medido em 12/12/2026 às 14:30 · último pregão no acervo: 11/12/2026*
+*Medido em 12/12/2026 às 14:52 · último pregão no acervo: 11/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -30,10 +30,6 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 > - **Primeiro**: a hora do primeiro candle. Mais tarde que o costume significa que o começo do pregão não chegou.
 > - **Maior vão**: o maior intervalo sem candle **dentro** do pregão. O último vão do dia não entra na conta: é o leilão de fechamento, em que não há negócio e por isso não há candle. Medido em 27/11/2026, o WIN tem 7 min entre 18:24 e 18:31, e a barra das 18:31 move 18.822 contratos em 20 negócios — é o fechamento oficial, não uma falha.
 > - **D1 bate com M1**: a barra diária tem de ter a abertura do primeiro minuto, os extremos de todos os minutos e o fechamento do último. Quando não bate, um dos dois está errado.
-
-### O que não está certo
-
-- ITUB4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
 
 ### Poucos negócios (informativo, não é falha do feed)
 
@@ -68,7 +64,7 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | GGBR4 | B3 | 39 | 0 | 17 | 2026.12.11: bate |
 | IBOV | MT5 · IBOV | 135 | 7 | 0 | 2026.12.11: bate |
 | ITSA4 | B3 | 39 | 6 | 24 | 2026.12.11: bate |
-| ITUB4 | B3 | 39 | 3 | 28 | 2026.12.11: **DIVERGE** — fechamento +0.13 |
+| ITUB4 | B3 | 39 | 2 | 28 | 2026.12.11: bate |
 | PETR3 | B3 | 39 | 0 | 35 | 2026.12.11: bate |
 | PETR4 | B3 | 39 | 0 | 35 | 2026.12.11: bate |
 | PRIO3 | B3 | 39 | 1 | 0 | 2026.12.11: bate |
@@ -98,7 +94,7 @@ Medido em **11/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 12/12/2026 às 14:30.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 12/12/2026 às 14:52.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
@@ -154,6 +150,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 12/12/2026 14:30 | 2026.12.11 | 1 | 0 |
 | 12/12/2026 14:04 | 2026.12.11 | 16 | 0 |
 | 11/12/2026 21:36 | 2026.12.11 | 2 | 0 |
 | 11/12/2026 18:47 | 2026.12.11 | 2 | 0 |
@@ -173,7 +170,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 30/11/2026 20:25 | 2026.11.30 | 2 | 3 |
 | 30/11/2026 16:57 | 2026.11.27 | 0 | 0 |
 | 30/11/2026 10:43 | 2026.11.27 | 0 | 0 |
-| 29/11/2026 20:38 | 2026.11.27 | 0 | 0 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
