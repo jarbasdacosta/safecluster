@@ -1,12 +1,12 @@
 ---
 title: "Auditoria dos dados"
-date: 2026-12-11
+date: 2026-12-12
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ⚠ 2 ponto(s) de atenção
+# ⚠ 16 ponto(s) de atenção
 
-*Medido em 11/12/2026 às 21:36 · último pregão no acervo: 11/12/2026*
+*Medido em 12/12/2026 às 14:04 · último pregão no acervo: 11/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -20,10 +20,10 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 564 | 563 | 09:02 | 18:31 | 1 min | **não** ⚠ |
-| WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | **não** ⚠ |
-| DI1SN | 459 ⚠ | 530 | 09:00 | 17:59 | 6 min ⚠ | **não** ⚠ |
-| IBOV | 496 | 494 | 10:01 | 18:21 | 1 min | **não** ⚠ |
+| WINSN | 564 | 563 | 09:02 | 18:31 | 1 min | sim |
+| WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | sim |
+| DI1SN | 459 ℹ | 530 | 09:00 | 17:59 | 6 min ℹ | sim |
+| IBOV | 496 | 494 | 10:01 | 18:21 | 1 min | sim |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
@@ -33,8 +33,29 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 ### O que não está certo
 
+- ABEV3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- AXIA3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- B3SA3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- BBAS3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- BBDC4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- BPAC11: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- GGBR4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- ITUB4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- PETR4: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- RDOR3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- SBSP3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- SUZB3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- VALE3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- VBBR3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- VIVT3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- WEGE3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.11) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+
+### Poucos negócios (informativo, não é falha do feed)
+
 - DI1SN: 459 candles em 2026.12.11, mediana dos últimos 10 pregões é 530 — faltam 70
 - DI1SN: vão de 6 min dentro do pregão de 2026.12.11 (15:19 -> 15:25)
+
+No mesmo pregão o WIN e o WDO chegaram inteiros, então o feed estava no ar: os minutos faltam porque não houve negócio neles, e o MT5 só grava o minuto que tem negócio. Se o WIN ou o WDO também faltassem, isto estaria em "O que não está certo".
 
 ## O feed concorda com a barra diária?
 
@@ -48,34 +69,34 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 
 | Ativo | Referência | Pregões comparáveis | Divergentes | Ajustados | Último pregão |
 |---|---|---:|---:|---:|---|
-| ABEV3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| AXIA3 | B3 | 39 | 1 | 0 | 2026.12.10: bate |
-| B3SA3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| BBAS3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| BBDC4 | B3 | 38 | 3 | 28 | 2026.12.10: bate |
-| BPAC11 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| CPLE3 | B3 | 38 | 0 | 30 | 2026.12.10: bate |
-| CSMG3 | B3 | 38 | 0 | 0 | 2026.12.10: bate |
-| EMBJ3 | B3 | 39 | 1 | 0 | 2026.12.10: bate |
-| ENEV3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| EQTL3 | B3 | 38 | 0 | 33 | 2026.12.10: bate |
-| GGBR4 | B3 | 38 | 0 | 17 | 2026.12.10: bate |
-| IBOV | MT5 · IBOV | 134 | 7 | 0 | 2026.12.10: bate |
-| ITSA4 | B3 | 38 | 6 | 24 | 2026.12.10: bate |
-| ITUB4 | B3 | 38 | 2 | 28 | 2026.12.10: bate |
-| PETR3 | B3 | 38 | 0 | 35 | 2026.12.10: bate |
-| PETR4 | B3 | 38 | 0 | 35 | 2026.12.10: bate |
-| PRIO3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| RDOR3 | B3 | 39 | 1 | 0 | 2026.12.10: bate |
-| RENT3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| SBSP3 | B3 | 38 | 2 | 16 | 2026.12.10: bate |
-| SUZB3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| UGPA3 | B3 | 38 | 0 | 25 | 2026.12.10: bate |
-| VALE3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| VBBR3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| VIVT3 | B3 | 38 | 0 | 1 | 2026.12.10: bate |
-| WEGE3 | B3 | 38 | 1 | 0 | 2026.12.10: bate |
-| WIN$N | MT5 · WINSN | 103 | 1 | 0 | 2026.12.10: bate |
+| ABEV3 | B3 | 39 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento +0.02 |
+| AXIA3 | B3 | 40 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento -0.01 |
+| B3SA3 | B3 | 39 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento -0.06 |
+| BBAS3 | B3 | 39 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento -0.01 |
+| BBDC4 | B3 | 39 | 4 | 28 | 2026.12.11: **DIVERGE** — fechamento +0.01 |
+| BPAC11 | B3 | 39 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento +0.17 |
+| CPLE3 | B3 | 39 | 0 | 30 | 2026.12.11: bate |
+| CSMG3 | B3 | 39 | 0 | 0 | 2026.12.11: bate |
+| EMBJ3 | B3 | 40 | 1 | 0 | 2026.12.11: bate |
+| ENEV3 | B3 | 39 | 1 | 0 | 2026.12.11: bate |
+| EQTL3 | B3 | 39 | 0 | 33 | 2026.12.11: bate |
+| GGBR4 | B3 | 39 | 1 | 17 | 2026.12.11: **DIVERGE** — fechamento -0.05 |
+| IBOV | MT5 · IBOV | 135 | 7 | 0 | 2026.12.11: bate |
+| ITSA4 | B3 | 39 | 6 | 24 | 2026.12.11: bate |
+| ITUB4 | B3 | 39 | 3 | 28 | 2026.12.11: **DIVERGE** — fechamento +0.13 |
+| PETR3 | B3 | 39 | 0 | 35 | 2026.12.11: bate |
+| PETR4 | B3 | 39 | 1 | 35 | 2026.12.11: **DIVERGE** — fechamento +0.05 |
+| PRIO3 | B3 | 39 | 1 | 0 | 2026.12.11: bate |
+| RDOR3 | B3 | 40 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento -0.09 |
+| RENT3 | B3 | 39 | 1 | 0 | 2026.12.11: bate |
+| SBSP3 | B3 | 39 | 3 | 16 | 2026.12.11: **DIVERGE** — fechamento +0.05 |
+| SUZB3 | B3 | 39 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento -0.04 |
+| UGPA3 | B3 | 39 | 0 | 25 | 2026.12.11: bate |
+| VALE3 | B3 | 39 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento +0.05 |
+| VBBR3 | B3 | 39 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento +0.09 |
+| VIVT3 | B3 | 39 | 1 | 1 | 2026.12.11: **DIVERGE** — fechamento -0.01 |
+| WEGE3 | B3 | 39 | 2 | 0 | 2026.12.11: **DIVERGE** — fechamento +0.22 |
+| WIN$N | MT5 · WINSN | 104 | 1 | 0 | 2026.12.11: bate |
 
 Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondamento — aconteceu em 04, 05 e 06/11/2026 e em mais nenhum dos 125 pregões comparáveis. No WIN, onde o tick vale 5 pontos, qualquer diferença conta.
 
@@ -92,7 +113,7 @@ Medido em **11/12/2026 às 19:00**. Cada retry que publicou é um erro 500 que o
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 11/12/2026 às 21:36.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 12/12/2026 às 14:04.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
@@ -148,6 +169,7 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 11/12/2026 21:36 | 2026.12.11 | 2 | 0 |
 | 11/12/2026 18:47 | 2026.12.11 | 2 | 0 |
 | 10/12/2026 18:47 | 2026.12.10 | 2 | 0 |
 | 09/12/2026 18:47 | 2026.12.09 | 3 | 0 |
@@ -167,7 +189,6 @@ Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi 
 | 30/11/2026 10:43 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 20:38 | 2026.11.27 | 0 | 0 |
 | 29/11/2026 20:31 | 2026.11.27 | 0 | 0 |
-| 29/11/2026 17:46 | 2026.11.27 | 0 | 0 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
