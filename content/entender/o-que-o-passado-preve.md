@@ -1,6 +1,6 @@
 ---
 title: 5 · O que o passado consegue prever
-date: 2026-12-11
+date: 2026-12-14
 description: "O que se repete do primeiro período para o segundo, e o que não"
 tags: [entender]
 ---
@@ -10,7 +10,7 @@ Temos 15.913 combinações possíveis. Precisamos escolher. A pergunta que decid
 A resposta não pode ser opinião, porque é testável. Cortamos os dados em dois, medimos cada combinação nos dois pedaços, e perguntamos o que se repete.
 
 ## O teste
-No primeiro pedaço (2,2 anos), fazemos uma lista das combinações em ordem. No segundo (2,9 anos), fazemos outra lista. Se as duas listas se parecem, aquela característica se repete e serve para escolher. Se são embaralhadas, não serve.
+No primeiro pedaço (2,2 anos), fazemos uma lista das combinações em ordem. No segundo (3,0 anos), fazemos outra lista. Se as duas listas se parecem, aquela característica se repete e serve para escolher. Se são embaralhadas, não serve.
 
 | Característica | As listas se parecem? | Quanto |
 |---|---|---|

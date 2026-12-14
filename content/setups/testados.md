@@ -1,6 +1,6 @@
 ---
 title: Setups testados
-date: 2026-12-11
+date: 2026-12-14
 tags: [setup]
 ---
 
@@ -55,9 +55,12 @@ tags: [setup]
 | **Range das 10** · [vídeo](https://youtu.be/e9n3-GWaNbM) | ❌ reprovado | −0,00 → −0,04 | 0,543 | 0/12 | 11/12/2026 |
 | **Fórmula OTR (extremos do retângulo)** · [vídeo](https://youtu.be/9Rq27meFkH0) | ❌ reprovado | +0,35 → −0,04 | 0,358 | 0/12 | 11/12/2026 |
 | **Reversão do IFR** · [vídeo](https://youtu.be/a9fNfQEIUpk) | ❌ reprovado | +0,08 → −0,04 | 0,532 | 3/12 | 11/12/2026 |
+| **Faixa de consolidação, alvo na borda oposta** · [vídeo]() | ❌ reprovado | −0,01 → −0,04 | 0,867 | 0/4 | 12/12/2026 |
 | **Envelope de médias à tarde** · [vídeo](https://youtu.be/Mr6wRcUGojE) | ❌ reprovado | −0,00 → −0,04 | 0,299 | 1/4 | 11/12/2026 |
+| **Borda ao meio da faixa** · [vídeo]() | ❌ reprovado | −0,05 → −0,05 | 0,537 | 0/9 | 12/12/2026 |
 | **Bollinger Fecha Dentro** · [vídeo](https://youtu.be/ax9Qx4uucDs) | ❌ reprovado | +0,01 → −0,05 | 0,744 | 0/12 | 11/12/2026 |
 | **RAPF — retomada após perda de fluidez** · [vídeo](https://youtu.be/W6QrJ3aJIlM) | ❌ reprovado | +0,02 → −0,06 | 0,831 | 0/12 | 11/12/2026 |
+| **Falso rompimento da faixa do dia** · [vídeo]() | ❌ reprovado | +0,02 → −0,06 | 0,587 | 0/9 | 12/12/2026 |
 | **Onda de médias (setup do relógio)** · [vídeo](https://youtu.be/M7ZAb2quIHY) | ❌ reprovado | +0,05 → −0,06 | 0,717 | 0/12 | 11/12/2026 |
 | **Reversão no Dia Anterior** · [vídeo](https://youtu.be/AulUB-JIcTE) | ❌ reprovado | −0,00 → −0,07 | 0,853 | 0/12 | 11/12/2026 |
 | **Alaska** · [vídeo](https://youtu.be/IvVe9bbGcdk?t=3219) | ❌ reprovado | −0,10 → −0,07 | 0,814 | 0/9 | 11/12/2026 |
