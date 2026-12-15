@@ -4,9 +4,9 @@ date: 2026-12-15
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ⚠ 1 ponto(s) de atenção
+# ✅ Dados íntegros
 
-*Medido em 15/12/2026 às 08:19 · último pregão no acervo: 14/12/2026*
+*Medido em 15/12/2026 às 09:38 · último pregão no acervo: 14/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -30,10 +30,6 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 > - **Primeiro**: a hora do primeiro candle. Mais tarde que o costume significa que o começo do pregão não chegou.
 > - **Maior vão**: o maior intervalo sem candle **dentro** do pregão. O último vão do dia não entra na conta: é o leilão de fechamento, em que não há negócio e por isso não há candle. Medido em 27/11/2026, o WIN tem 7 min entre 18:24 e 18:31, e a barra das 18:31 move 18.822 contratos em 20 negócios — é o fechamento oficial, não uma falha.
 > - **D1 bate com M1**: a barra diária tem de ter a abertura do primeiro minuto, os extremos de todos os minutos e o fechamento do último. Quando não bate, um dos dois está errado.
-
-### O que não está certo
-
-- RENT3: volume do dia no feed difere da B3 no ultimo pregao (14/12/2026): feed 9.139.900 x B3 9.209.900 (-0,76%) — o preco pode estar certo; conferir negocio cancelado, direto ou barra perdida antes de mexer
 
 ### Poucos negócios (informativo, não é falha do feed)
 
@@ -75,7 +71,7 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | RDOR3 | B3 | 41 | 1 | 0 | 2026.12.14: bate |
 | RENT3 | B3 | 40 | 1 | 0 | 2026.12.14: bate |
 | SBSP3 | B3 | 40 | 2 | 16 | 2026.12.14: bate |
-| SUZB3 | B3 | 40 | 1 | 38 | 2026.12.14: bate |
+| SUZB3 | B3 | 40 | 0 | 39 | 2026.12.14: bate |
 | UGPA3 | B3 | 40 | 0 | 25 | 2026.12.14: bate |
 | VALE3 | B3 | 40 | 1 | 0 | 2026.12.14: bate |
 | VBBR3 | B3 | 40 | 1 | 0 | 2026.12.14: bate |
@@ -83,15 +79,11 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | WEGE3 | B3 | 40 | 1 | 0 | 2026.12.14: bate |
 | WIN$N | MT5 · WINSN | 105 | 1 | 0 | 2026.12.14: bate |
 
-**Divergências recentes com causa nomeada.** O dia continua contado como divergente, porque um trecho dele está em outra escala: o MT5 aplicou o ajuste do evento societário só a parte das barras.
-
-- **SUZB3** · 2026.12.11: ajuste PARCIAL, trecho ANTES das 18:00 x 0.9854
-
 Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondamento — aconteceu em 04, 05 e 06/11/2026 e em mais nenhum dos 125 pregões comparáveis. No WIN, onde o tick vale 5 pontos, qualquer diferença conta.
 
 ## O volume do feed bate com a B3?
 
-**25 de 26** papéis com o volume do pregão de 14/12/2026 idêntico ao da B3 · medido em 15/12/2026 08:20
+**26 de 26** papéis com o volume do pregão de 14/12/2026 idêntico ao da B3 · medido em 15/12/2026 09:38
 
 O preço pode estar certo e o volume não. Em 11/12/2026 o SUZB3 teve fechamento, leilão e barras corretos, e mesmo assim o feed somou 513.600 ações a mais que a B3: um lote escondido numa barra (negócio cancelado depois de impresso, negócio direto ou lote não recebido). Esta seção **denuncia e não corrige**: sem a lista de negócios do dia não há como saber de qual barra tirar. Acima de 0,5% no último pregão vira aviso; resíduo de até 0,1% é o normal e só aparece aqui.
 
@@ -99,9 +91,6 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 
 | Pregão | Papel | Feed | B3 | Diferença | |
 |---|---|---:|---:|---:|---|
-| 14/12/2026 | RENT3 | 9.139.900 | 9.209.900 | -70.000 (-0,76%) | 🔴 |
-| 11/12/2026 | SUZB3 | 5.741.300 | 5.227.700 | +513.600 (+9,82%) | 🔴 |
-| 10/12/2026 | BPAC11 | 16.592.300 | 16.092.300 | +500.000 (+3,11%) | 🔴 |
 | 09/12/2026 | VIVT3 | 5.573.000 | 5.595.600 | -22.600 (-0,40%) | ⚪ |
 | 09/12/2026 | VBBR3 | 18.634.900 | 18.654.600 | -19.700 (-0,11%) | ⚪ |
 | 09/12/2026 | VALE3 | 19.192.500 | 19.213.400 | -20.900 (-0,11%) | ⚪ |
@@ -145,7 +134,6 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 | 04/12/2026 | B3SA3 | 36.964.900 | 36.966.100 | -1.200 (-0,00%) | ⚪ |
 | 04/12/2026 | AXIA3 | 7.966.400 | 7.969.300 | -2.900 (-0,04%) | ⚪ |
 | 04/12/2026 | ABEV3 | 25.248.400 | 25.248.500 | -100 (-0,00%) | ⚪ |
-| 01/12/2026 | BBDC4 | 60.055.100 | 55.002.500 | +5.052.600 (+9,19%) | 🔴 |
 | 27/11/2026 | WEGE3 | 12.928.500 | 12.936.100 | -7.600 (-0,06%) | ⚪ |
 | 27/11/2026 | VIVT3 | 7.132.200 | 7.135.100 | -2.900 (-0,04%) | ⚪ |
 | 27/11/2026 | VBBR3 | 16.311.500 | 16.316.600 | -5.100 (-0,03%) | ⚪ |
@@ -166,8 +154,6 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 | 27/11/2026 | AXIA3 | 17.039.000 | 17.048.200 | -9.200 (-0,05%) | ⚪ |
 | 27/11/2026 | ABEV3 | 46.597.700 | 46.620.700 | -23.000 (-0,05%) | ⚪ |
 | 25/11/2026 | SBSP3 | 33.815.200 | 33.015.200 | +800.000 (+2,42%) | 🔴 |
-| 23/11/2026 | WEGE3 | 11.200.700 | 11.300.700 | -100.000 (-0,88%) | 🔴 |
-| 23/11/2026 | PRIO3 | 10.858.000 | 10.658.000 | +200.000 (+1,88%) | 🔴 |
 | 19/11/2026 | WEGE3 | 10.431.000 | 10.434.400 | -3.400 (-0,03%) | ⚪ |
 | 19/11/2026 | VIVT3 | 5.249.300 | 5.284.500 | -35.200 (-0,67%) | 🔴 |
 | 19/11/2026 | VBBR3 | 10.081.800 | 10.150.900 | -69.100 (-0,68%) | 🔴 |
@@ -203,6 +189,66 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 | 13/11/2026 | ABEV3 | 13.244.800 | 13.247.400 | -2.600 (-0,02%) | ⚪ |
 | 10/11/2026 | BBAS3 | 28.192.800 | 27.692.800 | +500.000 (+1,81%) | 🔴 |
 | 09/11/2026 | WEGE3 | 16.641.500 | 16.070.700 | +570.800 (+3,55%) | 🔴 |
+| 06/11/2026 | WEGE3 | 13.172.400 | 13.172.700 | -300 (-0,00%) | ⚪ |
+| 06/11/2026 | VIVT3 | 5.001.400 | 5.001.500 | -100 (-0,00%) | ⚪ |
+| 06/11/2026 | VBBR3 | 16.564.400 | 16.564.600 | -200 (-0,00%) | ⚪ |
+| 06/11/2026 | VALE3 | 19.016.100 | 19.025.900 | -9.800 (-0,05%) | ⚪ |
+| 06/11/2026 | SUZB3 | 13.908.000 | 13.908.600 | -600 (-0,00%) | ⚪ |
+| 06/11/2026 | PRIO3 | 12.510.700 | 12.512.200 | -1.500 (-0,01%) | ⚪ |
+| 06/11/2026 | PETR4 | 49.069.700 | 47.084.100 | +1.985.600 (+4,22%) | 🔴 |
+| 06/11/2026 | EMBJ3 | 4.927.900 | 4.928.000 | -100 (-0,00%) | ⚪ |
+| 06/11/2026 | CSMG3 | 3.379.200 | 3.379.700 | -500 (-0,01%) | ⚪ |
+| 06/11/2026 | BBAS3 | 30.735.100 | 30.754.000 | -18.900 (-0,06%) | ⚪ |
+| 06/11/2026 | B3SA3 | 34.507.000 | 34.507.200 | -200 (-0,00%) | ⚪ |
+| 06/11/2026 | AXIA3 | 13.419.100 | 13.422.000 | -2.900 (-0,02%) | ⚪ |
+| 05/11/2026 | VALE3 | 24.039.400 | 23.599.400 | +440.000 (+1,86%) | 🔴 |
+| 30/10/2026 | WEGE3 | 16.833.400 | 16.840.900 | -7.500 (-0,04%) | ⚪ |
+| 30/10/2026 | VIVT3 | 5.552.900 | 5.554.100 | -1.200 (-0,02%) | ⚪ |
+| 30/10/2026 | VBBR3 | 14.543.200 | 14.549.200 | -6.000 (-0,04%) | ⚪ |
+| 30/10/2026 | VALE3 | 34.838.200 | 34.856.400 | -18.200 (-0,05%) | ⚪ |
+| 30/10/2026 | SUZB3 | 12.388.600 | 12.391.000 | -2.400 (-0,02%) | ⚪ |
+| 30/10/2026 | RENT3 | 18.977.200 | 18.995.900 | -18.700 (-0,10%) | ⚪ |
+| 30/10/2026 | PRIO3 | 8.976.000 | 8.982.400 | -6.400 (-0,07%) | ⚪ |
+| 30/10/2026 | ENEV3 | 16.990.000 | 16.991.500 | -1.500 (-0,01%) | ⚪ |
+| 30/10/2026 | EMBJ3 | 7.014.700 | 7.018.600 | -3.900 (-0,06%) | ⚪ |
+| 30/10/2026 | CSMG3 | 7.130.200 | 7.134.900 | -4.700 (-0,07%) | ⚪ |
+| 30/10/2026 | BPAC11 | 29.959.200 | 29.977.500 | -18.300 (-0,06%) | ⚪ |
+| 30/10/2026 | BBAS3 | 61.272.900 | 61.343.200 | -70.300 (-0,11%) | ⚪ |
+| 30/10/2026 | B3SA3 | 91.190.700 | 91.210.400 | -19.700 (-0,02%) | ⚪ |
+| 30/10/2026 | AXIA3 | 15.261.200 | 15.266.100 | -4.900 (-0,03%) | ⚪ |
+| 30/10/2026 | ABEV3 | 44.291.400 | 44.294.000 | -2.600 (-0,01%) | ⚪ |
+| 29/10/2026 | WEGE3 | 19.315.900 | 19.328.400 | -12.500 (-0,06%) | ⚪ |
+| 29/10/2026 | VIVT3 | 5.404.500 | 5.405.400 | -900 (-0,02%) | ⚪ |
+| 29/10/2026 | VBBR3 | 14.353.000 | 14.353.800 | -800 (-0,01%) | ⚪ |
+| 29/10/2026 | VALE3 | 23.534.700 | 23.729.500 | -194.800 (-0,82%) | 🔴 |
+| 29/10/2026 | SUZB3 | 12.702.700 | 12.753.100 | -50.400 (-0,40%) | ⚪ |
+| 29/10/2026 | RENT3 | 24.350.400 | 24.354.200 | -3.800 (-0,02%) | ⚪ |
+| 29/10/2026 | RDOR3 | 12.635.900 | 10.870.200 | +1.765.700 (+16,24%) | 🔴 |
+| 29/10/2026 | PRIO3 | 10.041.800 | 10.048.100 | -6.300 (-0,06%) | ⚪ |
+| 29/10/2026 | ENEV3 | 13.261.000 | 13.412.100 | -151.100 (-1,13%) | 🔴 |
+| 29/10/2026 | EMBJ3 | 10.426.300 | 10.433.800 | -7.500 (-0,07%) | ⚪ |
+| 29/10/2026 | CSMG3 | 6.176.400 | 6.178.300 | -1.900 (-0,03%) | ⚪ |
+| 29/10/2026 | BPAC11 | 25.027.800 | 25.045.700 | -17.900 (-0,07%) | ⚪ |
+| 29/10/2026 | BBAS3 | 69.956.900 | 70.352.700 | -395.800 (-0,56%) | 🔴 |
+| 29/10/2026 | B3SA3 | 83.140.800 | 83.241.000 | -100.200 (-0,12%) | ⚪ |
+| 29/10/2026 | AXIA3 | 15.856.900 | 15.880.900 | -24.000 (-0,15%) | ⚪ |
+| 29/10/2026 | ABEV3 | 85.652.500 | 85.754.600 | -102.100 (-0,12%) | ⚪ |
+| 28/10/2026 | WEGE3 | 22.119.600 | 22.144.400 | -24.800 (-0,11%) | ⚪ |
+| 28/10/2026 | VIVT3 | 11.466.000 | 11.471.900 | -5.900 (-0,05%) | ⚪ |
+| 28/10/2026 | VBBR3 | 18.544.400 | 18.545.500 | -1.100 (-0,01%) | ⚪ |
+| 28/10/2026 | VALE3 | 38.264.600 | 38.289.400 | -24.800 (-0,06%) | ⚪ |
+| 28/10/2026 | SUZB3 | 24.926.000 | 24.934.800 | -8.800 (-0,04%) | ⚪ |
+| 28/10/2026 | RENT3 | 35.634.100 | 35.638.000 | -3.900 (-0,01%) | ⚪ |
+| 28/10/2026 | RDOR3 | 17.615.400 | 17.618.700 | -3.300 (-0,02%) | ⚪ |
+| 28/10/2026 | PRIO3 | 15.522.000 | 15.531.300 | -9.300 (-0,06%) | ⚪ |
+| 28/10/2026 | ENEV3 | 18.160.400 | 18.183.700 | -23.300 (-0,13%) | ⚪ |
+| 28/10/2026 | EMBJ3 | 7.071.000 | 7.091.800 | -20.800 (-0,29%) | ⚪ |
+| 28/10/2026 | CSMG3 | 10.419.700 | 10.421.700 | -2.000 (-0,02%) | ⚪ |
+| 28/10/2026 | BPAC11 | 38.721.200 | 38.785.600 | -64.400 (-0,17%) | ⚪ |
+| 28/10/2026 | BBAS3 | 87.366.700 | 87.724.800 | -358.100 (-0,41%) | ⚪ |
+| 28/10/2026 | B3SA3 | 113.873.600 | 113.925.800 | -52.200 (-0,05%) | ⚪ |
+| 28/10/2026 | AXIA3 | 28.241.100 | 28.350.400 | -109.300 (-0,39%) | ⚪ |
+| 28/10/2026 | ABEV3 | 83.445.000 | 83.493.000 | -48.000 (-0,06%) | ⚪ |
 
 🔴 acima de 0,5% · ⚪ até 0,5%
 
@@ -219,7 +265,7 @@ Medido em **14/12/2026 às 18:48**. Cada retry que publicou é um erro 500 que o
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 15/12/2026 às 08:19.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 15/12/2026 às 09:38.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
@@ -279,6 +325,7 @@ Nenhum fallback acionado hoje nem ontem nos geradores do site: toda leitura das 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 15/12/2026 08:19 | 2026.12.14 | 1 | 0 |
 | 15/12/2026 08:08 | 2026.12.14 | 1 | 0 |
 | 14/12/2026 18:47 | 2026.12.14 | 16 | 0 |
 | 12/12/2026 20:39 | 2026.12.11 | 0 | 0 |
@@ -298,7 +345,6 @@ Nenhum fallback acionado hoje nem ontem nos geradores do site: toda leitura das 
 | 02/12/2026 22:12 | 2026.12.02 | 3 | 0 |
 | 02/12/2026 21:22 | 2026.12.02 | 3 | 0 |
 | 02/12/2026 20:42 | 2026.12.02 | 3 | 5 |
-| 02/12/2026 17:22 | 2026.12.01 | 4 | 0 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
