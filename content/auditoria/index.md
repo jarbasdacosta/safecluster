@@ -6,7 +6,7 @@ description: "A série do pregão chegou inteira? O que já foi publicado contin
 
 # ⚠ 1 ponto(s) de atenção
 
-*Medido em 15/12/2026 às 08:08 · último pregão no acervo: 14/12/2026*
+*Medido em 15/12/2026 às 08:19 · último pregão no acervo: 14/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -91,7 +91,7 @@ Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondam
 
 ## O volume do feed bate com a B3?
 
-**25 de 26** papéis com o volume do pregão de 14/12/2026 idêntico ao da B3 · medido em 15/12/2026 08:08
+**25 de 26** papéis com o volume do pregão de 14/12/2026 idêntico ao da B3 · medido em 15/12/2026 08:20
 
 O preço pode estar certo e o volume não. Em 11/12/2026 o SUZB3 teve fechamento, leilão e barras corretos, e mesmo assim o feed somou 513.600 ações a mais que a B3: um lote escondido numa barra (negócio cancelado depois de impresso, negócio direto ou lote não recebido). Esta seção **denuncia e não corrige**: sem a lista de negócios do dia não há como saber de qual barra tirar. Acima de 0,5% no último pregão vira aviso; resíduo de até 0,1% é o normal e só aparece aqui.
 
@@ -124,15 +124,14 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 | 09/12/2026 | BBDC4 | 75.085.900 | 75.153.300 | -67.400 (-0,09%) | ⚪ |
 | 09/12/2026 | AXIA3 | 14.478.200 | 14.603.900 | -125.700 (-0,86%) | 🔴 |
 | 08/12/2026 | ENEV3 | 8.795.800 | 8.800.600 | -4.800 (-0,05%) | ⚪ |
-| 07/12/2026 | PETR3 | 8.536.400 | 7.341.300 | +1.195.100 (+16,28%) | 🔴 |
 | 04/12/2026 | WEGE3 | 11.698.800 | 11.699.900 | -1.100 (-0,01%) | ⚪ |
 | 04/12/2026 | VBBR3 | 7.590.000 | 7.590.100 | -100 (-0,00%) | ⚪ |
 | 04/12/2026 | VALE3 | 12.187.800 | 12.188.100 | -300 (-0,00%) | ⚪ |
 | 04/12/2026 | SBSP3 | 15.018.500 | 15.021.100 | -2.600 (-0,02%) | ⚪ |
 | 04/12/2026 | RENT3 | 11.833.500 | 11.834.100 | -600 (-0,01%) | ⚪ |
 | 04/12/2026 | PRIO3 | 5.668.200 | 5.668.600 | -400 (-0,01%) | ⚪ |
-| 04/12/2026 | PETR4 | 59.800.800 | 56.868.200 | +2.932.600 (+5,16%) | 🔴 |
-| 04/12/2026 | PETR3 | 6.919.400 | 5.884.300 | +1.035.100 (+17,59%) | 🔴 |
+| 04/12/2026 | PETR4 | 56.864.400 | 56.868.200 | -3.800 (-0,01%) | ⚪ |
+| 04/12/2026 | PETR3 | 5.884.200 | 5.884.300 | -100 (-0,00%) | ⚪ |
 | 04/12/2026 | ITUB4 | 18.844.700 | 18.845.200 | -500 (-0,00%) | ⚪ |
 | 04/12/2026 | ITSA4 | 10.907.500 | 10.907.900 | -400 (-0,00%) | ⚪ |
 | 04/12/2026 | GGBR4 | 7.334.100 | 7.335.200 | -1.100 (-0,01%) | ⚪ |
@@ -146,15 +145,6 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 | 04/12/2026 | B3SA3 | 36.964.900 | 36.966.100 | -1.200 (-0,00%) | ⚪ |
 | 04/12/2026 | AXIA3 | 7.966.400 | 7.969.300 | -2.900 (-0,04%) | ⚪ |
 | 04/12/2026 | ABEV3 | 25.248.400 | 25.248.500 | -100 (-0,00%) | ⚪ |
-| 03/12/2026 | PETR4 | 46.337.100 | 43.600.400 | +2.736.700 (+6,28%) | 🔴 |
-| 03/12/2026 | PETR3 | 8.384.900 | 7.233.600 | +1.151.300 (+15,92%) | 🔴 |
-| 03/12/2026 | EQTL3 | 12.809.200 | 11.585.200 | +1.224.000 (+10,57%) | 🔴 |
-| 02/12/2026 | PETR4 | 51.355.800 | 47.852.000 | +3.503.800 (+7,32%) | 🔴 |
-| 02/12/2026 | PETR3 | 8.659.800 | 7.039.700 | +1.620.100 (+23,01%) | 🔴 |
-| 02/12/2026 | EQTL3 | 7.635.100 | 6.431.300 | +1.203.800 (+18,72%) | 🔴 |
-| 01/12/2026 | PETR4 | 55.704.200 | 52.608.800 | +3.095.400 (+5,88%) | 🔴 |
-| 01/12/2026 | PETR3 | 8.168.000 | 6.967.600 | +1.200.400 (+17,23%) | 🔴 |
-| 01/12/2026 | EQTL3 | 8.830.900 | 7.949.400 | +881.500 (+11,09%) | 🔴 |
 | 01/12/2026 | BBDC4 | 60.055.100 | 55.002.500 | +5.052.600 (+9,19%) | 🔴 |
 | 27/11/2026 | WEGE3 | 12.928.500 | 12.936.100 | -7.600 (-0,06%) | ⚪ |
 | 27/11/2026 | VIVT3 | 7.132.200 | 7.135.100 | -2.900 (-0,04%) | ⚪ |
@@ -196,6 +186,23 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 | 19/11/2026 | AXIA3 | 21.025.500 | 21.044.600 | -19.100 (-0,09%) | ⚪ |
 | 19/11/2026 | ABEV3 | 32.917.800 | 32.940.200 | -22.400 (-0,07%) | ⚪ |
 | 18/11/2026 | AXIA3 | 22.827.800 | 22.839.700 | -11.900 (-0,05%) | ⚪ |
+| 13/11/2026 | WEGE3 | 7.740.800 | 7.742.500 | -1.700 (-0,02%) | ⚪ |
+| 13/11/2026 | VIVT3 | 6.291.500 | 6.291.600 | -100 (-0,00%) | ⚪ |
+| 13/11/2026 | VALE3 | 11.191.600 | 11.200.700 | -9.100 (-0,08%) | ⚪ |
+| 13/11/2026 | SUZB3 | 3.840.700 | 3.841.100 | -400 (-0,01%) | ⚪ |
+| 13/11/2026 | SBSP3 | 10.777.600 | 10.785.700 | -8.100 (-0,08%) | ⚪ |
+| 13/11/2026 | RDOR3 | 8.503.700 | 8.503.800 | -100 (-0,00%) | ⚪ |
+| 13/11/2026 | PRIO3 | 10.460.200 | 10.465.600 | -5.400 (-0,05%) | ⚪ |
+| 13/11/2026 | GGBR4 | 5.458.200 | 5.458.300 | -100 (-0,00%) | ⚪ |
+| 13/11/2026 | EMBJ3 | 3.841.200 | 3.842.100 | -900 (-0,02%) | ⚪ |
+| 13/11/2026 | CSMG3 | 2.567.900 | 2.572.800 | -4.900 (-0,19%) | ⚪ |
+| 13/11/2026 | BPAC11 | 10.283.000 | 10.283.100 | -100 (-0,00%) | ⚪ |
+| 13/11/2026 | BBAS3 | 85.573.800 | 85.606.900 | -33.100 (-0,04%) | ⚪ |
+| 13/11/2026 | B3SA3 | 34.809.000 | 34.811.100 | -2.100 (-0,01%) | ⚪ |
+| 13/11/2026 | AXIA3 | 17.950.900 | 17.951.600 | -700 (-0,00%) | ⚪ |
+| 13/11/2026 | ABEV3 | 13.244.800 | 13.247.400 | -2.600 (-0,02%) | ⚪ |
+| 10/11/2026 | BBAS3 | 28.192.800 | 27.692.800 | +500.000 (+1,81%) | 🔴 |
+| 09/11/2026 | WEGE3 | 16.641.500 | 16.070.700 | +570.800 (+3,55%) | 🔴 |
 
 🔴 acima de 0,5% · ⚪ até 0,5%
 
@@ -212,7 +219,7 @@ Medido em **14/12/2026 às 18:48**. Cada retry que publicou é um erro 500 que o
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 15/12/2026 às 08:08.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 15/12/2026 às 08:19.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
@@ -272,6 +279,7 @@ Nenhum fallback acionado hoje nem ontem nos geradores do site: toda leitura das 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 15/12/2026 08:08 | 2026.12.14 | 1 | 0 |
 | 14/12/2026 18:47 | 2026.12.14 | 16 | 0 |
 | 12/12/2026 20:39 | 2026.12.11 | 0 | 0 |
 | 12/12/2026 14:52 | 2026.12.11 | 0 | 0 |
@@ -291,7 +299,6 @@ Nenhum fallback acionado hoje nem ontem nos geradores do site: toda leitura das 
 | 02/12/2026 21:22 | 2026.12.02 | 3 | 0 |
 | 02/12/2026 20:42 | 2026.12.02 | 3 | 5 |
 | 02/12/2026 17:22 | 2026.12.01 | 4 | 0 |
-| 01/12/2026 20:25 | 2026.12.01 | 6 | 1 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
