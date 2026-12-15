@@ -6,7 +6,7 @@ description: "A série do pregão chegou inteira? O que já foi publicado contin
 
 # ✅ Dados íntegros
 
-*Medido em 15/12/2026 às 09:38 · último pregão no acervo: 14/12/2026*
+*Medido em 15/12/2026 às 18:47 · último pregão no acervo: 15/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -20,10 +20,10 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 563 | 564 | 09:03 ⚠ | 18:31 | 1 min | sim |
-| WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | sim |
-| DI1SN | 458 ℹ | 522 | 09:00 | 17:59 | 7 min ℹ | sim |
-| IBOV | 493 | 494 | 10:01 | 18:18 | 1 min | sim |
+| WINSN | 564 | 563 | 09:02 | 18:31 | 1 min | **não** ⚠ |
+| WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | **não** ⚠ |
+| DI1SN | 484 ℹ | 514 | 09:01 ⚠ | 17:59 | 7 min ℹ | **não** ⚠ |
+| IBOV | 493 | 494 | 10:00 | 18:17 | 1 min | **não** ⚠ |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
@@ -33,8 +33,8 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 ### Poucos negócios (informativo, não é falha do feed)
 
-- DI1SN: 458 candles em 2026.12.14, mediana dos últimos 10 pregões é 522 — faltam 64
-- DI1SN: vão de 7 min dentro do pregão de 2026.12.14 (15:44 -> 15:51)
+- DI1SN: 484 candles em 2026.12.15, mediana dos últimos 10 pregões é 514 — faltam 30
+- DI1SN: vão de 7 min dentro do pregão de 2026.12.15 (17:05 -> 17:12)
 
 No mesmo pregão o WIN e o WDO chegaram inteiros, então o feed estava no ar: os minutos faltam porque não houve negócio neles, e o MT5 só grava o minuto que tem negócio. Se o WIN ou o WDO também faltassem, isto estaria em "O que não está certo".
 
@@ -83,7 +83,7 @@ Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondam
 
 ## O volume do feed bate com a B3?
 
-**26 de 26** papéis com o volume do pregão de 14/12/2026 idêntico ao da B3 · medido em 15/12/2026 09:38
+**26 de 26** papéis com o volume do pregão de 14/12/2026 idêntico ao da B3 · medido em 15/12/2026 18:47
 
 O preço pode estar certo e o volume não. Em 11/12/2026 o SUZB3 teve fechamento, leilão e barras corretos, e mesmo assim o feed somou 513.600 ações a mais que a B3: um lote escondido numa barra (negócio cancelado depois de impresso, negócio direto ou lote não recebido). Esta seção **denuncia e não corrige**: sem a lista de negócios do dia não há como saber de qual barra tirar. Acima de 0,5% no último pregão vira aviso; resíduo de até 0,1% é o normal e só aparece aqui.
 
@@ -265,29 +265,15 @@ Medido em **14/12/2026 às 18:48**. Cada retry que publicou é um erro 500 que o
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 15/12/2026 às 09:38.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 15/12/2026 às 18:47.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
 ## Conta real × sinal
 
-Pregão de 14/12/2026 · **1** sinal(is) da regra · **1** posição(ões) na conta.
+Pregão de 15/12/2026 · **0** sinal(is) da regra · **0** posição(ões) na conta.
 
-### Sinal sem negócio — a regra mandou e a conta não operou
-
-Perda silenciosa: não aparece em nenhum outro lugar do site.
-
-| Horário | Setup | Lado | Resultado que a regra previa |
-|---|---|---|---:|
-| 11:00 | IFR de Tendência | venda | -342,79 pts |
-
-### Operações fora do robô
-
-Não é alarme: são posições que nunca passaram pela carteira de setups — mão própria ou outro robô na mesma conta. Ficam aqui para o resultado do dia fechar com o extrato da corretora.
-
-| Entrada | De quem | Contratos | Pontos | Saída | Resultado |
-|---|---|---:|---:|---|---:|
-| 11:00 | fora do robô | 1 | -330 | stop | R$ -66,00 |
+**Tudo que a regra mandou foi feito, e o robô não operou nada além disso.**
 
 ## Incidentes registrados
 
@@ -325,6 +311,7 @@ Nenhum fallback acionado hoje nem ontem nos geradores do site: toda leitura das 
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 15/12/2026 09:38 | 2026.12.14 | 0 | 0 |
 | 15/12/2026 08:19 | 2026.12.14 | 1 | 0 |
 | 15/12/2026 08:08 | 2026.12.14 | 1 | 0 |
 | 14/12/2026 18:47 | 2026.12.14 | 16 | 0 |
@@ -344,7 +331,6 @@ Nenhum fallback acionado hoje nem ontem nos geradores do site: toda leitura das 
 | 03/12/2026 20:20 | 2026.12.03 | 0 | 0 |
 | 02/12/2026 22:12 | 2026.12.02 | 3 | 0 |
 | 02/12/2026 21:22 | 2026.12.02 | 3 | 0 |
-| 02/12/2026 20:42 | 2026.12.02 | 3 | 5 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 

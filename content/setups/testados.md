@@ -1,6 +1,6 @@
 ---
 title: Setups testados
-date: 2026-12-14
+date: 2026-12-15
 tags: [setup]
 ---
 
