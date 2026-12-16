@@ -1,14 +1,14 @@
 ---
-title: "Volume do feed × B3 · 16/12/2026 20:39"
+title: "Volume do feed × B3 · 16/12/2026 20:55"
 date: 2026-12-16
-description: "Auditoria dos dados: Volume do feed × B3. Medido em 16/12/2026 às 20:39."
+description: "Auditoria dos dados: Volume do feed × B3. Medido em 16/12/2026 às 20:55."
 ---
 
-*Medido em 16/12/2026 às 20:39 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 16/12/2026 às 20:55 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O volume do feed bate com a B3?
 
-**26 de 26** papéis com o volume do pregão de 15/12/2026 idêntico ao da B3 · medido em 16/12/2026 20:39
+**26 de 26** papéis com o volume do pregão de 15/12/2026 idêntico ao da B3 · medido em 16/12/2026 20:55
 
 O preço pode estar certo e o volume não: o feed recebe ao vivo um negócio que a B3 cancela depois, ou deixa de receber um lote. Todo dia às 07:45 o volume dos três últimos pregões é conferido contra o arquivo de negócios da B3 e **corrigido barra a barra**, mas só quando esse arquivo fecha exato com o boletim do dia. Quando o arquivo vem incompleto, nada é mexido e o caso fica dito na coluna Causa. O preço nunca é alterado. Acima de 0,5% no último pregão vira aviso; resíduo de até 0,1% é o normal e só aparece aqui.
 

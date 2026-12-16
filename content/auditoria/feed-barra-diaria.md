@@ -1,10 +1,10 @@
 ---
-title: "Feed × barra diária · 16/12/2026 20:39"
+title: "Feed × barra diária · 16/12/2026 20:55"
 date: 2026-12-16
-description: "Auditoria dos dados: Feed × barra diária. Medido em 16/12/2026 às 20:39."
+description: "Auditoria dos dados: Feed × barra diária. Medido em 16/12/2026 às 20:55."
 ---
 
-*Medido em 16/12/2026 às 20:39 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 16/12/2026 às 20:55 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O feed concorda com a barra diária?
 

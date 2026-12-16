@@ -1,14 +1,14 @@
 ---
-title: "O que mudou e incidentes · 16/12/2026 20:39"
+title: "O que mudou e incidentes · 16/12/2026 20:55"
 date: 2026-12-16
-description: "Auditoria dos dados: O que mudou e incidentes. Medido em 16/12/2026 às 20:39."
+description: "Auditoria dos dados: O que mudou e incidentes. Medido em 16/12/2026 às 20:55."
 ---
 
-*Medido em 16/12/2026 às 20:39 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 16/12/2026 às 20:55 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O que já foi publicado mudou?
 
-A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 16/12/2026 às 20:39.
+A comparação abaixo cobre **94 variantes** de setup — uma por arquivo de operações publicado —, pregão por pregão, contra a ficha da rodada anterior. Medição de 16/12/2026 às 20:55.
 
 Nenhum pregão anterior mudou nesta rodada. Os números publicados ontem continuam sendo os de hoje.
 
@@ -40,6 +40,7 @@ Os 15 mais recentes. A lista completa está em [incidentes.csv](auditoria/incide
 
 | Medido em | Pregão | Problemas | Pregões alterados |
 |---|---|---:|---:|
+| 16/12/2026 20:39 | 2026.12.16 | 0 | 0 |
 | 16/12/2026 20:30 | 2026.12.16 | 0 | 0 |
 | 16/12/2026 18:47 | 2026.12.16 | 26 | 1282 |
 | 15/12/2026 18:47 | 2026.12.15 | 0 | 0 |
@@ -59,7 +60,6 @@ Os 15 mais recentes. A lista completa está em [incidentes.csv](auditoria/incide
 | 07/12/2026 18:47 | 2026.12.07 | 18 | 0 |
 | 05/12/2026 18:14 | 2026.12.04 | 16 | 0 |
 | 05/12/2026 09:51 | 2026.12.04 | 0 | 230 |
-| 04/12/2026 18:48 | 2026.12.04 | 0 | 0 |
 
 As 20 medições mais recentes. O histórico completo está em [historico.csv](auditoria/historico.csv).
 
