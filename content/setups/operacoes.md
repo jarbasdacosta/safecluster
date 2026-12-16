@@ -1,78 +1,82 @@
 ---
 title: Operações
-date: 2026-12-15
+date: 2026-12-16
 tags: [setup, operacoes]
 ---
 
-**As 14118 operações dos 16 setups aprovados e promissores, uma a uma, para conferir à mão.** Versão principal de cada setup, com o custo já descontado. Aqui ficam os pregões recentes e os resumos de todo o período; a lista completa, desde 2021, está nos arquivos para baixar.
+**As 14123 operações dos 16 setups aprovados e promissores, uma a uma, para conferir à mão.** Versão principal de cada setup, com o custo já descontado. Aqui ficam os pregões recentes e os resumos de todo o período; a lista completa, desde 2021, está nos arquivos para baixar.
 
-*Página gerada em 15/12/2026 18:44 BRT · [carteira](carteira) · [todos os setups](./)*
+*Página gerada em 16/12/2026 18:44 BRT · [carteira](carteira) · [todos os setups](./)*
 
 > [!tip] Como ler
 > **Pontos** = resultado líquido em pontos do WIN (custo de 15 pts já descontado) · **R\$** = o mesmo com 1 contrato (R\$ 0.20 por ponto) · **R** = em múltiplos do risco da operação (stop + custo): +1 R significa ter ganho o que arriscou. ⭐ = setup da carteira em operação.
 
 ## 🔎 Últimos 7 pregões com operação
 
-De 07/12/2026 a 15/12/2026 · **71 operações** · 10% de acerto · **−22.951 pts** (−R\$ 4.590 com 1 contrato) · −48,81 R
+De 08/12/2026 a 16/12/2026 · **64 operações** · 6% de acerto · **−21.653 pts** (−R\$ 4.331 com 1 contrato) · −49,21 R
 
 | | Operações · acerto | Ganho · perda média | Payoff | Expectativa (pts · R) | Lucro total (pts · R\$) |
 |---|---|---|---|---|---|
-| Últimos 7 pregões | 71 · 9,9% | +792 · 445 pts | 1,78 | **−323,3 pts** · −0,69 R | −22.951 pts · −R\$ 4.590 |
+| Últimos 7 pregões | 64 · 6,2% | +814 · 415 pts | 1,96 | **−338,3 pts** · −0,77 R | −21.653 pts · −R\$ 4.331 |
 
 *Taxa de acerto = operações no lucro ÷ total. Payoff = ganho médio ÷ perda média. **Expectativa matemática** = quanto a operação rende em média (acerto × ganho médio − erro × perda média); em **R** é o mesmo em múltiplos do risco (stop + custo), que é o que o tamanho de 1% usa. Lucro total em pontos, já com o custo de 15 pontos por operação.*
 
 | Dia e hora | Setup | Lado | Saída | Pontos | R |
 |---|---|---|---|---|---|
+| 16/12 16:00 | [Onda](vai-na-onda) | compra | zerou | **−210** | −0,26 |
+| 16/12 16:00 | [GPS médias](gps-de-medias) | compra | stop | **−418** | −1,00 |
+| 16/12 10:45 | [ADX](adx-da-manha) | compra | stop | **−264** | −1,00 |
+| 16/12 10:00 | [Onda](vai-na-onda) | compra | stop | **−820** | −1,00 |
 | 15/12 11:15 | [Onda](vai-na-onda) | venda | stop | **−843** | −1,00 |
-| 15/12 11:00 | [GPS médias](gps-de-medias) | venda | stop | **−429** | −1,00 |
-| 15/12 11:00 | [Donchian](donchian-com-medias) | venda | stop | **−429** | −1,00 |
 | 15/12 11:00 | [BB explosão](explosao-da-bollinger) | venda | stop | **−429** | −1,00 |
+| 15/12 11:00 | [Donchian](donchian-com-medias) | venda | stop | **−429** | −1,00 |
+| 15/12 11:00 | [GPS médias](gps-de-medias) | venda | stop | **−429** | −1,00 |
 | 15/12 10:45 | [ADX](adx-da-manha) | venda | stop | **−261** | −1,00 |
 | 15/12 10:30 | [ADX](adx-da-manha) | compra | stop | **−261** | −1,00 |
 | 15/12 10:20 | [1ª vela 80](primeira-vela-80-min) | venda | stop | **−635** | −1,00 |
 | 15/12 10:15 | [ADX](adx-da-manha) | venda | stop | **−260** | −1,00 |
-| 15/12 10:15 | [GPS médias](gps-de-medias) | venda | stop | **−429** | −1,00 |
 | 15/12 10:15 | [BB explosão](explosao-da-bollinger) | venda | stop | **−429** | −1,00 |
-| 14/12 15:00 | [GPS médias](gps-de-medias) | venda | stop | **−442** | −1,00 |
-| 14/12 15:00 | [Donchian](donchian-com-medias) | venda | stop | **−442** | −1,00 |
-| 14/12 15:00 | [Tendência](tendencia-forte-do-dia) | venda | stop | **−637** | −1,00 |
+| 15/12 10:15 | [GPS médias](gps-de-medias) | venda | stop | **−429** | −1,00 |
 | 14/12 15:00 | [BB explosão](explosao-da-bollinger) | venda | zerou | **−270** | −0,61 |
+| 14/12 15:00 | [GPS médias](gps-de-medias) | venda | stop | **−442** | −1,00 |
+| 14/12 15:00 | [Tendência](tendencia-forte-do-dia) | venda | stop | **−637** | −1,00 |
+| 14/12 15:00 | [Donchian](donchian-com-medias) | venda | stop | **−442** | −1,00 |
 | 14/12 14:45 | [MACD](macd-na-tendencia) | venda | zero | **−15** | −0,02 |
 | 14/12 14:45 | [Onda](vai-na-onda) | venda | zerou | **−105** | −0,12 |
-| 14/12 11:00 | ⭐ [IFR](ifr-de-tendencia) | venda | stop | **−343** | −1,00 |
 | 14/12 11:00 | [Tendência](tendencia-forte-do-dia) | venda | stop | **−637** | −1,00 |
 | 14/12 11:00 | [MACD](macd-na-tendencia) | venda | stop | **−869** | −1,00 |
-| 14/12 10:30 | [GPS médias](gps-de-medias) | venda | stop | **−442** | −1,00 |
+| 14/12 11:00 | ⭐ [IFR](ifr-de-tendencia) | venda | stop | **−343** | −1,00 |
 | 14/12 10:30 | [BB explosão](explosao-da-bollinger) | venda | stop | **−442** | −1,00 |
-| 14/12 10:15 | [ADX](adx-da-manha) | venda | stop | **−262** | −1,00 |
+| 14/12 10:30 | [GPS médias](gps-de-medias) | venda | stop | **−442** | −1,00 |
 | 14/12 10:15 | [Donchian](donchian-com-medias) | venda | stop | **−442** | −1,00 |
+| 14/12 10:15 | [ADX](adx-da-manha) | venda | stop | **−262** | −1,00 |
 | 14/12 09:03 | [Extremos sem](extremos-da-semana-virada) | venda | zerou | **1.185** | +1,36 |
-| 11/12 14:30 | [BB explosão](explosao-da-bollinger) | venda | stop | **−440** | −1,00 |
 | 11/12 14:30 | ⭐ [Bollinger](rompimento-da-bollinger) | venda | stop | **−372** | −1,00 |
-| 11/12 14:30 | [Donchian](donchian-com-medias) | venda | stop | **−440** | −1,00 |
 | 11/12 14:30 | [GPS médias](gps-de-medias) | venda | stop | **−440** | −1,00 |
+| 11/12 14:30 | [Donchian](donchian-com-medias) | venda | stop | **−440** | −1,00 |
+| 11/12 14:30 | [BB explosão](explosao-da-bollinger) | venda | stop | **−440** | −1,00 |
 | 11/12 10:45 | [Onda](vai-na-onda) | venda | zerou | **730** | +0,84 |
 | 10/12 15:45 | [Donchian](donchian-com-medias) | venda | stop | **−439** | −1,00 |
 | 10/12 15:00 | [Tendência](tendencia-forte-do-dia) | venda | zerou | **−90** | −0,14 |
-| 10/12 12:00 | [Donchian](donchian-com-medias) | venda | stop | **−439** | −1,00 |
 | 10/12 12:00 | [Tendência](tendencia-forte-do-dia) | venda | stop | **−633** | −1,00 |
+| 10/12 12:00 | [Donchian](donchian-com-medias) | venda | stop | **−439** | −1,00 |
 | 10/12 11:00 | [ADX](adx-da-manha) | venda | stop | **−264** | −1,00 |
-| 10/12 10:45 | [Donchian](donchian-com-medias) | venda | stop | **−439** | −1,00 |
 | 10/12 10:45 | [ADX](adx-da-manha) | venda | stop | **−265** | −1,00 |
+| 10/12 10:45 | [Donchian](donchian-com-medias) | venda | stop | **−439** | −1,00 |
 | 10/12 10:30 | [ADX](adx-da-manha) | venda | stop | **−265** | −1,00 |
 | 10/12 10:20 | [1ª vela 80](primeira-vela-80-min) | venda | zerou | **1.210** | +1,86 |
 | 10/12 10:15 | [ADX](adx-da-manha) | compra | stop | **−265** | −1,00 |
-| 09/12 16:15 | [VWAP](bandas-de-vwap) | venda | stop | **−872** | −1,00 |
-| 09/12 16:15 | ⭐ [Bollinger](rompimento-da-bollinger) | venda | stop | **−375** | −1,00 |
 | 09/12 16:15 | [GPS médias](gps-de-medias) | venda | stop | **−444** | −1,00 |
+| 09/12 16:15 | ⭐ [Bollinger](rompimento-da-bollinger) | venda | stop | **−375** | −1,00 |
+| 09/12 16:15 | [VWAP](bandas-de-vwap) | venda | stop | **−872** | −1,00 |
 | 09/12 15:45 | [Donchian](donchian-com-medias) | venda | zero | **−15** | −0,03 |
 | 09/12 15:45 | [BB explosão](explosao-da-bollinger) | venda | zerou | **130** | +0,29 |
 | 09/12 12:20 | ⭐ [Duas Médias](reversao-duas-medias) | venda | stop | **−165** | −1,00 |
 | 09/12 10:45 | [Onda](vai-na-onda) | compra | stop | **−872** | −1,00 |
 | 09/12 10:30 | [ADX](adx-da-manha) | compra | stop | **−268** | −1,00 |
 | 09/12 10:20 | [1ª vela 80](primeira-vela-80-min) | venda | stop | **−657** | −1,00 |
-| 09/12 10:15 | [GPS médias](gps-de-medias) | compra | stop | **−444** | −1,00 |
 | 09/12 10:15 | [ADX](adx-da-manha) | compra | stop | **−268** | −1,00 |
+| 09/12 10:15 | [GPS médias](gps-de-medias) | compra | stop | **−444** | −1,00 |
 | 08/12 12:45 | [Tendência](tendencia-forte-do-dia) | venda | stop | **−646** | −1,00 |
 | 08/12 11:15 | [ADX](adx-da-manha) | venda | stop | **−266** | −1,00 |
 | 08/12 11:00 | [ADX](adx-da-manha) | compra | stop | **−266** | −1,00 |
@@ -83,17 +87,6 @@ De 07/12/2026 a 15/12/2026 · **71 operações** · 10% de acerto · **−22.951
 | 08/12 10:15 | [ADX](adx-da-manha) | compra | stop | **−267** | −1,00 |
 | 08/12 09:45 | [Tendência](tendencia-forte-do-dia) | venda | stop | **−646** | −1,00 |
 | 08/12 09:45 | [MACD](macd-na-tendencia) | venda | zero | **−15** | −0,02 |
-| 07/12 16:45 | [Tendência](tendencia-forte-do-dia) | venda | stop | **−641** | −1,00 |
-| 07/12 16:15 | [GPS médias](gps-de-medias) | venda | zerou | **775** | +1,74 |
-| 07/12 16:15 | [Donchian](donchian-com-medias) | venda | zerou | **775** | +1,74 |
-| 07/12 16:15 | [BB explosão](explosao-da-bollinger) | venda | zerou | **740** | +1,66 |
-| 07/12 11:30 | [Onda](vai-na-onda) | compra | stop | **−874** | −1,00 |
-| 07/12 10:45 | [GPS médias](gps-de-medias) | venda | stop | **−445** | −1,00 |
-| 07/12 10:45 | [BB explosão](explosao-da-bollinger) | venda | stop | **−445** | −1,00 |
-| 07/12 10:15 | [ADX](adx-da-manha) | venda | stop | **−272** | −1,00 |
-| 07/12 10:00 | [Onda](vai-na-onda) | compra | stop | **−874** | −1,00 |
-| 07/12 09:05 | [Extremos sem](extremos-da-semana-virada) | compra | stop (virada) | **−874** | −1,00 |
-| 07/12 09:03 | [Extremos sem](extremos-da-semana-virada) | venda | stop | **−874** | −1,00 |
 
 ## Por ano
 
@@ -102,16 +95,16 @@ De 07/12/2026 a 15/12/2026 · **71 operações** · 10% de acerto · **−22.951
 | 2021 | 407 · 22,4% | +805 · 251 pts | 3,21 | **−14,6 pts** · −0,09 R | −5.941 pts · −R\$ 1.188 |
 | 2022 | 2758 · 26,8% | +901 · 259 pts | 3,48 | **51,6 pts** · +0,19 R | 142.320 pts · R\$ 28.464 |
 | 2023 | 2813 · 27,1% | +733 · 232 pts | 3,16 | **29,5 pts** · +0,13 R | 82.899 pts · R\$ 16.580 |
-| 2024 | 2835 · 28,1% | +638 · 202 pts | 3,16 | **34,0 pts** · +0,14 R | 96.380 pts · R\$ 19.276 |
-| 2025 | 2684 · 28,7% | +807 · 250 pts | 3,22 | **52,8 pts** · +0,23 R | 141.821 pts · R\$ 28.364 |
-| 2026 | 2621 · 25,8% | +1.365 · 390 pts | 3,50 | **63,7 pts** · +0,19 R | 166.946 pts · R\$ 33.389 |
-| **Tudo** | 14118 · 27,2% | +874 · 265 pts | 3,30 | **44,2 pts** · +0,17 R | 624.424 pts · R\$ 124.885 |
+| 2024 | 2837 · 28,2% | +636 · 202 pts | 3,14 | **33,8 pts** · +0,14 R | 95.815 pts · R\$ 19.163 |
+| 2025 | 2683 · 28,5% | +812 · 250 pts | 3,25 | **52,6 pts** · +0,23 R | 141.111 pts · R\$ 28.222 |
+| 2026 | 2625 · 25,8% | +1.365 · 390 pts | 3,50 | **62,9 pts** · +0,19 R | 165.234 pts · R\$ 33.047 |
+| **Tudo** | 14123 · 27,1% | +875 · 265 pts | 3,30 | **44,0 pts** · +0,17 R | 621.437 pts · R\$ 124.287 |
 
 *Taxa de acerto = operações no lucro ÷ total. Payoff = ganho médio ÷ perda média. **Expectativa matemática** = quanto a operação rende em média (acerto × ganho médio − erro × perda média); em **R** é o mesmo em múltiplos do risco (stop + custo), que é o que o tamanho de 1% usa. Lucro total em pontos, já com o custo de 15 pontos por operação.*
 
 ## Por mês
 
-> [!example]- 2026 — 2621 operações · 166.946 pts · +494,16 R
+> [!example]- 2026 — 2625 operações · 165.234 pts · +490,90 R
 > | Mês | Operações | Acerto | Payoff | Expectativa (R) | Pontos |
 > |---|---|---|---|---|---|
 > | jan/2026 | 254 | 28% | 4,21 | +0,45 | **36.206** |
@@ -125,17 +118,17 @@ De 07/12/2026 a 15/12/2026 · **71 operações** · 10% de acerto · **−22.951
 > | set/2026 | 246 | 22% | 3,48 | +0,11 | **278** |
 > | out/2026 | 223 | 22% | 3,48 | +0,05 | **−3.872** |
 > | nov/2026 | 195 | 27% | 4,08 | +0,41 | **26.030** |
-> | dez/2026 | 102 | 14% | 3,01 | −0,45 | **−21.320** |
+> | dez/2026 | 106 | 13% | 3,03 | −0,46 | **−23.031** |
 
-> [!example]- 2025 — 2684 operações · 141.821 pts · +614,49 R
+> [!example]- 2025 — 2683 operações · 141.111 pts · +613,92 R
 > | Mês | Operações | Acerto | Payoff | Expectativa (R) | Pontos |
 > |---|---|---|---|---|---|
-> | jan/2025 | 239 | 34% | 3,34 | +0,44 | **26.174** |
+> | jan/2025 | 238 | 34% | 3,34 | +0,44 | **25.464** |
 > | fev/2025 | 230 | 30% | 3,53 | +0,29 | **19.731** |
 > | mar/2025 | 218 | 34% | 3,77 | +0,54 | **33.235** |
 > | abr/2025 | 244 | 16% | 3,04 | −0,27 | **−29.064** |
 > | mai/2025 | 213 | 35% | 3,68 | +0,65 | **34.082** |
-> | jun/2025 | 224 | 30% | 2,27 | +0,04 | **−1.225** |
+> | jun/2025 | 224 | 28% | 2,53 | +0,04 | **−1.225** |
 > | jul/2025 | 234 | 23% | 3,67 | +0,09 | **3.159** |
 > | ago/2025 | 215 | 38% | 3,93 | +0,66 | **41.985** |
 > | set/2025 | 228 | 21% | 2,82 | −0,13 | **−11.418** |
@@ -143,14 +136,14 @@ De 07/12/2026 a 15/12/2026 · **71 operações** · 10% de acerto · **−22.951
 > | nov/2025 | 176 | 32% | 4,19 | +0,57 | **27.346** |
 > | dez/2025 | 232 | 22% | 3,12 | −0,02 | **−5.002** |
 
-> [!example]- 2024 — 2835 operações · 96.380 pts · +391,27 R
+> [!example]- 2024 — 2837 operações · 95.815 pts · +388,46 R
 > | Mês | Operações | Acerto | Payoff | Expectativa (R) | Pontos |
 > |---|---|---|---|---|---|
 > | jan/2024 | 252 | 29% | 3,47 | +0,25 | **15.408** |
 > | fev/2024 | 196 | 38% | 3,55 | +0,55 | **28.444** |
-> | mar/2024 | 226 | 25% | 2,75 | −0,03 | **−2.189** |
-> | abr/2024 | 309 | 26% | 2,78 | +0,01 | **−640** |
-> | mai/2024 | 240 | 26% | 2,45 | −0,08 | **−4.966** |
+> | mar/2024 | 226 | 26% | 2,68 | −0,03 | **−2.189** |
+> | abr/2024 | 310 | 26% | 2,73 | +0,00 | **−904** |
+> | mai/2024 | 241 | 26% | 2,44 | −0,09 | **−5.266** |
 > | jun/2024 | 247 | 27% | 3,01 | +0,07 | **3.694** |
 > | jul/2024 | 247 | 27% | 2,62 | +0,03 | **−1.523** |
 > | ago/2024 | 258 | 33% | 3,26 | +0,32 | **19.626** |
@@ -200,67 +193,71 @@ De 07/12/2026 a 15/12/2026 · **71 operações** · 10% de acerto · **−22.951
 
 ## Baixar todas as operações
 
-A lista completa, desde o começo, para conferir fora do site: [**planilha (.xlsx)**](setups/operacoes.xlsx) (794 KB) · [**PDF**](setups/operacoes.pdf) (1.531 KB).
+A lista completa, desde o começo, para conferir fora do site: [**planilha (.xlsx)**](setups/operacoes.xlsx) (795 KB) · [**PDF**](setups/operacoes.pdf) (1.531 KB).
 
 *A planilha tem três abas: todas as operações, o resumo por ano e o resumo por mês.*
 
 ## Dia a dia
 
-Os **últimos 30 pregões com operação** (03/11/2026 a 15/12/2026, 297 operações), um bloco por mês, do mais recente para o mais antigo. O histórico completo — todas as operações desde 2021 — está nos arquivos acima; os resumos por ano e por mês desta página cobrem todo o período.
+Os **últimos 30 pregões com operação** (04/11/2026 a 16/12/2026, 292 operações), um bloco por mês, do mais recente para o mais antigo. O histórico completo — todas as operações desde 2021 — está nos arquivos acima; os resumos por ano e por mês desta página cobrem todo o período.
 
-> [!example]- dez/2026 — 102 operações · −21.320 pts · 14% de acerto
+> [!example]- dez/2026 — 106 operações · −23.031 pts · 13% de acerto
 > | Dia e hora | Setup | Lado | Saída | Pontos | R |
 > |---|---|---|---|---|---|
+> | 16/12 16:00 | Onda | C | zerou | **−210** | −0,26 |
+> | 16/12 16:00 | GPS médias | C | stop | **−418** | −1,00 |
+> | 16/12 10:45 | ADX | C | stop | **−264** | −1,00 |
+> | 16/12 10:00 | Onda | C | stop | **−820** | −1,00 |
 > | 15/12 11:15 | Onda | V | stop | **−843** | −1,00 |
-> | 15/12 11:00 | GPS médias | V | stop | **−429** | −1,00 |
-> | 15/12 11:00 | Donchian | V | stop | **−429** | −1,00 |
 > | 15/12 11:00 | BB explosão | V | stop | **−429** | −1,00 |
+> | 15/12 11:00 | Donchian | V | stop | **−429** | −1,00 |
+> | 15/12 11:00 | GPS médias | V | stop | **−429** | −1,00 |
 > | 15/12 10:45 | ADX | V | stop | **−261** | −1,00 |
 > | 15/12 10:30 | ADX | C | stop | **−261** | −1,00 |
 > | 15/12 10:20 | 1ª vela 80 | V | stop | **−635** | −1,00 |
 > | 15/12 10:15 | ADX | V | stop | **−260** | −1,00 |
-> | 15/12 10:15 | GPS médias | V | stop | **−429** | −1,00 |
 > | 15/12 10:15 | BB explosão | V | stop | **−429** | −1,00 |
-> | 14/12 15:00 | GPS médias | V | stop | **−442** | −1,00 |
-> | 14/12 15:00 | Donchian | V | stop | **−442** | −1,00 |
-> | 14/12 15:00 | Tendência | V | stop | **−637** | −1,00 |
+> | 15/12 10:15 | GPS médias | V | stop | **−429** | −1,00 |
 > | 14/12 15:00 | BB explosão | V | zerou | **−270** | −0,61 |
+> | 14/12 15:00 | GPS médias | V | stop | **−442** | −1,00 |
+> | 14/12 15:00 | Tendência | V | stop | **−637** | −1,00 |
+> | 14/12 15:00 | Donchian | V | stop | **−442** | −1,00 |
 > | 14/12 14:45 | MACD | V | zero | **−15** | −0,02 |
 > | 14/12 14:45 | Onda | V | zerou | **−105** | −0,12 |
-> | 14/12 11:00 | ⭐ IFR | V | stop | **−343** | −1,00 |
 > | 14/12 11:00 | Tendência | V | stop | **−637** | −1,00 |
 > | 14/12 11:00 | MACD | V | stop | **−869** | −1,00 |
-> | 14/12 10:30 | GPS médias | V | stop | **−442** | −1,00 |
+> | 14/12 11:00 | ⭐ IFR | V | stop | **−343** | −1,00 |
 > | 14/12 10:30 | BB explosão | V | stop | **−442** | −1,00 |
-> | 14/12 10:15 | ADX | V | stop | **−262** | −1,00 |
+> | 14/12 10:30 | GPS médias | V | stop | **−442** | −1,00 |
 > | 14/12 10:15 | Donchian | V | stop | **−442** | −1,00 |
+> | 14/12 10:15 | ADX | V | stop | **−262** | −1,00 |
 > | 14/12 09:03 | Extremos sem | V | zerou | **1.185** | +1,36 |
-> | 11/12 14:30 | BB explosão | V | stop | **−440** | −1,00 |
 > | 11/12 14:30 | ⭐ Bollinger | V | stop | **−372** | −1,00 |
-> | 11/12 14:30 | Donchian | V | stop | **−440** | −1,00 |
 > | 11/12 14:30 | GPS médias | V | stop | **−440** | −1,00 |
+> | 11/12 14:30 | Donchian | V | stop | **−440** | −1,00 |
+> | 11/12 14:30 | BB explosão | V | stop | **−440** | −1,00 |
 > | 11/12 10:45 | Onda | V | zerou | **730** | +0,84 |
 > | 10/12 15:45 | Donchian | V | stop | **−439** | −1,00 |
 > | 10/12 15:00 | Tendência | V | zerou | **−90** | −0,14 |
-> | 10/12 12:00 | Donchian | V | stop | **−439** | −1,00 |
 > | 10/12 12:00 | Tendência | V | stop | **−633** | −1,00 |
+> | 10/12 12:00 | Donchian | V | stop | **−439** | −1,00 |
 > | 10/12 11:00 | ADX | V | stop | **−264** | −1,00 |
-> | 10/12 10:45 | Donchian | V | stop | **−439** | −1,00 |
 > | 10/12 10:45 | ADX | V | stop | **−265** | −1,00 |
+> | 10/12 10:45 | Donchian | V | stop | **−439** | −1,00 |
 > | 10/12 10:30 | ADX | V | stop | **−265** | −1,00 |
 > | 10/12 10:20 | 1ª vela 80 | V | zerou | **1.210** | +1,86 |
 > | 10/12 10:15 | ADX | C | stop | **−265** | −1,00 |
-> | 09/12 16:15 | VWAP | V | stop | **−872** | −1,00 |
-> | 09/12 16:15 | ⭐ Bollinger | V | stop | **−375** | −1,00 |
 > | 09/12 16:15 | GPS médias | V | stop | **−444** | −1,00 |
+> | 09/12 16:15 | ⭐ Bollinger | V | stop | **−375** | −1,00 |
+> | 09/12 16:15 | VWAP | V | stop | **−872** | −1,00 |
 > | 09/12 15:45 | Donchian | V | zero | **−15** | −0,03 |
 > | 09/12 15:45 | BB explosão | V | zerou | **130** | +0,29 |
 > | 09/12 12:20 | ⭐ Duas Médias | V | stop | **−165** | −1,00 |
 > | 09/12 10:45 | Onda | C | stop | **−872** | −1,00 |
 > | 09/12 10:30 | ADX | C | stop | **−268** | −1,00 |
 > | 09/12 10:20 | 1ª vela 80 | V | stop | **−657** | −1,00 |
-> | 09/12 10:15 | GPS médias | C | stop | **−444** | −1,00 |
 > | 09/12 10:15 | ADX | C | stop | **−268** | −1,00 |
+> | 09/12 10:15 | GPS médias | C | stop | **−444** | −1,00 |
 > | 08/12 12:45 | Tendência | V | stop | **−646** | −1,00 |
 > | 08/12 11:15 | ADX | V | stop | **−266** | −1,00 |
 > | 08/12 11:00 | ADX | C | stop | **−266** | −1,00 |
@@ -272,59 +269,59 @@ Os **últimos 30 pregões com operação** (03/11/2026 a 15/12/2026, 297 operaç
 > | 08/12 09:45 | Tendência | V | stop | **−646** | −1,00 |
 > | 08/12 09:45 | MACD | V | zero | **−15** | −0,02 |
 > | 07/12 16:45 | Tendência | V | stop | **−641** | −1,00 |
-> | 07/12 16:15 | GPS médias | V | zerou | **775** | +1,74 |
 > | 07/12 16:15 | Donchian | V | zerou | **775** | +1,74 |
+> | 07/12 16:15 | GPS médias | V | zerou | **775** | +1,74 |
 > | 07/12 16:15 | BB explosão | V | zerou | **740** | +1,66 |
 > | 07/12 11:30 | Onda | C | stop | **−874** | −1,00 |
-> | 07/12 10:45 | GPS médias | V | stop | **−445** | −1,00 |
 > | 07/12 10:45 | BB explosão | V | stop | **−445** | −1,00 |
+> | 07/12 10:45 | GPS médias | V | stop | **−445** | −1,00 |
 > | 07/12 10:15 | ADX | V | stop | **−272** | −1,00 |
 > | 07/12 10:00 | Onda | C | stop | **−874** | −1,00 |
 > | 07/12 09:05 | Extremos sem | C | stop (virada) | **−874** | −1,00 |
 > | 07/12 09:03 | Extremos sem | V | stop | **−874** | −1,00 |
 > | 04/12 16:15 | Donchian | V | zerou | **430** | +0,97 |
+> | 03/12 14:15 | GPS médias | V | stop | **−431** | −1,00 |
 > | 03/12 14:15 | Tendência | V | stop | **−622** | −1,00 |
+> | 03/12 14:15 | ⭐ IFR | V | stop | **−357** | −1,00 |
 > | 03/12 14:15 | BB explosão | V | stop | **−431** | −1,00 |
 > | 03/12 14:15 | MACD | V | stop | **−848** | −1,00 |
-> | 03/12 14:15 | ⭐ IFR | V | stop | **−357** | −1,00 |
-> | 03/12 14:15 | Donchian | V | stop | **−431** | −1,00 |
-> | 03/12 14:15 | GPS médias | V | stop | **−431** | −1,00 |
 > | 03/12 14:15 | VWAP | V | stop | **−848** | −1,00 |
+> | 03/12 14:15 | Donchian | V | stop | **−431** | −1,00 |
 > | 03/12 10:20 | 1ª vela 80 | C | stop | **−639** | −1,00 |
 > | 03/12 10:00 | Onda | C | stop | **−848** | −1,00 |
 > | 02/12 16:45 | Tendência | V | zerou | **515** | +0,85 |
 > | 02/12 14:15 | Tendência | V | stop | **−609** | −1,00 |
+> | 02/12 11:45 | Tendência | V | stop | **−609** | −1,00 |
 > | 02/12 11:45 | MACD | V | stop | **−831** | −1,00 |
 > | 02/12 11:45 | VWAP | V | stop | **−831** | −1,00 |
-> | 02/12 11:45 | Tendência | V | stop | **−609** | −1,00 |
-> | 02/12 11:30 | BB explosão | V | stop | **−423** | −1,00 |
 > | 02/12 11:30 | Donchian | V | zero | **−15** | −0,04 |
+> | 02/12 11:30 | BB explosão | V | stop | **−423** | −1,00 |
 > | 02/12 11:00 | ADX | C | stop | **−277** | −1,00 |
-> | 02/12 10:45 | BB explosão | V | stop | **−423** | −1,00 |
-> | 02/12 10:45 | ADX | V | stop | **−277** | −1,00 |
-> | 02/12 10:45 | Donchian | V | stop | **−423** | −1,00 |
 > | 02/12 10:45 | GPS médias | V | stop | **−423** | −1,00 |
+> | 02/12 10:45 | BB explosão | V | stop | **−423** | −1,00 |
+> | 02/12 10:45 | Donchian | V | stop | **−423** | −1,00 |
+> | 02/12 10:45 | ADX | V | stop | **−277** | −1,00 |
 > | 02/12 10:45 | ⭐ Bollinger | V | stop | **−357** | −1,00 |
 > | 02/12 10:20 | 1ª vela 80 | V | zerou | **1.815** | +2,90 |
 > | 01/12 15:30 | ⭐ IFR | V | stop | **−367** | −1,00 |
-> | 01/12 14:30 | ⭐ IFR | V | stop | **−368** | −1,00 |
 > | 01/12 14:30 | MACD | V | zerou | **980** | +1,25 |
+> | 01/12 14:30 | ⭐ IFR | V | stop | **−368** | −1,00 |
 > | 01/12 11:30 | MACD | V | stop | **−781** | −1,00 |
 > | 01/12 11:00 | ADX | V | alvo | **2.305** | +8,15 |
 > | 01/12 10:20 | 1ª vela 80 | V | zerou | **4.240** | +7,20 |
 > | 01/12 10:00 | Onda | V | alvo | **3.816** | +4,88 |
 
-> [!example]- nov/2026 — 195 operações · 26.030 pts · 27% de acerto
+> [!example]- nov/2026 — 186 operações · 30.214 pts · 28% de acerto
 > | Dia e hora | Setup | Lado | Saída | Pontos | R |
 > |---|---|---|---|---|---|
-> | 30/11 12:30 | BB explosão | C | stop | **−407** | −1,00 |
-> | 30/11 12:30 | Donchian | C | stop | **−407** | −1,00 |
 > | 30/11 12:30 | Tendência | C | stop | **−587** | −1,00 |
 > | 30/11 12:30 | VWAP | C | zero | **−15** | −0,02 |
+> | 30/11 12:30 | Donchian | C | stop | **−407** | −1,00 |
+> | 30/11 12:30 | BB explosão | C | stop | **−407** | −1,00 |
 > | 30/11 12:16 | ⭐ Pullback | C | stop | **−587** | −1,00 |
-> | 30/11 10:45 | BB explosão | C | stop | **−407** | −1,00 |
 > | 30/11 10:45 | ⭐ Pullback | C | stop | **−587** | −1,00 |
 > | 30/11 10:45 | Donchian | C | stop | **−407** | −1,00 |
+> | 30/11 10:45 | BB explosão | C | stop | **−407** | −1,00 |
 > | 30/11 10:45 | GPS médias | C | stop | **−407** | −1,00 |
 > | 27/11 11:45 | Onda | V | zerou | **2.500** | +3,46 |
 > | 27/11 11:00 | ⭐ IFR | C | stop | **−381** | −1,00 |
@@ -335,31 +332,31 @@ Os **últimos 30 pregões com operação** (03/11/2026 a 15/12/2026, 297 operaç
 > | 26/11 15:15 | Tendência | C | alvo | **1.642** | +3,59 |
 > | 26/11 13:15 | VWAP | C | stop | **−621** | −1,00 |
 > | 26/11 12:30 | VWAP | C | zero | **−15** | −0,02 |
-> | 26/11 11:15 | ADX | C | stop | **−277** | −1,00 |
-> | 26/11 11:15 | ⭐ IFR | C | stop | **−365** | −1,00 |
-> | 26/11 11:15 | VWAP | C | zero | **−15** | −0,02 |
 > | 26/11 11:15 | Tendência | C | stop | **−457** | −1,00 |
+> | 26/11 11:15 | ADX | C | stop | **−277** | −1,00 |
+> | 26/11 11:15 | VWAP | C | zero | **−15** | −0,02 |
+> | 26/11 11:15 | ⭐ IFR | C | stop | **−365** | −1,00 |
 > | 26/11 11:15 | Onda | C | stop | **−621** | −1,00 |
 > | 26/11 10:45 | MACD | C | zero | **−15** | −0,02 |
 > | 26/11 10:23 | Extremos sem | V | stop (virada) | **−621** | −1,00 |
 > | 26/11 10:20 | 1ª vela 80 | C | zero | **−15** | −0,03 |
 > | 26/11 10:18 | Extremos sem | C | stop | **−621** | −1,00 |
+> | 26/11 10:15 | VWAP | C | alvo | **1.804** | +2,90 |
 > | 26/11 10:15 | ADX | C | alvo | **2.230** | +8,14 |
 > | 26/11 10:15 | Tendência | C | alvo | **1.642** | +3,59 |
+> | 26/11 10:15 | Donchian | C | alvo | **3.775** | +11,86 |
+> | 26/11 10:15 | ⭐ IFR | C | alvo | **1.712** | +4,75 |
 > | 26/11 10:15 | BB explosão | C | zerou | **2.410** | +7,57 |
 > | 26/11 10:15 | GPS médias | C | alvo | **3.775** | +11,86 |
-> | 26/11 10:15 | VWAP | C | alvo | **1.804** | +2,90 |
-> | 26/11 10:15 | ⭐ IFR | C | alvo | **1.712** | +4,75 |
-> | 26/11 10:15 | Donchian | C | alvo | **3.775** | +11,86 |
 > | 26/11 10:00 | Onda | C | alvo | **3.017** | +4,86 |
 > | 26/11 09:30 | MACD | C | alvo | **3.017** | +4,86 |
 > | 26/11 09:30 | Tendência | C | alvo | **1.642** | +3,59 |
 > | 26/11 09:15 | Quinta | C | alvo | **591** | +0,95 |
-> | 25/11 15:30 | VWAP | C | zero | **−15** | −0,03 |
 > | 25/11 15:30 | Tendência | C | zerou | **−140** | −0,32 |
 > | 25/11 15:30 | ⭐ IFR | C | stop | **−351** | −1,00 |
-> | 25/11 15:30 | Donchian | C | stop | **−303** | −1,00 |
+> | 25/11 15:30 | VWAP | C | zero | **−15** | −0,03 |
 > | 25/11 15:30 | BB explosão | C | stop | **−303** | −1,00 |
+> | 25/11 15:30 | Donchian | C | stop | **−303** | −1,00 |
 > | 25/11 14:15 | GPS médias | C | zerou | **640** | +2,11 |
 > | 25/11 14:15 | Onda | C | zerou | **640** | +1,08 |
 > | 24/11 14:30 | VWAP | V | zero | **−15** | −0,03 |
@@ -367,33 +364,33 @@ Os **últimos 30 pregões com operação** (03/11/2026 a 15/12/2026, 297 operaç
 > | 24/11 12:06 | ⭐ Duas Médias | V | alvo | **1.985** | +12,03 |
 > | 24/11 11:45 | MACD | C | stop | **−578** | −1,00 |
 > | 24/11 11:15 | ADX | C | stop | **−267** | −1,00 |
-> | 24/11 11:00 | ADX | C | stop | **−267** | −1,00 |
 > | 24/11 11:00 | MACD | C | zero | **−15** | −0,03 |
+> | 24/11 11:00 | ADX | C | stop | **−267** | −1,00 |
 > | 24/11 10:45 | GPS médias | C | stop | **−296** | −1,00 |
 > | 24/11 10:00 | Onda | C | stop | **−578** | −1,00 |
 > | 23/11 14:45 | Tendência | V | stop | **−432** | −1,00 |
 > | 23/11 14:45 | MACD | V | stop | **−587** | −1,00 |
 > | 23/11 14:45 | VWAP | V | stop | **−587** | −1,00 |
 > | 23/11 11:15 | Onda | C | stop | **−587** | −1,00 |
-> | 23/11 10:30 | Onda | V | stop | **−587** | −1,00 |
 > | 23/11 10:30 | MACD | V | stop | **−587** | −1,00 |
 > | 23/11 10:30 | Fibo 50% | V | stop | **−1.587** | −1,00 |
-> | 23/11 10:15 | BB explosão | V | stop | **−301** | −1,00 |
-> | 23/11 10:15 | ADX | V | stop | **−264** | −1,00 |
-> | 23/11 10:15 | GPS médias | V | stop | **−301** | −1,00 |
+> | 23/11 10:30 | Onda | V | stop | **−587** | −1,00 |
 > | 23/11 10:15 | ⭐ IFR | V | stop | **−347** | −1,00 |
+> | 23/11 10:15 | GPS médias | V | stop | **−301** | −1,00 |
+> | 23/11 10:15 | ADX | V | stop | **−264** | −1,00 |
+> | 23/11 10:15 | BB explosão | V | stop | **−301** | −1,00 |
 > | 19/11 15:15 | MACD | V | zero | **−15** | −0,03 |
 > | 19/11 15:15 | VWAP | V | zero | **−15** | −0,03 |
-> | 19/11 14:15 | ⭐ IFR | V | stop | **−350** | −1,00 |
 > | 19/11 14:15 | Onda | V | stop | **−591** | −1,00 |
 > | 19/11 14:15 | MACD | V | stop | **−591** | −1,00 |
+> | 19/11 14:15 | ⭐ IFR | V | stop | **−350** | −1,00 |
 > | 19/11 14:00 | Donchian | V | stop | **−303** | −1,00 |
 > | 19/11 13:00 | Tendência | V | zerou | **505** | +1,16 |
 > | 19/11 12:45 | VWAP | V | zero | **−15** | −0,03 |
 > | 19/11 12:15 | Donchian | V | stop | **−303** | −1,00 |
 > | 19/11 12:15 | VWAP | V | stop | **−591** | −1,00 |
-> | 19/11 12:15 | Tendência | V | stop | **−435** | −1,00 |
 > | 19/11 12:15 | BB explosão | V | stop | **−303** | −1,00 |
+> | 19/11 12:15 | Tendência | V | stop | **−435** | −1,00 |
 > | 19/11 12:00 | ⭐ Pullback | V | zerou | **1.570** | +3,61 |
 > | 19/11 11:15 | GPS médias | C | stop | **−303** | −1,00 |
 > | 19/11 10:45 | GPS médias | C | stop | **−303** | −1,00 |
@@ -403,8 +400,8 @@ Os **últimos 30 pregões com operação** (03/11/2026 a 15/12/2026, 297 operaç
 > | 18/11 16:15 | MACD | V | zero | **−15** | −0,02 |
 > | 18/11 14:15 | ⭐ IFR | V | stop | **−352** | −1,00 |
 > | 18/11 14:15 | MACD | V | stop | **−639** | −1,00 |
-> | 18/11 12:30 | Donchian | V | zerou | **845** | +2,58 |
 > | 18/11 12:30 | VWAP | V | zerou | **555** | +0,87 |
+> | 18/11 12:30 | Donchian | V | zerou | **845** | +2,58 |
 > | 18/11 12:30 | Tendência | V | zerou | **845** | +1,80 |
 > | 18/11 12:15 | BB explosão | V | zerou | **935** | +2,86 |
 > | 18/11 09:01 | Extremos sem | V | stop | **−639** | −1,00 |
@@ -412,13 +409,13 @@ Os **últimos 30 pregões com operação** (03/11/2026 a 15/12/2026, 297 operaç
 > | 17/11 16:00 | VWAP | V | zerou | **215** | +0,33 |
 > | 17/11 16:00 | Donchian | V | stop | **−332** | −1,00 |
 > | 17/11 15:45 | ⭐ Bollinger | V | stop | **−281** | −1,00 |
-> | 17/11 15:45 | GPS médias | V | zerou | **−205** | −0,62 |
 > | 17/11 15:45 | BB explosão | V | zerou | **330** | +0,99 |
+> | 17/11 15:45 | GPS médias | V | zerou | **−205** | −0,62 |
 > | 17/11 12:30 | Tendência | C | stop | **−478** | −1,00 |
 > | 17/11 11:45 | BB explosão | C | stop | **−332** | −1,00 |
+> | 17/11 11:45 | Tendência | C | stop | **−478** | −1,00 |
 > | 17/11 11:45 | VWAP | C | zero | **−15** | −0,02 |
 > | 17/11 11:45 | Donchian | C | stop | **−332** | −1,00 |
-> | 17/11 11:45 | Tendência | C | stop | **−478** | −1,00 |
 > | 17/11 11:15 | ADX | V | stop | **−273** | −1,00 |
 > | 17/11 11:00 | GPS médias | C | stop | **−332** | −1,00 |
 > | 17/11 11:00 | ADX | C | stop | **−274** | −1,00 |
@@ -431,43 +428,43 @@ Os **últimos 30 pregões com operação** (03/11/2026 a 15/12/2026, 297 operaç
 > | 16/11 15:45 | MACD | V | zerou | **−705** | −0,88 |
 > | 16/11 14:15 | ⭐ IFR | V | zerou | **25** | +0,07 |
 > | 16/11 11:45 | VWAP | V | zerou | **1.100** | +1,38 |
-> | 16/11 11:30 | MACD | V | zero | **−15** | −0,02 |
 > | 16/11 11:30 | Tendência | V | zerou | **950** | +1,62 |
+> | 16/11 11:30 | MACD | V | zero | **−15** | −0,02 |
 > | 16/11 11:00 | Onda | V | zerou | **1.470** | +1,84 |
-> | 16/11 10:45 | GPS médias | V | zerou | **1.605** | +3,94 |
 > | 16/11 10:45 | BB explosão | V | zerou | **2.235** | +5,49 |
 > | 16/11 10:45 | Donchian | V | zerou | **1.605** | +3,94 |
+> | 16/11 10:45 | GPS médias | V | zerou | **1.605** | +3,94 |
 > | 16/11 10:30 | ADX | V | alvo | **2.233** | +8,14 |
 > | 13/11 13:00 | Tendência | C | stop | **−596** | −1,00 |
 > | 13/11 12:00 | Tendência | C | stop | **−596** | −1,00 |
 > | 13/11 12:00 | Donchian | C | stop | **−413** | −1,00 |
 > | 13/11 11:49 | ⭐ Pullback | C | zerou | **150** | +0,25 |
 > | 13/11 10:45 | ⭐ IFR | C | stop | **−362** | −1,00 |
-> | 13/11 10:30 | Donchian | C | stop | **−413** | −1,00 |
 > | 13/11 10:30 | Onda | C | zerou | **580** | +0,71 |
+> | 13/11 10:30 | Donchian | C | stop | **−413** | −1,00 |
 > | 13/11 10:15 | ADX | C | stop | **−275** | −1,00 |
-> | 13/11 10:15 | BB explosão | C | zerou | **650** | +1,57 |
 > | 13/11 10:15 | GPS médias | C | zerou | **805** | +1,95 |
+> | 13/11 10:15 | BB explosão | C | zerou | **650** | +1,57 |
 > | 12/11 10:15 | ⭐ IFR | V | stop | **−359** | −1,00 |
-> | 12/11 10:15 | ADX | V | stop | **−273** | −1,00 |
-> | 12/11 10:15 | BB explosão | V | stop | **−430** | −1,00 |
 > | 12/11 10:15 | GPS médias | V | stop | **−430** | −1,00 |
 > | 12/11 10:15 | Donchian | V | stop | **−430** | −1,00 |
+> | 12/11 10:15 | ADX | V | stop | **−273** | −1,00 |
+> | 12/11 10:15 | BB explosão | V | stop | **−430** | −1,00 |
 > | 12/11 09:28 | Quinta | V | stop | **−845** | −1,00 |
 > | 11/11 10:45 | ⭐ IFR | C | stop | **−364** | −1,00 |
 > | 11/11 10:20 | 1ª vela 80 | C | zero | **−15** | −0,02 |
-> | 11/11 10:15 | BB explosão | C | zerou | **−55** | −0,12 |
-> | 11/11 10:15 | Onda | C | zerou | **−515** | −0,59 |
-> | 11/11 10:15 | ADX | C | stop | **−276** | −1,00 |
-> | 11/11 10:15 | GPS médias | C | stop | **−447** | −1,00 |
 > | 11/11 10:15 | Donchian | C | stop | **−447** | −1,00 |
+> | 11/11 10:15 | ADX | C | stop | **−276** | −1,00 |
+> | 11/11 10:15 | BB explosão | C | zerou | **−55** | −0,12 |
+> | 11/11 10:15 | GPS médias | C | stop | **−447** | −1,00 |
+> | 11/11 10:15 | Onda | C | zerou | **−515** | −0,59 |
 > | 10/11 10:30 | ADX | V | stop | **−277** | −1,00 |
 > | 10/11 10:20 | 1ª vela 80 | C | stop | **−676** | −1,00 |
-> | 10/11 10:15 | ⭐ IFR | C | stop | **−365** | −1,00 |
 > | 10/11 10:15 | Donchian | C | stop | **−456** | −1,00 |
-> | 10/11 10:15 | ADX | C | stop | **−278** | −1,00 |
-> | 09/11 15:00 | VWAP | C | zerou | **650** | +0,73 |
+> | 10/11 10:15 | ⭐ IFR | C | stop | **−365** | −1,00 |
+> | 10/11 10:15 | ADX | C | stop | **−277** | −1,00 |
 > | 09/11 15:00 | ⭐ IFR | C | zerou | **1.245** | +3,45 |
+> | 09/11 15:00 | VWAP | C | zerou | **650** | +0,73 |
 > | 09/11 14:15 | ⭐ IFR | C | stop | **−361** | −1,00 |
 > | 09/11 14:15 | MACD | C | zerou | **995** | +1,12 |
 > | 09/11 13:45 | VWAP | C | zero | **−15** | −0,02 |
@@ -477,16 +474,16 @@ Os **últimos 30 pregões com operação** (03/11/2026 a 15/12/2026, 297 operaç
 > | 09/11 11:15 | ADX | C | stop | **−272** | −1,00 |
 > | 09/11 11:00 | ADX | V | stop | **−272** | −1,00 |
 > | 09/11 10:45 | ⭐ Duas Médias | V | stop | **−165** | −1,00 |
-> | 09/11 10:30 | ADX | C | stop | **−272** | −1,00 |
 > | 09/11 10:30 | Donchian | C | stop | **−452** | −1,00 |
 > | 09/11 10:30 | ⭐ IFR | C | stop | **−358** | −1,00 |
-> | 09/11 10:15 | GPS médias | C | zerou | **2.860** | +6,32 |
+> | 09/11 10:30 | ADX | C | stop | **−272** | −1,00 |
 > | 09/11 10:15 | BB explosão | C | zerou | **2.265** | +5,01 |
+> | 09/11 10:15 | GPS médias | C | zerou | **2.860** | +6,32 |
 > | 09/11 09:03 | Extremos sem | C | zerou | **3.200** | +3,60 |
 > | 06/11 11:15 | ADX | C | zerou | **1.800** | +6,71 |
 > | 06/11 10:45 | ADX | V | stop | **−268** | −1,00 |
-> | 06/11 10:30 | Onda | C | zerou | **2.105** | +2,39 |
 > | 06/11 10:30 | ADX | C | stop | **−268** | −1,00 |
+> | 06/11 10:30 | Onda | C | zerou | **2.105** | +2,39 |
 > | 05/11 14:15 | Tendência | V | stop | **−645** | −1,00 |
 > | 05/11 14:15 | MACD | V | zerou | **870** | +0,99 |
 > | 05/11 14:00 | VWAP | V | zero | **−15** | −0,02 |
@@ -503,14 +500,5 @@ Os **últimos 30 pregões com operação** (03/11/2026 a 15/12/2026, 297 operaç
 > | 04/11 10:15 | ⭐ IFR | C | stop | **−354** | −1,00 |
 > | 04/11 10:15 | ADX | C | stop | **−269** | −1,00 |
 > | 04/11 10:15 | GPS médias | C | stop | **−465** | −1,00 |
-> | 03/11 11:32 | Extremos sem | C | stop (virada) | **−908** | −1,00 |
-> | 03/11 11:30 | Onda | V | zerou | **−810** | −0,89 |
-> | 03/11 11:30 | MACD | V | zero | **−15** | −0,02 |
-> | 03/11 11:19 | Extremos sem | V | stop | **−908** | −1,00 |
-> | 03/11 11:15 | ADX | V | stop | **−266** | −1,00 |
-> | 03/11 11:00 | Tendência | V | zerou | **−330** | −0,50 |
-> | 03/11 10:15 | ADX | C | stop | **−267** | −1,00 |
-> | 03/11 09:15 | MACD | V | zero | **−15** | −0,02 |
-> | 03/11 09:15 | Tendência | V | stop | **−666** | −1,00 |
 
 *Leitura educacional baseada em backtest. Não é recomendação de investimento.*

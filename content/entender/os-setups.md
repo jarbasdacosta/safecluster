@@ -1,6 +1,6 @@
 ---
 title: 2 · Os setups, um por um
-date: 2026-12-15
+date: 2026-12-16
 description: "As regras de cada setup e a ficha completa"
 tags: [entender]
 ---
@@ -22,7 +22,7 @@ Cada medida responde a uma pergunta diferente. Nenhuma delas sozinha diz se o se
 |---|---|---|
 | **[Operações](glossario#operações)** | Com que frequência a regra dispara | 1.345 em 5,1 anos (262 por ano) |
 | **[Taxa de acerto](glossario#taxa-de-acerto)** | De cada 100 operações, quantas dão certo | 20% |
-| **[Payoff](glossario#payoff)** | Quando dá certo, ganha quantas vezes o que perde quando dá errado | 5,36× |
+| **[Payoff](glossario#payoff)** | Quando dá certo, ganha quantas vezes o que perde quando dá errado | 5,38× |
 | **[Expectativa](glossario#expectativa)** | Juntando as duas: ganha ou perde, por operação | 0,21 do valor arriscado |
 | **[Fator de lucro](glossario#fator-de-lucro)** | Para cada real perdido, quantos foram ganhos | 1,31× |
 | **[Pior queda](glossario#pior-queda)** | Quanto devolveu do melhor momento | -26% |
@@ -40,23 +40,23 @@ Arriscando **1% do capital por operação**, partindo de R\$ 100.000. Clique no 
 
 | Setup | Ops/ano | Acerto | Payoff | Expect. | Virou | Por ano | Pior queda | Cauda |
 |---|---|---|---|---|---|---|---|---|
-| [Donchian com Médias](../setups/donchian-com-medias) | 262 | 20% | 5,36 | 0,21 | R\$ 1.133.171 | +60% | -26% | -36% |
-| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 348 | 34% | 2,30 | 0,13 | R\$ 766.726 | +49% | -26% | -35% |
-| [GPS de Médias](../setups/gps-de-medias) | 245 | 23% | 4,20 | 0,19 | R\$ 697.353 | +46% | -25% | -40% |
-| [IFR de Tendência](../setups/ifr-de-tendencia) | 154 | 32% | 2,94 | 0,26 | R\$ 631.907 | +43% | -12% | -23% |
-| [ADX da Manhã](../setups/adx-da-manha) | 358 | 18% | 5,23 | 0,13 | R\$ 599.126 | +42% | -35% | -50% |
-| [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 32 | 22% | 8,33 | 1,11 | R\$ 521.347 | +38% | -15% | -17% |
+| [Donchian com Médias](../setups/donchian-com-medias) | 262 | 20% | 5,38 | 0,21 | R\$ 1.133.171 | +60% | -26% | -36% |
+| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 347 | 34% | 2,31 | 0,13 | R\$ 766.726 | +49% | -26% | -36% |
+| [GPS de Médias](../setups/gps-de-medias) | 245 | 23% | 4,22 | 0,19 | R\$ 690.420 | +46% | -25% | -44% |
+| [IFR de Tendência](../setups/ifr-de-tendencia) | 154 | 32% | 2,96 | 0,26 | R\$ 631.907 | +43% | -12% | -23% |
+| [ADX da Manhã](../setups/adx-da-manha) | 358 | 18% | 5,23 | 0,13 | R\$ 593.165 | +41% | -35% | -55% |
+| [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 32 | 22% | 8,31 | 1,09 | R\$ 511.839 | +37% | -15% | -17% |
 | [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | 51 | 36% | 3,42 | 0,59 | R\$ 433.627 | +33% | -9% | -14% |
 | [Primeira Vela de 80 Minutos](../setups/primeira-vela-80-min) ⚠️ | 95 | 22% | 5,45 | 0,31 | R\$ 388.078 | +30% | -18% | -22% |
-| [Vai na Onda](../setups/vai-na-onda) | 235 | 35% | 2,15 | 0,11 | R\$ 309.636 | +25% | -27% | -30% |
+| [Vai na Onda](../setups/vai-na-onda) | 236 | 35% | 2,15 | 0,11 | R\$ 305.927 | +24% | -27% | -31% |
 | [Explosão da Bollinger](../setups/explosao-da-bollinger) | 239 | 26% | 3,29 | 0,12 | R\$ 297.537 | +24% | -37% | -45% |
 | [MACD na Tendência](../setups/macd-na-tendencia) | 179 | 22% | 4,74 | 0,13 | R\$ 282.343 | +22% | -12% | -23% |
-| [Pullback na Média](../setups/pullback-na-media) | 60 | 38% | 2,38 | 0,28 | R\$ 218.833 | +16% | -12% | -15% |
+| [Pullback na Média](../setups/pullback-na-media) | 60 | 38% | 2,35 | 0,28 | R\$ 217.042 | +16% | -12% | -16% |
 | [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | 116 | 36% | 2,21 | 0,14 | R\$ 201.415 | +15% | -23% | -25% |
 | [Bandas de VWAP](../setups/bandas-de-vwap) | 308 | 25% | 3,30 | 0,04 | R\$ 163.719 | +10% | -27% | -28% |
 | [Primeira Vela de Quinta](../setups/primeira-vela-de-quinta) ⚠️ | 22 | 63% | 0,93 | 0,21 | R\$ 125.274 | +4% | -6% | -7% |
-| [Pullback no 50% do dia](../setups/fibo-50-do-dia) | 44 | 42% | 1,87 | 0,07 | R\$ 116.533 | +3% | -4% | -7% |
-| *CDI (sem operar nada)* | — | — | — | — | R\$ 183.988 | +13% | — | — |
+| [Pullback no 50% do dia](../setups/fibo-50-do-dia) | 44 | 41% | 1,88 | 0,07 | R\$ 116.017 | +3% | -4% | -7% |
+| *CDI (sem operar nada)* | — | — | — | — | R\$ 184.081 | +13% | — | — |
 | *Ibovespa comprado e parado (BOVA11)* | — | — | — | — | R\$ 197.252 | +14% | -21% | — |
 
 As duas últimas linhas são as referências: o dinheiro parado na renda fixa e o dinheiro comprado no índice sem operar. Um setup que não bate a primeira não vale o trabalho.
@@ -95,7 +95,7 @@ Esta tabela não é sobre quanto cada setup rende. É sobre **se a promessa de r
 O extremo de cima é claro: as combinações que incluem `tendencia-forte-do-dia` caem 5 pontos a mais do que as que não o incluem.
 
 > [!example] E o que fizemos com essa informação: nada
-> **Tentamos usar essa tabela e não funcionou.** Tirar os piores do universo foi testado com 3 cortes diferentes e os cortes discordaram entre si — 1,43× de espalhamento no retorno e 1,03× no erro de risco.
+> **Tentamos usar essa tabela e não funcionou.** Tirar os piores do universo foi testado com 3 cortes diferentes e os cortes discordaram entre si — 1,45× de espalhamento no retorno e 1,03× no erro de risco.
 >
 > Uma família cujos membros discordam não é uma regra, é um ajuste ao período. Então ela sai da disputa inteira. A medida é real; transformá-la em filtro, nesta rodada, não deu certo.
 >
