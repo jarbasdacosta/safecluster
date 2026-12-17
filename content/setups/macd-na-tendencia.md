@@ -1,6 +1,6 @@
 ---
 title: MACD na Tendência
-date: 2026-12-16
+date: 2026-12-17
 tags: [setup, win]
 ---
 
@@ -8,13 +8,13 @@ tags: [setup, win]
 
 🟡 promissor · Mini índice (WIN) · gráfico de 15 minutos · velas das 9h00 às 11h30 e das 14h00 às 16h00
 
-🎬 **Vídeo de origem:** [Arthur 777 – "parecia uma coincidência, mas não era"](https://youtu.be/eHvY4bvS95c) · testado de forma independente nos nossos dados em 11/12/2026 · página gerada em 16/12/2026 18:44 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "parecia uma coincidência, mas não era"](https://youtu.be/eHvY4bvS95c) · testado de forma independente nos nossos dados em 11/12/2026 · página gerada em 17/12/2026 18:44 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 282.343** arriscando **1% do capital** por operação (+22% ao ano · pior queda −12% · cauda −23%)
 > - **R\$ 686.163** arriscando **2% do capital** por operação (+45% ao ano · pior queda −24% · cauda −41%)
 >
-> - **R\$ 184.081** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
+> - **R\$ 184.174** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
 > - **R\$ 197.252** Ibovespa comprado e parado (BOVA11) — +14% ao ano, pior queda −21%
 >
 > Contratos **inteiros** (mínimo 1, teto de 2000), 15 pts de custo já descontados de cada operação, sem imposto. As duas últimas linhas são as alternativas a operar: o dinheiro parado na renda fixa e comprado no índice.
@@ -45,7 +45,7 @@ tags: [setup, win]
 
 ### Ficha técnica da versão publicada
 
-*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,21 / 1,03**), a mesma que a bateria testou em 11/12/2026. Os valores em pontos usam o ATR de 3.913 pts e o preço de 166.600 do último dado (16/12/2026 18:31) e mudam todo dia.*
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,21 / 1,03**), a mesma que a bateria testou em 11/12/2026. Os valores em pontos usam o ATR de 3.381 pts e o preço de 167.970 do último dado (17/12/2026 18:31) e mudam todo dia.*
 
 | Item | Na versão publicada |
 |---|---|
@@ -53,17 +53,17 @@ tags: [setup, win]
 | **Lados operados** | compra e venda |
 | **Dias da semana** | todos os pregões |
 | **Velas de sinal** | das 9h00 às 11h30 e das 14h00 às 16h00 (horário de abertura da vela) |
-| **Stop** | 0,206 ATR · ≈ 805 pts hoje |
-| **Alvo** | 1,029 ATR · ≈ 4.026 pts hoje (5,0× o stop) |
-| **Break even** | vela fechando com lucro de 0,051 ATR · ≈ 201 pts hoje leva o stop para o preço de entrada |
+| **Stop** | 0,206 ATR · ≈ 696 pts hoje |
+| **Alvo** | 1,029 ATR · ≈ 3.479 pts hoje (5,0× o stop) |
+| **Break even** | vela fechando com lucro de 0,051 ATR · ≈ 174 pts hoje leva o stop para o preço de entrada |
 | **Stop móvel** | não usa |
 | **Saída no tempo** | se não bateu stop nem alvo, zera às 18h20 |
-| **Distância exigida pelo filtro** | 700 pts no vídeo = 0,360 ATR · ≈ 1.409 pts hoje |
+| **Distância exigida pelo filtro** | 700 pts no vídeo = 0,360 ATR · ≈ 1.218 pts hoje |
 | **Operações** | uma de cada vez, sem limite por dia |
 | **Custo considerado** | 15 pts por operação, já descontados de todo resultado |
 
-- **Versão principal (escolhida só pelo treino): ATR 0,21 / 1,03** — stop 0,206 ATR · alvo 1,029 ATR (5,0× o stop); hoje ≈ 805 pts de stop e 4.026 pts de alvo.
-- **ATR** = quanto o índice costuma andar num dia: a média da distância entre a máxima e a mínima dos últimos 14 pregões (hoje ≈ 3.913 pts). Usar múltiplos do ATR em vez de pontos fixos faz o setup acompanhar o mercado quando ele fica mais calmo ou mais agitado.
+- **Versão principal (escolhida só pelo treino): ATR 0,21 / 1,03** — stop 0,206 ATR · alvo 1,029 ATR (5,0× o stop); hoje ≈ 696 pts de stop e 3.479 pts de alvo.
+- **ATR** = quanto o índice costuma andar num dia: a média da distância entre a máxima e a mínima dos últimos 14 pregões (hoje ≈ 3.381 pts). Usar múltiplos do ATR em vez de pontos fixos faz o setup acompanhar o mercado quando ele fica mais calmo ou mais agitado.
 - **Uma operação de cada vez.** Se não bateu stop nem alvo, zera às 18h20.
 - **Testado pela bateria padrão** (a mesma para todos os setups): réplica do vídeo, pontos/% × ATR, vizinhança, peça por peça, custo e comparação com o acaso. Veredito por regras fixas, refeito toda sexta à noite com os dados novos.
 
@@ -72,8 +72,8 @@ tags: [setup, win]
 | Versão | Regra | Acerto · payoff | Treino → teste (pts/op) | Ao ano (+ CDI) | Pior queda (+ CDI) |
 |---|---|---|---|---|---|
 | **ATR 0,21 / 1,03** (principal) | stop 0,206 ATR · alvo 1,029 ATR (5,0× o stop) | 22% · 4,41 | +22,3 → +55,0 | +29,7% | −16,7% |
-| **como no vídeo: pontos fixos, com stop móvel** | stop 400 · alvo 1.500 pts | 29% · 2,91 | +18,6 → +43,4 | +28,8% | −13,0% |
-| **distância em ATR, sem stop móvel** | stop 400 · alvo 1.500 pts | 22% · 4,46 | +26,1 → +55,0 | +32,0% | −11,7% |
+| **como no vídeo: pontos fixos, com stop móvel** | stop 400 · alvo 1.500 pts | 29% · 2,92 | +18,6 → +43,3 | +28,7% | −13,0% |
+| **distância em ATR, sem stop móvel** | stop 400 · alvo 1.500 pts | 22% · 4,46 | +26,1 → +55,0 | +31,9% | −11,7% |
 | **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | stop 400 · alvo 400 pts | 44% · 1,45 | +15,7 → +19,5 | +23,2% | −10,4% |
 | **alvo 2.000 (vídeo), ATR, sem stop móvel** | stop 400 · alvo 2.000 pts | 21% · 4,78 | +29,8 → +53,1 | +31,5% | −12,5% |
 
@@ -104,19 +104,19 @@ Cada operação já desconta **15 pontos de custo** (corretagem, emolumentos e e
 
 | | Treino | Teste | Total |
 |---|---|---|---|
-| Operações | 377 | 666 | 1.043 |
+| Operações | 377 | 667 | 1.044 |
 | Operações por mês | 14,0 | 18,5 | 16,6 |
 | Taxa de acerto | 31,0% | 28,5% | 29,4% |
 | Bateram o alvo / o stop / zeraram no fim do dia | 3% / 37% / 7% | 6% / 37% / 6% | 5% / 37% / 7% |
 | Stop típico | 400 pts | 400 pts | 400 pts |
-| Ganho médio · perda média | +574 · −232 pts | +712 · −224 pts | +660 · −226 pts |
-| Payoff (ganho médio ÷ perda média) | 2,48 | 3,19 | 2,91 |
+| Ganho médio · perda média | +574 · −232 pts | +712 · −223 pts | +660 · −226 pts |
+| Payoff (ganho médio ÷ perda média) | 2,48 | 3,19 | 2,92 |
 | Fator de lucro (total ganho ÷ total perdido) | 1,12 | 1,27 | 1,22 |
-| Resultado médio por operação | +18,6 pts (+33,6 sem custo) | +43,4 pts (+58,4 sem custo) | +34,4 pts (+49,4 sem custo) |
-| **Lucro líquido** | **+7.015 pts · R\$ 1.403** | **+28.895 pts · R\$ 5.779** | **+35.910 pts · R\$ 7.182** |
+| Resultado médio por operação | +18,6 pts (+33,6 sem custo) | +43,3 pts (+58,3 sem custo) | +34,4 pts (+49,4 sem custo) |
+| **Lucro líquido** | **+7.015 pts · R\$ 1.403** | **+28.880 pts · R\$ 5.776** | **+35.895 pts · R\$ 7.179** |
 | Pior queda (drawdown) | −3.775 pts · −R\$ 755 | −7.740 pts · −R\$ 1.548 | −7.740 pts · −R\$ 1.548 |
 | Maior sequência de perdas | 14 seguidas | 18 seguidas | 18 seguidas |
-| Compras: acerto · lucro | 34% · +4.330 pts | 32% · +27.705 pts | 33% · +32.035 pts |
+| Compras: acerto · lucro | 34% · +4.330 pts | 32% · +27.690 pts | 33% · +32.020 pts |
 | Vendas: acerto · lucro | 28% · +2.685 pts | 26% · +1.190 pts | 27% · +3.875 pts |
 
 ### Versão distância em ATR, sem stop móvel
@@ -195,15 +195,15 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
-| **ATR 0,21 / 1,03** | **R\$ 37.413** · +29,7% | −16,7% | 17,5% · 0,88 | 63% · 55% | −7,1% · +13,1% |
-| **como no vídeo: pontos fixos, com stop móvel** | **R\$ 36.078** · +28,8% | −13,0% | 14,8% · 0,96 | 53% · 55% | −3,1% · +13,6% |
-| **distância em ATR, sem stop móvel** | **R\$ 40.867** · +32,0% | −11,7% | 16,3% · 1,04 | 65% · 58% | −4,8% · +13,8% |
-| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | **R\$ 28.850** · +23,2% | −10,4% | 11,9% · 0,80 | 61% · 58% | −5,2% · +11,2% |
-| **alvo 2.000 (vídeo), ATR, sem stop móvel** | **R\$ 40.197** · +31,5% | −12,5% | 16,8% · 1,00 | 68% · 60% | −6,8% · +13,9% |
-| **risco 1%** | **R\$ 53.503** · +39,2% | −10,5% | 18,7% · 1,21 | 65% · 60% | −5,3% · +15,3% |
-| **pura** | **R\$ 20.291** · +15,0% | −18,2% | 17,5% · 0,19 | 50% · 50% | −8,1% · +11,8% |
-| **CDI** | **R\$ 18.444** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,6% · +1,3% |
-| **Ibovespa** | **R\$ 15.501** · +9,0% | −22,3% | 18,8% · −0,09 | 55% · — | −11,5% · +12,6% |
+| **ATR 0,21 / 1,03** | **R\$ 37.432** · +29,7% | −16,7% | 17,5% · 0,88 | 63% · 55% | −7,1% · +13,1% |
+| **como no vídeo: pontos fixos, com stop móvel** | **R\$ 36.086** · +28,7% | −13,0% | 14,8% · 0,96 | 53% · 55% | −3,1% · +13,6% |
+| **distância em ATR, sem stop móvel** | **R\$ 40.888** · +31,9% | −11,7% | 16,3% · 1,04 | 65% · 58% | −4,8% · +13,8% |
+| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | **R\$ 28.864** · +23,2% | −10,4% | 11,9% · 0,80 | 61% · 58% | −5,2% · +11,2% |
+| **alvo 2.000 (vídeo), ATR, sem stop móvel** | **R\$ 40.217** · +31,5% | −12,5% | 16,8% · 1,00 | 68% · 60% | −6,8% · +13,9% |
+| **risco 1%** | **R\$ 53.530** · +39,1% | −10,5% | 18,7% · 1,21 | 65% · 60% | −5,3% · +15,3% |
+| **pura** | **R\$ 20.291** · +14,9% | −18,2% | 17,5% · 0,19 | 50% · 50% | −8,1% · +11,8% |
+| **CDI** | **R\$ 18.453** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,6% · +1,3% |
+| **Ibovespa** | **R\$ 15.635** · +9,2% | −22,3% | 18,8% · −0,08 | 55% · — | −11,5% · +12,6% |
 
 ![Quedas](setups/img/macd-na-tendencia_queda.png)
 
@@ -211,17 +211,17 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
-| **ATR 0,21 / 1,03** | −2,9% | +20,7% | +25,7% | +36,6% | +40,1% | +32,7% | **+274,1%** (+29,7% · R\$ 37.413) |
-| **como no vídeo: pontos fixos, com stop móvel** | +2,9% | +12,7% | +26,7% | +19,0% | +56,2% | +32,1% | **+260,8%** (+28,8% · R\$ 36.078) |
-| **distância em ATR, sem stop móvel** | −1,0% | +17,4% | +30,7% | +35,7% | +47,4% | +34,6% | **+308,7%** (+32,0% · R\$ 40.867) |
-| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | +0,6% | +21,0% | +22,0% | +21,5% | +27,0% | +25,8% | **+188,5%** (+23,2% · R\$ 28.850) |
-| **alvo 2.000 (vídeo), ATR, sem stop móvel** | −3,1% | +23,9% | +29,4% | +34,2% | +48,9% | +29,5% | **+302,0%** (+31,5% · R\$ 40.197) |
-| **risco 1%** | −2,8% | +27,8% | +30,3% | +51,6% | +60,7% | +35,7% | **+435,0%** (+39,2% · R\$ 53.503) |
-| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +13,4% | **+84,4%** (+12,8% · R\$ 18.444) |
-| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +1,5% | **+55,0%** (+9,0% · R\$ 15.501) |
+| **ATR 0,21 / 1,03** | −2,9% | +20,7% | +25,7% | +36,6% | +40,1% | +32,8% | **+274,3%** (+29,7% · R\$ 37.432) |
+| **como no vídeo: pontos fixos, com stop móvel** | +2,9% | +12,7% | +26,7% | +19,0% | +56,2% | +32,2% | **+260,9%** (+28,7% · R\$ 36.086) |
+| **distância em ATR, sem stop móvel** | −1,0% | +17,4% | +30,7% | +35,7% | +47,4% | +34,6% | **+308,9%** (+31,9% · R\$ 40.888) |
+| **alvo 400 · stop 400 (vídeo), ATR, sem stop móvel** | +0,6% | +21,0% | +22,0% | +21,5% | +27,0% | +25,9% | **+188,6%** (+23,2% · R\$ 28.864) |
+| **alvo 2.000 (vídeo), ATR, sem stop móvel** | −3,1% | +23,9% | +29,4% | +34,2% | +48,9% | +29,6% | **+302,2%** (+31,5% · R\$ 40.217) |
+| **risco 1%** | −2,8% | +27,8% | +30,3% | +51,6% | +60,7% | +35,8% | **+435,3%** (+39,1% · R\$ 53.530) |
+| **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +13,5% | **+84,5%** (+12,8% · R\$ 18.453) |
+| **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +2,4% | **+56,3%** (+9,2% · R\$ 15.635) |
 | *Quem ganhou* | *como no vídeo: pontos fixos, com stop móvel* | *risco 1%* | *distância em ATR, sem stop móvel* | *risco 1%* | *risco 1%* | *risco 1%* | *risco 1%* |
 
-\* ano parcial: os dados vão de 01/11/2021 a 16/12/2026.
+\* ano parcial: os dados vão de 01/11/2021 a 17/12/2026.
 
 ![Retorno por ano](setups/img/macd-na-tendencia_anos.png)
 
@@ -289,8 +289,8 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 > | set/2026 | −2,3% | −0,4% | +1,1% | +5,0% |
 > | out/2026 | −2,4% | −0,5% | +1,1% | −9,9% |
 > | nov/2026 | +2,9% | +1,7% | +1,0% | +6,2% |
-> | dez/2026 | −4,2% | −2,2% | +0,6% | −8,3% |
-> | **Acumulado** | **+274,1%** | **+435,0%** | **+84,4%** | **+55,0%** |
+> | dez/2026 | −4,1% | −2,2% | +0,6% | −7,5% |
+> | **Acumulado** | **+274,3%** | **+435,3%** | **+84,5%** | **+56,3%** |
 >
 > *As outras versões aparecem no ano a ano acima; o mês a mês é da versão principal.*
 
@@ -360,7 +360,7 @@ Leitura: fraco no treino e forte no teste é o contrário do setup ajustado dema
 
 ## Como o teste foi feito
 
-- **Dados:** WIN\$N em velas de 1 minuto do MetaTrader 5, de 25/10/2021 a 16/12/2026, com os saltos das rolagens ajustados para os indicadores; resultados em **pontos reais** do contrato de cada época.
+- **Dados:** WIN\$N em velas de 1 minuto do MetaTrader 5, de 25/10/2021 a 17/12/2026, com os saltos das rolagens ajustados para os indicadores; resultados em **pontos reais** do contrato de cada época.
 - **Execução realista:** cada operação acompanhada minuto a minuto; stop e alvo no mesmo minuto contam como **stop**; se o preço abriu além do stop, a saída foi no preço da abertura.
 - **Custo:** 15 pontos por operação. **CDI:** série diária do Banco Central. **Ibovespa:** fechamento diário, comprado o período todo.
 - **Os parâmetros vieram prontos do vídeo**; o período de 2024 em diante serviu como prova.
@@ -389,7 +389,7 @@ Os três modos de risco lado a lado. **dividido** é 1% repartido entre os setup
 | Lucro com 1 contrato fixo | R\$ 7.839 | R\$ 7.839 | R\$ 7.839 |
 | Capital final | R\$ 282.343 | R\$ 282.343 | R\$ 686.163 |
 | Múltiplo do capital | 2,82× | 2,82× | 6,86× |
-| Rentabilidade ao ano | +22,4% | +22,4% | +45,5% |
+| Rentabilidade ao ano | +22,4% | +22,4% | +45,4% |
 | Pior queda do período | -12,4% | -12,4% | -23,8% |
 | Pior queda dentro de um ano | -12,4% | -12,4% | -23,8% |
 | Cauda — pior em 1 de 20 anos | -22,5% | -22,5% | -40,8% |

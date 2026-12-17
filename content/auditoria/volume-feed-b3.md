@@ -1,14 +1,14 @@
 ---
-title: "Volume do feed × B3 · 16/12/2026 20:55"
-date: 2026-12-16
-description: "Auditoria dos dados: Volume do feed × B3. Medido em 16/12/2026 às 20:55."
+title: "Volume do feed × B3 · 17/12/2026 18:47"
+date: 2026-12-17
+description: "Auditoria dos dados: Volume do feed × B3. Medido em 17/12/2026 às 18:47."
 ---
 
-*Medido em 16/12/2026 às 20:55 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 17/12/2026 às 18:47 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O volume do feed bate com a B3?
 
-**26 de 26** papéis com o volume do pregão de 15/12/2026 idêntico ao da B3 · medido em 16/12/2026 20:55
+**24 de 26** papéis com o volume do pregão de 16/12/2026 idêntico ao da B3 · medido em 17/12/2026 18:47
 
 O preço pode estar certo e o volume não: o feed recebe ao vivo um negócio que a B3 cancela depois, ou deixa de receber um lote. Todo dia às 07:45 o volume dos três últimos pregões é conferido contra o arquivo de negócios da B3 e **corrigido barra a barra**, mas só quando esse arquivo fecha exato com o boletim do dia. Quando o arquivo vem incompleto, nada é mexido e o caso fica dito na coluna Causa. O preço nunca é alterado. Acima de 0,5% no último pregão vira aviso; resíduo de até 0,1% é o normal e só aparece aqui.
 
@@ -25,6 +25,8 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 
 | Pregão | Papel | Feed | B3 | Diferença | | Causa |
 |---|---|---:|---:|---:|---|---|
+| 16/12/2026 | VALE3 | 29.553.200 | 29.331.500 | +221.700 (+0,76%) | 🔴 | sem causa conhecida |
+| 16/12/2026 | ITUB4 | 50.632.900 | 50.657.900 | -25.000 (-0,05%) | ⚪ | sem causa conhecida |
 | 09/12/2026 | VIVT3 | 5.573.000 | 5.595.600 | -22.600 (-0,40%) | ⚪ | arquivo de negócios da B3 incompleto nesse dia: não dá para conferir nem corrigir |
 | 09/12/2026 | VBBR3 | 18.634.900 | 18.654.600 | -19.700 (-0,11%) | ⚪ | arquivo de negócios da B3 incompleto nesse dia: não dá para conferir nem corrigir |
 | 09/12/2026 | VALE3 | 19.192.500 | 19.213.400 | -20.900 (-0,11%) | ⚪ | arquivo de negócios da B3 incompleto nesse dia: não dá para conferir nem corrigir |
@@ -167,22 +169,6 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 | 29/10/2026 | B3SA3 | 83.140.800 | 83.241.000 | -100.200 (-0,12%) | ⚪ | não conferido pelo corretor |
 | 29/10/2026 | AXIA3 | 15.856.900 | 15.880.900 | -24.000 (-0,15%) | ⚪ | não conferido pelo corretor |
 | 29/10/2026 | ABEV3 | 85.652.500 | 85.754.600 | -102.100 (-0,12%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | WEGE3 | 22.119.600 | 22.144.400 | -24.800 (-0,11%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | VIVT3 | 11.466.000 | 11.471.900 | -5.900 (-0,05%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | VBBR3 | 18.544.400 | 18.545.500 | -1.100 (-0,01%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | VALE3 | 38.264.600 | 38.289.400 | -24.800 (-0,06%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | SUZB3 | 24.926.000 | 24.934.800 | -8.800 (-0,04%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | RENT3 | 35.634.100 | 35.638.000 | -3.900 (-0,01%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | RDOR3 | 17.615.400 | 17.618.700 | -3.300 (-0,02%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | PRIO3 | 15.522.000 | 15.531.300 | -9.300 (-0,06%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | ENEV3 | 18.160.400 | 18.183.700 | -23.300 (-0,13%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | EMBJ3 | 7.071.000 | 7.091.800 | -20.800 (-0,29%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | CSMG3 | 10.419.700 | 10.421.700 | -2.000 (-0,02%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | BPAC11 | 38.721.200 | 38.785.600 | -64.400 (-0,17%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | BBAS3 | 87.366.700 | 87.724.800 | -358.100 (-0,41%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | B3SA3 | 113.873.600 | 113.925.800 | -52.200 (-0,05%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | AXIA3 | 28.241.100 | 28.350.400 | -109.300 (-0,39%) | ⚪ | não conferido pelo corretor |
-| 28/10/2026 | ABEV3 | 83.445.000 | 83.493.000 | -48.000 (-0,06%) | ⚪ | não conferido pelo corretor |
 
 🔴 acima de 0,5% · ⚪ até 0,5%
 

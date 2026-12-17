@@ -1,12 +1,12 @@
 ---
 title: "Auditoria dos dados"
-date: 2026-12-16
+date: 2026-12-17
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ✅ Dados íntegros
+# ⚠ 1 ponto(s) de atenção
 
-*Medido em 16/12/2026 às 20:55 · último pregão no acervo: 16/12/2026*
+*Medido em 17/12/2026 às 18:47 · último pregão no acervo: 17/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -18,27 +18,38 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 ## As outras conferências desta rodada
 
-- [Volume do feed × B3](/auditoria/volume-feed-b3) — **26 de 26** papéis com o volume do pregão de 15/12/2026 idêntico ao da B3 · medido em 16/12/2026 20:55
+- [Volume do feed × B3](/auditoria/volume-feed-b3) — **24 de 26** papéis com o volume do pregão de 16/12/2026 idêntico ao da B3 · medido em 17/12/2026 18:47
 - [Feed × barra diária](/auditoria/feed-barra-diaria) — O feed concorda com a barra diária?
 - [O que mudou e incidentes](/auditoria/mudou-e-incidentes) — O que já foi publicado mudou? · Incidentes registrados · Histórico das medições
 - [Saúde da rodada](/auditoria/saude-da-rodada) — O deploy precisou de segunda tentativa? · Conta real × sinal · Algum aviso deixou de sair? · Algum reserva segurou a página?
 
-Cada página acima é reescrita a cada rodada. Esta é a de 16/12/2026 às 20:55.
+Cada página acima é reescrita a cada rodada. Esta é a de 17/12/2026 às 18:47.
 
 ## A série do pregão chegou inteira?
 
 | Ativo | Candles M1 | Mediana | Primeiro | Último | Maior vão | D1 bate com M1 |
 |---|---:|---:|---|---|---:|---|
-| WINSN | 563 | 564 | 09:03 ⚠ | 18:31 | 1 min | ainda não chegou |
+| WINSN | 563 | 563 | 09:03 | 18:31 | 1 min | ainda não chegou |
 | WDOSN | 570 | 570 | 09:00 | 18:29 | 1 min | ainda não chegou |
-| DI1SN | 525 | 508 | 09:01 ⚠ | 17:59 | 2 min | ainda não chegou |
-| IBOV | 494 | 493 | 10:00 | 18:18 | 1 min | ainda não chegou |
+| DI1SN | 477 ℹ | 514 | 09:01 ⚠ | 17:59 | 4 min ℹ | ainda não chegou |
+| IBOV | 491 | 494 | 10:01 ⚠ | 18:16 | 1 min | ainda não chegou |
 
 > [!info]- O que cada coluna mede
 > - **Candles M1**: quantos minutos o pregão trouxe. A **mediana** é a dos 10 pregões anteriores do mesmo ativo — abaixo de 99% dela, o pregão está curto.
 > - **Primeiro**: a hora do primeiro candle. Mais tarde que o costume significa que o começo do pregão não chegou.
 > - **Maior vão**: o maior intervalo sem candle **dentro** do pregão. O último vão do dia não entra na conta: é o leilão de fechamento, em que não há negócio e por isso não há candle. Medido em 27/11/2026, o WIN tem 7 min entre 18:24 e 18:31, e a barra das 18:31 move 18.822 contratos em 20 negócios — é o fechamento oficial, não uma falha.
 > - **D1 bate com M1**: a barra diária tem de ter a abertura do primeiro minuto, os extremos de todos os minutos e o fechamento do último. Quando não bate, um dos dois está errado. **Ainda não chegou** é a barra diária do pregão de hoje: ela só entra na sincronia da manhã seguinte (medido: a de 26/11/2026 entrou às 06:01 de 27/11/2026), e a falta dela não é falha.
+
+### O que não está certo
+
+- VALE3: volume do dia no feed difere da B3 no ultimo pregao (16/12/2026): feed 29.553.200 x B3 29.331.500 (+0,76%) — o preco pode estar certo; conferir negocio cancelado, direto ou barra perdida antes de mexer
+
+### Poucos negócios (informativo, não é falha do feed)
+
+- DI1SN: 477 candles em 2026.12.17, mediana dos últimos 10 pregões é 514 — faltam 37
+- DI1SN: vão de 4 min dentro do pregão de 2026.12.17 (17:25 -> 17:29)
+
+No mesmo pregão o WIN e o WDO chegaram inteiros, então o feed estava no ar: os minutos faltam porque não houve negócio neles, e o MT5 só grava o minuto que tem negócio. Se o WIN ou o WDO também faltassem, isto estaria em "O que não está certo".
 
 > [!quote]- Aviso
 > Conteúdo educacional. Não constitui recomendação de investimento.

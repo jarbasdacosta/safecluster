@@ -1,10 +1,10 @@
 ---
-title: "Saúde da rodada · 16/12/2026 20:55"
-date: 2026-12-16
-description: "Auditoria dos dados: Saúde da rodada. Medido em 16/12/2026 às 20:55."
+title: "Saúde da rodada · 17/12/2026 18:47"
+date: 2026-12-17
+description: "Auditoria dos dados: Saúde da rodada. Medido em 17/12/2026 às 18:47."
 ---
 
-*Medido em 16/12/2026 às 20:55 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 17/12/2026 às 18:47 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O deploy precisou de segunda tentativa?
 
@@ -19,9 +19,25 @@ Medido em **16/12/2026 às 18:48**. Cada retry que publicou é um erro 500 que o
 
 ## Conta real × sinal
 
-Pregão de 16/12/2026 · **0** sinal(is) da regra · **0** posição(ões) na conta.
+Pregão de 17/12/2026 · **1** sinal(is) da regra · **3** posição(ões) na conta.
 
-**Tudo que a regra mandou foi feito, e o robô não operou nada além disso.**
+### Sinal sem negócio — a regra mandou e a conta não operou
+
+Perda silenciosa: não aparece em nenhum outro lugar do site.
+
+| Horário | Setup | Lado | Resultado que a regra previa |
+|---|---|---|---:|
+| 10:15 | IFR de Tendência | compra | -351,51 pts |
+
+### Operações fora do robô
+
+Não é alarme: são posições que nunca passaram pela carteira de setups — mão própria ou outro robô na mesma conta. Ficam aqui para o resultado do dia fechar com o extrato da corretora.
+
+| Entrada | De quem | Contratos | Pontos | Saída | Resultado |
+|---|---|---:|---:|---|---:|
+| 10:14 | fora do robô | 1 | -90 | — | R$ -18,00 |
+| 10:45 | fora do robô | 1 | -200 | stop | R$ -40,00 |
+| 11:00 | fora do robô | 1 | -335 | stop | R$ -67,00 |
 
 ## Algum aviso deixou de sair?
 

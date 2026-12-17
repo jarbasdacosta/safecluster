@@ -1,6 +1,6 @@
 ---
 title: 9 · Operação a operação
-date: 2026-12-16
+date: 2026-12-17
 description: "O extrato inteiro, sem resumo: dá para refazer a conta linha por linha"
 tags: [entender]
 ---
@@ -10,9 +10,9 @@ Todo número deste site sai de uma simulação. Esta página mostra a simulaçã
 A carteira em exibição é **ifr + pullback + reversao + rompimento** — a que está sendo operada ao vivo, com 0,97% de risco por operação, que é o risco que a põe em 24% de queda.
 
 > [!success] A conta fecha
-> Capital inicial R\$ 100.000 · soma dos 1.531 resultados R\$ 15.502.095 · capital final **R\$ 15.602.095**.
+> Capital inicial R\$ 100.000 · soma dos 1.534 resultados R\$ 15.195.291 · capital final **R\$ 15.295.291**.
 >
-> O ranking mostra R\$ 15.602.095 para esta carteira. Os dois números são o mesmo: a tabela do ranking é a soma desta lista.
+> O ranking mostra R\$ 15.295.291 para esta carteira. Os dois números são o mesmo: a tabela do ranking é a soma desta lista.
 
 ## Ano a ano, somado do extrato
 | Ano | Operações | Contratos somados | Resultado | Capital no fim do ano |
@@ -22,12 +22,12 @@ A carteira em exibição é **ifr + pullback + reversao + rompimento** — a que
 | 2023 | 309 | 61.861 | R\$ 743.355 | R\$ 1.236.464 |
 | 2024 | 285 | 118.309 | R\$ 1.631.239 | R\$ 2.867.703 |
 | 2025 | 282 | 284.010 | R\$ 6.386.416 | R\$ 9.254.119 |
-| 2026 | 286 | 457.669 | R\$ 6.347.976 | R\$ 15.602.095 |
+| 2026 | 289 | 463.669 | R\$ 6.041.172 | R\$ 15.295.291 |
 
 ## Os últimos meses
 | Mês | Operações | Resultado | Capital no fim do mês |
 |---|---|---|---|
-| 2026-12 | 9 | R\$ -1.323.639 | R\$ 15.602.095 |
+| 2026-12 | 12 | R\$ -1.630.443 | R\$ 15.295.291 |
 | 2026-11 | 28 | R\$ 1.089.671 | R\$ 16.925.734 |
 | 2026-10 | 23 | R\$ 1.495.140 | R\$ 15.836.063 |
 | 2026-09 | 28 | R\$ 859.667 | R\$ 14.340.923 |
@@ -49,6 +49,7 @@ A carteira em exibição é **ifr + pullback + reversao + rompimento** — a que
 ## Os últimos dias operados
 | Dia | Operações | Contratos | Resultado | Capital no fim do dia |
 |---|---|---|---|---|
+| 17/12/2026 | 3 | 6.000 | R\$ -306.804 | R\$ 15.295.291 |
 | 14/12/2026 | 1 | 2.000 | R\$ -148.516 | R\$ 15.602.095 |
 | 11/12/2026 | 1 | 2.000 | R\$ -160.138 | R\$ 15.750.611 |
 | 09/12/2026 | 2 | 4.000 | R\$ -238.723 | R\$ 15.910.750 |
@@ -78,13 +79,15 @@ A carteira em exibição é **ifr + pullback + reversao + rompimento** — a que
 | 28/10/2026 | 2 | 4.000 | R\$ 525.628 | R\$ 16.144.043 |
 | 26/10/2026 | 2 | 3.999 | R\$ 518.553 | R\$ 15.618.415 |
 | 22/10/2026 | 1 | 1.617 | R\$ 660.732 | R\$ 15.099.862 |
-| 21/10/2026 | 1 | 1.572 | R\$ 233.796 | R\$ 14.439.130 |
 
 ## As últimas 100 operações
-Da mais recente para a mais antiga. O extrato completo das 1.531 operações está no arquivo abaixo.
+Da mais recente para a mais antiga. O extrato completo das 1.534 operações está no arquivo abaixo.
 
 | Data | Setup | Contratos | Pontos | Derrapagem (pts) | Resultado | Capital |
 |---|---|---|---|---|---|---|
+| 17/12/2026 | [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 2.000 | -165 | 28,5 | R\$ -77.400 | R\$ 15.295.291 |
+| 17/12/2026 | [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 2.000 | -165 | 28,5 | R\$ -77.400 | R\$ 15.372.691 |
+| 17/12/2026 | [IFR de Tendência](../setups/ifr-de-tendencia) | 2.000 | -352 | 28,5 | R\$ -152.004 | R\$ 15.450.091 |
 | 14/12/2026 | [IFR de Tendência](../setups/ifr-de-tendencia) | 2.000 | -343 | 28,5 | R\$ -148.516 | R\$ 15.602.095 |
 | 11/12/2026 | [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | 2.000 | -372 | 28,5 | R\$ -160.138 | R\$ 15.750.611 |
 | 09/12/2026 | [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | 2.000 | -375 | 28,5 | R\$ -161.323 | R\$ 15.910.750 |
@@ -182,9 +185,6 @@ Da mais recente para a mais antiga. O extrato completo das 1.531 operações est
 | 21/08/2026 | [IFR de Tendência](../setups/ifr-de-tendencia) | 1.802 | -362 | 25,0 | R\$ -139.546 | R\$ 13.383.022 |
 | 19/08/2026 | [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 2.000 | +1985 | 28,5 | R\$ 782.600 | R\$ 13.522.568 |
 | 19/08/2026 | [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 2.000 | -200 | 28,5 | R\$ -91.400 | R\$ 12.739.968 |
-| 19/08/2026 | [IFR de Tendência](../setups/ifr-de-tendencia) | 1.731 | -362 | 24,0 | R\$ -133.492 | R\$ 12.831.368 |
-| 19/08/2026 | [IFR de Tendência](../setups/ifr-de-tendencia) | 1.671 | +1702 | 23,1 | R\$ 560.998 | R\$ 12.964.861 |
-| 18/08/2026 | [IFR de Tendência](../setups/ifr-de-tendencia) | 1.693 | -357 | 23,4 | R\$ -128.932 | R\$ 12.403.863 |
 
 > [!note] Como ler a coluna Contratos
 > Ela cresce com a conta: o lote é recalculado a cada operação como 0,97% do capital do momento dividido pelo risco em pontos daquele sinal, arredondado para baixo, com mínimo de 1 e **teto de 2.000 contratos**.
@@ -194,7 +194,7 @@ Da mais recente para a mais antiga. O extrato completo das 1.531 operações est
 > A derrapagem é o preço de varrer o livro com uma ordem grande, estimada a partir da profundidade observada no book. Em lotes pequenos ela é zero.
 
 > [!abstract] Confira a conta você mesmo
-> <a href="extrato.csv" target="_blank" download type="text/csv">⬇ Baixar extrato.csv</a> — as 1.531 operações desta carteira, uma por linha, no mesmo formato desta página
+> <a href="extrato.csv" target="_blank" download type="text/csv">⬇ Baixar extrato.csv</a> — as 1.534 operações desta carteira, uma por linha, no mesmo formato desta página
 >
 > É o arquivo que o motor gravou, separado por ponto e vírgula, com ponto decimal. Abre direto no LibreOffice e no Excel.
 
