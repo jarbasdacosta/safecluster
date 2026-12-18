@@ -1,6 +1,6 @@
 ---
 title: 8 · Ano a ano, mês a mês
-date: 2026-12-17
+date: 2026-12-18
 description: "O calendário de resultados das 20 carteiras, sem média escondendo nada"
 tags: [entender]
 ---
@@ -33,10 +33,10 @@ A tabela do ranking responde quanto cada carteira rendeu **no período inteiro**
 | **16º** | [extremos + pullback + reversao + rompimento](o-ranking) | +262% | +81% | +131% | +168% | +81% | 2% |
 | **17º** | [fibo + ifr + reversao + rompimento](o-ranking) | +230% | +111% | +132% | +210% | +81% | 1% |
 | **18º** | [extremos + fibo + ifr + pullback + rompimento](o-ranking) | +273% | +48% | +115% | +258% | +68% | 0% |
-| **19º** | [bandas + ifr + pullback + reversao](o-ranking) | +376% | +76% | +66% | +167% | +94% | 0% |
+| **19º** | [bandas + ifr + pullback + reversao](o-ranking) | +376% | +76% | +66% | +167% | +92% | 0% |
 | **20º** | [fibo + pullback + reversao + tendencia](o-ranking) | +298% | +131% | +52% | +81% | +138% | 0% |
 | **21º** | [ifr + pullback + rompimento](o-ranking) | +312% | +96% | +105% | +294% | +55% | 3% |
-| — | *CDI (sem operar nada)* | *+12%* | *+13%* | *+11%* | *+14%* | *+13%* | — |
+| — | *CDI (sem operar nada)* | *+12%* | *+13%* | *+11%* | *+14%* | *+14%* | — |
 | — | *Ibovespa comprado e parado (BOVA11)* | *+5%* | *+23%* | *-10%* | *+35%* | *+28%* | — |
 
 > [!warning] O ano médio não existe
@@ -345,9 +345,9 @@ Risco por operação: **0,88%** · capital final R\$ 7.488.164 · meses positivo
 | **2023** | +7,9% | +29,5% | -6,1% | -4,5% | +2,4% | +19,5% | +11,6% | +1,8% | -8,2% | +9,7% | +2,7% | -2,1% | **+76%** |
 | **2024** | +8,7% | +10,5% | +1,4% | -2,2% | +3,9% | +14,9% | +1,0% | +1,0% | +18,2% | -8,2% | -2,4% | +8,0% | **+66%** |
 | **2025** | +14,0% | +15,9% | 0,0% | -8,7% | +24,2% | +7,6% | +5,7% | +41,3% | -10,0% | +4,6% | +9,1% | +7,8% | **+167%** |
-| **2026** | +3,3% | +0,1% | +0,6% | +15,9% | +12,3% | -3,2% | +7,7% | +25,8% | +5,9% | 0,0% | +15,4% | -10,7% | **+94%** |
+| **2026** | +3,3% | +0,1% | +0,6% | +15,9% | +12,3% | -3,2% | +7,7% | +25,8% | +5,9% | 0,0% | +15,4% | -11,5% | **+92%** |
 
-Risco por operação: **0,89%** · capital final R\$ 6.741.868 · meses positivos 78% · operações no teto de contratos: **0%**
+Risco por operação: **0,89%** · capital final R\$ 6.681.411 · meses positivos 78% · operações no teto de contratos: **0%**
 
 </details>
 

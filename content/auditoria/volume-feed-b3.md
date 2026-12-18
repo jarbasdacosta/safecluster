@@ -1,14 +1,14 @@
 ---
-title: "Volume do feed × B3 · 17/12/2026 18:47"
-date: 2026-12-17
-description: "Auditoria dos dados: Volume do feed × B3. Medido em 17/12/2026 às 18:47."
+title: "Volume do feed × B3 · 18/12/2026 18:52"
+date: 2026-12-18
+description: "Auditoria dos dados: Volume do feed × B3. Medido em 18/12/2026 às 18:52."
 ---
 
-*Medido em 17/12/2026 às 18:47 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 18/12/2026 às 18:52 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O volume do feed bate com a B3?
 
-**24 de 26** papéis com o volume do pregão de 16/12/2026 idêntico ao da B3 · medido em 17/12/2026 18:47
+**25 de 26** papéis com o volume do pregão de 17/12/2026 idêntico ao da B3 · medido em 18/12/2026 18:52
 
 O preço pode estar certo e o volume não: o feed recebe ao vivo um negócio que a B3 cancela depois, ou deixa de receber um lote. Todo dia às 07:45 o volume dos três últimos pregões é conferido contra o arquivo de negócios da B3 e **corrigido barra a barra**, mas só quando esse arquivo fecha exato com o boletim do dia. Quando o arquivo vem incompleto, nada é mexido e o caso fica dito na coluna Causa. O preço nunca é alterado. Acima de 0,5% no último pregão vira aviso; resíduo de até 0,1% é o normal e só aparece aqui.
 
@@ -25,8 +25,9 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 
 | Pregão | Papel | Feed | B3 | Diferença | | Causa |
 |---|---|---:|---:|---:|---|---|
-| 16/12/2026 | VALE3 | 29.553.200 | 29.331.500 | +221.700 (+0,76%) | 🔴 | sem causa conhecida |
-| 16/12/2026 | ITUB4 | 50.632.900 | 50.657.900 | -25.000 (-0,05%) | ⚪ | sem causa conhecida |
+| 17/12/2026 | ABEV3 | 63.638.200 | 54.553.300 | +9.084.900 (+16,65%) | 🔴 | sem causa conhecida |
+| 16/12/2026 | VALE3 | 29.553.200 | 29.331.500 | +221.700 (+0,76%) | 🔴 | arquivo de negócios da B3 incompleto nesse dia: não dá para conferir nem corrigir |
+| 16/12/2026 | ITUB4 | 50.632.900 | 50.657.900 | -25.000 (-0,05%) | ⚪ | arquivo de negócios da B3 incompleto nesse dia: não dá para conferir nem corrigir |
 | 09/12/2026 | VIVT3 | 5.573.000 | 5.595.600 | -22.600 (-0,40%) | ⚪ | arquivo de negócios da B3 incompleto nesse dia: não dá para conferir nem corrigir |
 | 09/12/2026 | VBBR3 | 18.634.900 | 18.654.600 | -19.700 (-0,11%) | ⚪ | arquivo de negócios da B3 incompleto nesse dia: não dá para conferir nem corrigir |
 | 09/12/2026 | VALE3 | 19.192.500 | 19.213.400 | -20.900 (-0,11%) | ⚪ | arquivo de negócios da B3 incompleto nesse dia: não dá para conferir nem corrigir |
@@ -153,26 +154,10 @@ Divergências dos 15 pregões mais recentes, o mais novo primeiro:
 | 30/10/2026 | B3SA3 | 91.190.700 | 91.210.400 | -19.700 (-0,02%) | ⚪ | não conferido pelo corretor |
 | 30/10/2026 | AXIA3 | 15.261.200 | 15.266.100 | -4.900 (-0,03%) | ⚪ | não conferido pelo corretor |
 | 30/10/2026 | ABEV3 | 44.291.400 | 44.294.000 | -2.600 (-0,01%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | WEGE3 | 19.315.900 | 19.328.400 | -12.500 (-0,06%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | VIVT3 | 5.404.500 | 5.405.400 | -900 (-0,02%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | VBBR3 | 14.353.000 | 14.353.800 | -800 (-0,01%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | VALE3 | 23.534.700 | 23.729.500 | -194.800 (-0,82%) | 🔴 | não conferido pelo corretor |
-| 29/10/2026 | SUZB3 | 12.702.700 | 12.753.100 | -50.400 (-0,40%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | RENT3 | 24.350.400 | 24.354.200 | -3.800 (-0,02%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | RDOR3 | 12.635.900 | 10.870.200 | +1.765.700 (+16,24%) | 🔴 | não conferido pelo corretor |
-| 29/10/2026 | PRIO3 | 10.041.800 | 10.048.100 | -6.300 (-0,06%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | ENEV3 | 13.261.000 | 13.412.100 | -151.100 (-1,13%) | 🔴 | não conferido pelo corretor |
-| 29/10/2026 | EMBJ3 | 10.426.300 | 10.433.800 | -7.500 (-0,07%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | CSMG3 | 6.176.400 | 6.178.300 | -1.900 (-0,03%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | BPAC11 | 25.027.800 | 25.045.700 | -17.900 (-0,07%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | BBAS3 | 69.956.900 | 70.352.700 | -395.800 (-0,56%) | 🔴 | não conferido pelo corretor |
-| 29/10/2026 | B3SA3 | 83.140.800 | 83.241.000 | -100.200 (-0,12%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | AXIA3 | 15.856.900 | 15.880.900 | -24.000 (-0,15%) | ⚪ | não conferido pelo corretor |
-| 29/10/2026 | ABEV3 | 85.652.500 | 85.754.600 | -102.100 (-0,12%) | ⚪ | não conferido pelo corretor |
 
 🔴 acima de 0,5% · ⚪ até 0,5%
 
-A causa vem do que o corretor mediu em cada pregão, de 18/11/2026 em diante (última medição em 16/12/2026 09:38). "Não conferido pelo corretor" e "sem causa conhecida" querem dizer que ninguém mediu: não é causa inventada.
+A causa vem do que o corretor mediu em cada pregão, de 18/11/2026 em diante (última medição em 18/12/2026 07:45). "Não conferido pelo corretor" e "sem causa conhecida" querem dizer que ninguém mediu: não é causa inventada.
 
 > [!quote]- Aviso
 > Conteúdo educacional. Não constitui recomendação de investimento.

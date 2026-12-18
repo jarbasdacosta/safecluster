@@ -1,10 +1,10 @@
 ---
-title: "Saúde da rodada · 17/12/2026 18:47"
-date: 2026-12-17
-description: "Auditoria dos dados: Saúde da rodada. Medido em 17/12/2026 às 18:47."
+title: "Saúde da rodada · 18/12/2026 18:52"
+date: 2026-12-18
+description: "Auditoria dos dados: Saúde da rodada. Medido em 18/12/2026 às 18:52."
 ---
 
-*Medido em 17/12/2026 às 18:47 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 18/12/2026 às 18:52 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O deploy precisou de segunda tentativa?
 
@@ -13,35 +13,26 @@ O site publica por um workflow do GitHub que tenta o deploy até três vezes, po
 | Site | Rodadas olhadas | Janela | Precisaram de retry |
 |---|---:|---|---:|
 | pendulodemercado | — | — | não medido: a API respondeu 404 Not Found |
-| safecluster | 10 | 12/12 14:04 a 16/12 18:47 | **0** |
+| safecluster | 10 | 14/12 18:47 a 17/12 18:48 | **0** |
 
-Medido em **16/12/2026 às 18:48**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
+Medido em **17/12/2026 às 18:48**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
 
 ## Conta real × sinal
 
-Pregão de 17/12/2026 · **1** sinal(is) da regra · **3** posição(ões) na conta.
+Pregão de 18/12/2026 · **0** sinal(is) da regra · **0** posição(ões) na conta.
 
-### Sinal sem negócio — a regra mandou e a conta não operou
-
-Perda silenciosa: não aparece em nenhum outro lugar do site.
-
-| Horário | Setup | Lado | Resultado que a regra previa |
-|---|---|---|---:|
-| 10:15 | IFR de Tendência | compra | -351,51 pts |
-
-### Operações fora do robô
-
-Não é alarme: são posições que nunca passaram pela carteira de setups — mão própria ou outro robô na mesma conta. Ficam aqui para o resultado do dia fechar com o extrato da corretora.
-
-| Entrada | De quem | Contratos | Pontos | Saída | Resultado |
-|---|---|---:|---:|---|---:|
-| 10:14 | fora do robô | 1 | -90 | — | R$ -18,00 |
-| 10:45 | fora do robô | 1 | -200 | stop | R$ -40,00 |
-| 11:00 | fora do robô | 1 | -335 | stop | R$ -67,00 |
+**Tudo que a regra mandou foi feito, e o robô não operou nada além disso.**
 
 ## Algum aviso deixou de sair?
 
-Nenhum aviso ficou pelo caminho hoje. Todo alerta que o sistema quis mandar foi aceito pelo Telegram.
+**1 aviso(s) não saíram hoje.** O Telegram é o caminho pelo qual o sistema conta que algo quebrou: quando ele falha, a falha e o aviso da falha caem juntos. Por isso ficam registrados aqui, onde não dependem do canal que caiu.
+
+| Hora | Destino | Começo da mensagem |
+|---|---|---|
+| 11:00 | privado | 🌊 *PÊNDULO DE MERCADO · 18/12 10:45* _\(15 min\)_ |
+
+> [!info]- O que foi guardado, e o que não foi
+> Só a hora, o destino e o começo da mensagem. O conteúdo original não é reenviado nem guardado inteiro, e qualquer coisa com cara de token é trocada por `<token>` antes de ir para o disco.
 
 ## Algum reserva segurou a página?
 

@@ -1,10 +1,10 @@
 ---
-title: "Feed × barra diária · 17/12/2026 18:47"
-date: 2026-12-17
-description: "Auditoria dos dados: Feed × barra diária. Medido em 17/12/2026 às 18:47."
+title: "Feed × barra diária · 18/12/2026 18:52"
+date: 2026-12-18
+description: "Auditoria dos dados: Feed × barra diária. Medido em 18/12/2026 às 18:52."
 ---
 
-*Medido em 17/12/2026 às 18:47 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 18/12/2026 às 18:52 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O feed concorda com a barra diária?
 
@@ -18,34 +18,38 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 
 | Ativo | Referência | Pregões comparáveis | Divergentes | Ajustados | Último pregão |
 |---|---|---:|---:|---:|---|
-| ABEV3 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| AXIA3 | B3 | 43 | 1 | 0 | 2026.12.16: bate |
-| B3SA3 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| BBAS3 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| BBDC4 | B3 | 42 | 3 | 28 | 2026.12.16: bate |
-| BPAC11 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| CPLE3 | B3 | 42 | 0 | 30 | 2026.12.16: bate |
-| CSMG3 | B3 | 42 | 0 | 0 | 2026.12.16: bate |
-| EMBJ3 | B3 | 43 | 1 | 0 | 2026.12.16: bate |
-| ENEV3 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| EQTL3 | B3 | 42 | 0 | 33 | 2026.12.16: bate |
-| GGBR4 | B3 | 42 | 0 | 17 | 2026.12.16: bate |
-| IBOV | MT5 · IBOV | 138 | 7 | 0 | 2026.12.16: bate |
-| ITSA4 | B3 | 42 | 6 | 24 | 2026.12.16: bate |
-| ITUB4 | B3 | 42 | 2 | 28 | 2026.12.16: bate |
-| PETR3 | B3 | 42 | 0 | 35 | 2026.12.16: bate |
-| PETR4 | B3 | 42 | 0 | 35 | 2026.12.16: bate |
-| PRIO3 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| RDOR3 | B3 | 43 | 1 | 0 | 2026.12.16: bate |
-| RENT3 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| SBSP3 | B3 | 42 | 2 | 16 | 2026.12.16: bate |
-| SUZB3 | B3 | 42 | 0 | 39 | 2026.12.16: bate |
-| UGPA3 | B3 | 42 | 0 | 25 | 2026.12.16: bate |
-| VALE3 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| VBBR3 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| VIVT3 | B3 | 42 | 0 | 1 | 2026.12.16: bate |
-| WEGE3 | B3 | 42 | 1 | 0 | 2026.12.16: bate |
-| WIN$N | MT5 · WINSN | 105 | 1 | 0 | 2026.12.16: bate |
+| ABEV3 | B3 | 43 | 2 | 0 | 2026.12.17: **DIVERGE** — minima -0.35 |
+| AXIA3 | B3 | 44 | 1 | 0 | 2026.12.17: bate |
+| B3SA3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
+| BBAS3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
+| BBDC4 | B3 | 43 | 3 | 28 | 2026.12.17: bate |
+| BPAC11 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
+| CPLE3 | B3 | 43 | 0 | 30 | 2026.12.17: bate |
+| CSMG3 | B3 | 43 | 0 | 0 | 2026.12.17: bate |
+| EMBJ3 | B3 | 44 | 1 | 0 | 2026.12.17: bate |
+| ENEV3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
+| EQTL3 | B3 | 43 | 0 | 33 | 2026.12.17: bate |
+| GGBR4 | B3 | 43 | 0 | 17 | 2026.12.17: bate |
+| IBOV | MT5 · IBOV | 138 | 7 | 0 | 2026.12.17: bate |
+| ITSA4 | B3 | 43 | 6 | 24 | 2026.12.17: bate |
+| ITUB4 | B3 | 43 | 2 | 28 | 2026.12.17: bate |
+| PETR3 | B3 | 43 | 0 | 35 | 2026.12.17: bate |
+| PETR4 | B3 | 43 | 0 | 35 | 2026.12.17: bate |
+| PRIO3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
+| RDOR3 | B3 | 44 | 2 | 0 | 2026.12.17: **DIVERGE** — minima -0.15, fechamento -0.15 |
+| RENT3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
+| SBSP3 | B3 | 43 | 2 | 16 | 2026.12.17: bate |
+| SUZB3 | B3 | 43 | 0 | 39 | 2026.12.17: bate |
+| UGPA3 | B3 | 43 | 0 | 25 | 2026.12.17: bate |
+| VALE3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
+| VBBR3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
+| VIVT3 | B3 | 43 | 0 | 1 | 2026.12.17: bate |
+| WEGE3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
+| WIN$N | MT5 · WINSN | 105 | 1 | 0 | 2026.12.17: bate |
+
+**Divergências recentes com causa nomeada.** O dia continua contado como divergente, porque um trecho dele está em outra escala: o MT5 aplicou o ajuste do evento societário só a parte das barras.
+
+- **ABEV3** · 2026.12.17: ajuste PARCIAL, trecho das 14:15 em diante x 0.9765
 
 Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondamento — aconteceu em 04, 05 e 06/11/2026 e em mais nenhum dos 125 pregões comparáveis. No WIN, onde o tick vale 5 pontos, qualquer diferença conta.
 

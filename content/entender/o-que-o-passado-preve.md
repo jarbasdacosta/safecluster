@@ -1,6 +1,6 @@
 ---
 title: 5 · O que o passado consegue prever
-date: 2026-12-17
+date: 2026-12-18
 description: "O que se repete do primeiro período para o segundo, e o que não"
 tags: [entender]
 ---
@@ -16,7 +16,7 @@ No primeiro pedaço (2,2 anos), fazemos uma lista das combinações em ordem. No
 |---|---|---|
 | A pior queda | **muito** | 0,81 de 1,00 |
 | O retorno | **muito** | 0,79 de 1,00 |
-| A cauda | **muito** | 0,71 de 1,00 |
+| A cauda | **muito** | 0,70 de 1,00 |
 
 > [!note] Como ler esse número
 > **1,00** seria as duas listas idênticas: quem era primeiro continuou primeiro. **0,00** seria embaralhamento total — a lista do primeiro período não diz nada sobre a do segundo.
@@ -29,7 +29,7 @@ Em vez do número abstrato, a mesma coisa de outro jeito: pegamos as melhores do
 | Escolhendo as melhores em… | Pior queda que elas tiveram no teste | E as demais |
 |---|---|---|
 | **pior queda** (as 100 melhores) | **-23%** | -55% |
-| **cauda** (as 100 melhores) | **-25%** | -47% |
+| **cauda** (as 100 melhores) | **-26%** | -48% |
 
 As que menos caíram no primeiro período caíram 32 pontos menos que as outras no segundo. **Risco se escolhe.**
 
