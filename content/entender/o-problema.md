@@ -15,7 +15,7 @@ Vamos supor que você encontrou um que funciona. Ele ganha dinheiro ao longo de 
 | Setup | Virou | Por ano |
 |---|---|---|
 | [Donchian com Médias](../setups/donchian-com-medias) | R\$ 1.088.599 | +59% |
-| [Pullback no 50% do dia](../setups/fibo-50-do-dia) | R\$ 116.017 | +3% |
+| [Primeira Vela de Quinta](../setups/primeira-vela-de-quinta) | R\$ 125.274 | +4% |
 
 Mas esse número sozinho não responde à pergunta que importa. **Rendeu mais do que não fazer nada?** Com o mesmo dinheiro, no mesmo período:
 
@@ -41,15 +41,15 @@ O **[pior queda](glossario#pior-queda)** — em inglês *drawdown*. Não é quan
 
 Suponha que a conta subiu de R\$ 100.000 para R\$ 180.000 e depois voltou para R\$ 120.000. Você está R\$ 20.000 acima do que começou — mas devolveu R\$ 60.000 de um dinheiro que já era seu. A pior queda aí foi de 33%. **É esse número que faz as pessoas desistirem**, porque o ponto mais alto você já considerava conquistado.
 
-Nos nossos 16 setups, operando um sozinho a 1% por operação:
+Nos nossos 15 setups, operando um sozinho a 1% por operação:
 
 |  |  |
 |---|---|
-| Pior queda mais funda | -37% — no Explosão da Bollinger |
-| Mais tempo sem bater novo topo | 749 dias — no Bandas de VWAP |
+| Pior queda mais funda | -40% — no ADX da Manhã |
+| Mais tempo sem bater novo topo | 752 dias — no Bandas de VWAP |
 
 > [!warning] Leia esse segundo número de novo
-> 749 dias é o maior intervalo entre a conta bater um topo e voltar a esse mesmo topo. Mais de um ano seguindo a regra todos os dias, vendo a conta abaixo do melhor momento que já teve.
+> 752 dias é o maior intervalo entre a conta bater um topo e voltar a esse mesmo topo. Mais de um ano seguindo a regra todos os dias, vendo a conta abaixo do melhor momento que já teve.
 >
 > O resultado de cinco anos não mostra isso. Ele mostra onde você chegou, não o que você atravessou para chegar.
 

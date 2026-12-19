@@ -4,9 +4,9 @@ date: 2026-12-18
 description: "A série do pregão chegou inteira? O que já foi publicado continua valendo? Medido todo dia, depois do fechamento."
 ---
 
-# ⚠ 4 ponto(s) de atenção
+# ⚠ 827 ponto(s) de atenção
 
-*Medido em 18/12/2026 às 18:52 · último pregão no acervo: 18/12/2026*
+*Medido em 18/12/2026 às 21:51 · último pregão no acervo: 18/12/2026*
 
 Esta página responde três perguntas sobre os dados que alimentam os setups, todo dia, depois do fechamento. Ela não conserta nada — mede e avisa.
 
@@ -18,12 +18,12 @@ Esta página responde três perguntas sobre os dados que alimentam os setups, to
 
 ## As outras conferências desta rodada
 
-- [Volume do feed × B3](/auditoria/volume-feed-b3) — **25 de 26** papéis com o volume do pregão de 17/12/2026 idêntico ao da B3 · medido em 18/12/2026 18:52
+- [Volume do feed × B3](/auditoria/volume-feed-b3) — **25 de 26** papéis com o volume do pregão de 17/12/2026 idêntico ao da B3 · medido em 18/12/2026 21:52
 - [Feed × barra diária](/auditoria/feed-barra-diaria) — O feed concorda com a barra diária?
 - [O que mudou e incidentes](/auditoria/mudou-e-incidentes) — O que já foi publicado mudou? · Incidentes registrados · Histórico das medições
 - [Saúde da rodada](/auditoria/saude-da-rodada) — O deploy precisou de segunda tentativa? · Conta real × sinal · Algum aviso deixou de sair? · Algum reserva segurou a página?
 
-Cada página acima é reescrita a cada rodada. Esta é a de 18/12/2026 às 18:52.
+Cada página acima é reescrita a cada rodada. Esta é a de 18/12/2026 às 21:51.
 
 ## A série do pregão chegou inteira?
 
@@ -42,8 +42,7 @@ Cada página acima é reescrita a cada rodada. Esta é a de 18/12/2026 às 18:52
 
 ### O que não está certo
 
-- ABEV3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.17) — CAUSA: ajuste PARCIAL, o trecho das 14:15 em diante esta multiplicado por 0.9765 e o resto do dia nao
-- RDOR3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.17) — conferir QUAL DOS DOIS lados esta errado antes de mexer
+- ABEV3: o feed discorda da barra diaria no ultimo pregao comparavel (2026.12.17) — CAUSA: ajuste PARCIAL, o trecho ANTES das 18:00 esta multiplicado por 0.9752 e o resto do dia nao
 - ABEV3: volume do dia no feed difere da B3 no ultimo pregao (17/12/2026): feed 63.638.200 x B3 54.553.300 (+16,65%) — o preco pode estar certo; conferir negocio cancelado, direto ou barra perdida antes de mexer
 
 ### Poucos negócios (informativo, não é falha do feed)

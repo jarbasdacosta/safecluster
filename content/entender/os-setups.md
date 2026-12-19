@@ -5,7 +5,7 @@ description: "As regras de cada setup e a ficha completa"
 tags: [entender]
 ---
 
-São **16 setups** testados. As regras de cada um vêm prontas de um vídeo ou livro e **não são ajustadas olhando os nossos dados** — isso é o que separa um teste de uma desculpa. Cada um tem a sua própria página, com as regras em tabela de compra e venda, o vídeo de origem e as estatísticas separadas entre o período de treino e o de teste.
+São **15 setups** testados. As regras de cada um vêm prontas de um vídeo ou livro e **não são ajustadas olhando os nossos dados** — isso é o que separa um teste de uma desculpa. Cada um tem a sua própria página, com as regras em tabela de compra e venda, o vídeo de origem e as estatísticas separadas entre o período de treino e o de teste.
 
 > [!note] Treino e teste, e por que separar
 > Os dados são cortados em dois na data de 01/01/2024.
@@ -35,27 +35,26 @@ Cada medida responde a uma pergunta diferente. Nenhuma delas sozinha diz se o se
 >
 > **A expectativa junta as duas numa só conta** e responde a única pergunta que interessa: repetindo esta regra muitas vezes, o dinheiro sobe ou desce? Positiva, sobe. Negativa, desce — não importa o acerto.
 
-## Os 16 setups, comparados
+## Os 15 setups, comparados
 Arriscando **1% do capital por operação**, partindo de R\$ 100.000. Clique no nome para ver as regras completas.
 
 | Setup | Ops/ano | Acerto | Payoff | Expect. | Virou | Por ano | Pior queda | Cauda |
 |---|---|---|---|---|---|---|---|---|
 | [Donchian com Médias](../setups/donchian-com-medias) | 262 | 20% | 5,38 | 0,21 | R\$ 1.088.599 | +59% | -26% | -39% |
-| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 347 | 34% | 2,31 | 0,13 | R\$ 759.103 | +48% | -26% | -33% |
+| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | 347 | 34% | 2,30 | 0,13 | R\$ 712.113 | +46% | -26% | -33% |
 | [GPS de Médias](../setups/gps-de-medias) | 245 | 23% | 4,22 | 0,19 | R\$ 676.694 | +45% | -25% | -42% |
-| [IFR de Tendência](../setups/ifr-de-tendencia) | 154 | 32% | 2,95 | 0,25 | R\$ 625.650 | +43% | -12% | -25% |
-| [ADX da Manhã](../setups/adx-da-manha) | 358 | 18% | 5,23 | 0,13 | R\$ 575.661 | +41% | -35% | -53% |
-| [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 33 | 22% | 8,31 | 1,06 | R\$ 501.675 | +37% | -15% | -16% |
-| [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | 51 | 36% | 3,42 | 0,59 | R\$ 433.627 | +33% | -9% | -14% |
-| [Primeira Vela de 80 Minutos](../setups/primeira-vela-80-min) ⚠️ | 95 | 22% | 5,45 | 0,31 | R\$ 384.218 | +30% | -18% | -23% |
-| [Vai na Onda](../setups/vai-na-onda) | 236 | 35% | 2,15 | 0,11 | R\$ 299.956 | +24% | -27% | -31% |
-| [Explosão da Bollinger](../setups/explosao-da-bollinger) | 239 | 26% | 3,29 | 0,11 | R\$ 291.689 | +23% | -37% | -42% |
-| [MACD na Tendência](../setups/macd-na-tendencia) | 179 | 22% | 4,74 | 0,13 | R\$ 282.343 | +22% | -12% | -23% |
+| [IFR de Tendência](../setups/ifr-de-tendencia) | 154 | 32% | 2,94 | 0,24 | R\$ 577.697 | +41% | -12% | -28% |
+| [ADX da Manhã](../setups/adx-da-manha) | 358 | 18% | 5,22 | 0,12 | R\$ 531.458 | +38% | -40% | -53% |
+| [Reversão com as Duas Médias](../setups/reversao-duas-medias) | 33 | 22% | 8,31 | 1,06 | R\$ 501.675 | +37% | -15% | -17% |
+| [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | 51 | 36% | 3,42 | 0,59 | R\$ 433.627 | +33% | -9% | -13% |
+| [Primeira Vela de 80 Minutos](../setups/primeira-vela-80-min) ⚠️ | 95 | 22% | 5,45 | 0,31 | R\$ 384.218 | +30% | -18% | -22% |
+| [Vai na Onda](../setups/vai-na-onda) | 236 | 35% | 2,15 | 0,11 | R\$ 300.087 | +24% | -26% | -33% |
+| [MACD na Tendência](../setups/macd-na-tendencia) | 179 | 22% | 4,74 | 0,13 | R\$ 282.343 | +22% | -12% | -22% |
 | [Pullback na Média](../setups/pullback-na-media) | 60 | 38% | 2,35 | 0,28 | R\$ 217.042 | +16% | -12% | -16% |
 | [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | 116 | 36% | 2,21 | 0,14 | R\$ 201.415 | +15% | -23% | -25% |
-| [Bandas de VWAP](../setups/bandas-de-vwap) | 308 | 25% | 3,30 | 0,04 | R\$ 162.128 | +10% | -27% | -28% |
+| [Explosão da Bollinger](../setups/explosao-da-bollinger) | 239 | 28% | 2,79 | 0,06 | R\$ 179.589 | +12% | -37% | -32% |
+| [Bandas de VWAP](../setups/bandas-de-vwap) | 308 | 25% | 3,29 | 0,04 | R\$ 162.946 | +10% | -27% | -27% |
 | [Primeira Vela de Quinta](../setups/primeira-vela-de-quinta) ⚠️ | 22 | 63% | 0,93 | 0,21 | R\$ 125.274 | +4% | -6% | -7% |
-| [Pullback no 50% do dia](../setups/fibo-50-do-dia) | 44 | 41% | 1,88 | 0,07 | R\$ 116.017 | +3% | -4% | -7% |
 | *CDI (sem operar nada)* | — | — | — | — | R\$ 184.268 | +13% | — | — |
 | *Ibovespa comprado e parado (BOVA11)* | — | — | — | — | R\$ 197.252 | +14% | -21% | — |
 
@@ -78,31 +77,29 @@ A mesma carteira, com o mesmo acerto e o mesmo payoff, dá resultados muito dife
 > Escolher o modo é uma decisão maior do que escolher a carteira. A etapa [4 · Por que a carteira mais lisa rende mais](suavidade) mostra como traduzir isso para o limite de perda que *você* aguenta.
 
 ## Quais setups entregam o que prometem
-Esta tabela não é sobre quanto cada setup rende. É sobre **se a promessa de risco dele se cumpre**. Para cada setup, comparamos a pior queda das combinações que o incluem com a das que não o incluem, no período de teste — cada linha medida em 59 combinações.
+Esta tabela não é sobre quanto cada setup rende. É sobre **se a promessa de risco dele se cumpre**. Para cada setup, comparamos a pior queda das combinações que o incluem com a das que não o incluem, no período de teste — cada linha medida em 31 combinações.
 
 | Setup | Queda com ele | Sem ele | Diferença |  |
 |---|---|---|---|---|
-| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | -28% | -23% | **-5 pontos** | decepciona |
-| [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | -25% | -22% | **-3 pontos** | decepciona |
-| [MACD na Tendência](../setups/macd-na-tendencia) | -25% | -22% | **-3 pontos** | decepciona |
-| [IFR de Tendência](../setups/ifr-de-tendencia) | -25% | -22% | **-3 pontos** | decepciona |
-| [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | -24% | -24% | **-1 pontos** | neutro |
-| [Reversão com as Duas Médias](../setups/reversao-duas-medias) | -24% | -24% | **+0 pontos** | neutro |
-| [Pullback no 50% do dia](../setups/fibo-50-do-dia) | -24% | -24% | **+1 pontos** | neutro |
+| [Tendência Forte do Dia](../setups/tendencia-forte-do-dia) | -28% | -24% | **-5 pontos** | decepciona |
+| [IFR de Tendência](../setups/ifr-de-tendencia) | -26% | -23% | **-3 pontos** | neutro |
+| [Extremos da Semana (virada de mão)](../setups/extremos-da-semana-virada) | -25% | -23% | **-2 pontos** | neutro |
+| [MACD na Tendência](../setups/macd-na-tendencia) | -26% | -24% | **-2 pontos** | neutro |
+| [Rompimento da Bollinger](../setups/rompimento-da-bollinger) | -24% | -25% | **+1 pontos** | neutro |
+| [Reversão com as Duas Médias](../setups/reversao-duas-medias) | -24% | -25% | **+1 pontos** | neutro |
 | [Pullback na Média](../setups/pullback-na-media) | -24% | -25% | **+1 pontos** | neutro |
-| [Vai na Onda](../setups/vai-na-onda) | -22% | -24% | **+3 pontos** | neutro |
 
 O extremo de cima é claro: as combinações que incluem `tendencia-forte-do-dia` caem 5 pontos a mais do que as que não o incluem.
 
-> [!example] E o que fizemos com essa informação: nada
-> **Tentamos usar essa tabela e não funcionou.** Tirar os piores do universo foi testado com 3 cortes diferentes e os cortes discordaram entre si — 1,45× de espalhamento no retorno e 1,03× no erro de risco.
+> [!example] E o que fizemos com essa informação: testamos
+> Tirar os piores do universo antes de escolher foi testado com 3 cortes: peneira 10 setups rende 1,45× o sorteio · peneira 8 setups rende 1,37× o sorteio · peneira 9 setups rende 1,37× o sorteio.
 >
-> Uma família cujos membros discordam não é uma regra, é um ajuste ao período. Então ela sai da disputa inteira. A medida é real; transformá-la em filtro, nesta rodada, não deu certo.
+> Os cortes não se contradisseram, mas a regra adotada pelo método acabou sendo outra — *grupo de cima + menor cauda*, que rende 1,42× o sorteio. A melhor peneira rende mais que ela, e mesmo assim não foi adotada: entre regras estatisticamente indistinguíveis o desempate é o erro de calibração, não o retorno — e a adotada cumpre melhor a promessa de risco. A medida da tabela acima fica registrada porque é informação para você decidir, não porque virou regra.
 >
-> A etapa [6 · O método de escolha](o-metodo) mostra esses números.
+> A etapa [6 · O método de escolha](o-metodo) tem a comparação completa.
 
 > [!abstract] Confira a conta você mesmo
-> <a href="setups.xlsx" target="_blank" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">⬇ Baixar setups.xlsx</a> — os 16 setups com a ficha completa nos três modos de risco, ano a ano, e a tabela de degradação
+> <a href="setups.xlsx" target="_blank" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">⬇ Baixar setups.xlsx</a> — os 15 setups com a ficha completa nos três modos de risco, ano a ano, e a tabela de degradação
 >
 > A planilha sai do mesmo cálculo que esta página, não de um cálculo paralelo: contratos inteiros, mesmo custo, mesmas regras. Se os números divergirem, é defeito nosso e queremos saber.
 

@@ -6,7 +6,7 @@ tags: [setup]
 
 **Qual arquivo de robô (EA do MetaTrader 5) opera quais setups.** O nome do arquivo traz a versão, e a mesma versão aparece na primeira linha do quadro do robô no gráfico. [Voltar para os setups](./)
 
-*Página gerada em 18/12/2026 18:49 BRT · ranking do motor de 18/12/2026 18:49.*
+*Página gerada em 18/12/2026 21:49 BRT · ranking do motor de 18/12/2026 21:49.*
 
 ## Em uso
 
@@ -16,7 +16,7 @@ tags: [setup]
 
 Mini índice (WIN), gráfico de 15 minutos · risco padrão de 1,23% do saldo por operação · em uso desde 03/12/2026 09:42.
 
-Essa combinação é a **8ª do [ranking de carteiras](../entender/o-ranking)**.
+Essa combinação é a **6ª do [ranking de carteiras](../entender/o-ranking)**.
 
 | Setup | No robô | Veredito do teste |
 |---|---|---|

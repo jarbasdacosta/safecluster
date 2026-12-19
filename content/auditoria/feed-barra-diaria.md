@@ -1,10 +1,10 @@
 ---
-title: "Feed × barra diária · 18/12/2026 18:52"
+title: "Feed × barra diária · 18/12/2026 21:51"
 date: 2026-12-18
-description: "Auditoria dos dados: Feed × barra diária. Medido em 18/12/2026 às 18:52."
+description: "Auditoria dos dados: Feed × barra diária. Medido em 18/12/2026 às 21:51."
 ---
 
-*Medido em 18/12/2026 às 18:52 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 18/12/2026 às 21:51 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O feed concorda com a barra diária?
 
@@ -18,7 +18,7 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 
 | Ativo | Referência | Pregões comparáveis | Divergentes | Ajustados | Último pregão |
 |---|---|---:|---:|---:|---|
-| ABEV3 | B3 | 43 | 2 | 0 | 2026.12.17: **DIVERGE** — minima -0.35 |
+| ABEV3 | B3 | 43 | 1 | 42 | 2026.12.17: **DIVERGE** — abertura -0.38, maxima -0.23, minima -0.37 |
 | AXIA3 | B3 | 44 | 1 | 0 | 2026.12.17: bate |
 | B3SA3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
 | BBAS3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
@@ -36,7 +36,7 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 | PETR3 | B3 | 43 | 0 | 35 | 2026.12.17: bate |
 | PETR4 | B3 | 43 | 0 | 35 | 2026.12.17: bate |
 | PRIO3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
-| RDOR3 | B3 | 44 | 2 | 0 | 2026.12.17: **DIVERGE** — minima -0.15, fechamento -0.15 |
+| RDOR3 | B3 | 44 | 0 | 44 | 2026.12.17: série **ajustada** (fator 0.9959) — não é divergência |
 | RENT3 | B3 | 43 | 1 | 0 | 2026.12.17: bate |
 | SBSP3 | B3 | 43 | 2 | 16 | 2026.12.17: bate |
 | SUZB3 | B3 | 43 | 0 | 39 | 2026.12.17: bate |
@@ -49,7 +49,7 @@ Foi o que quase aconteceu em 30/11/2026 com o pregão de 26/10/2026. O feed e a 
 
 **Divergências recentes com causa nomeada.** O dia continua contado como divergente, porque um trecho dele está em outra escala: o MT5 aplicou o ajuste do evento societário só a parte das barras.
 
-- **ABEV3** · 2026.12.17: ajuste PARCIAL, trecho das 14:15 em diante x 0.9765
+- **ABEV3** · 2026.12.17: ajuste PARCIAL, trecho ANTES das 18:00 x 0.9752
 
 Tolerância medida, não arbitrada: no índice, 1 ponto em 167 mil é arredondamento — aconteceu em 04, 05 e 06/11/2026 e em mais nenhum dos 125 pregões comparáveis. No WIN, onde o tick vale 5 pontos, qualquer diferença conta.
 

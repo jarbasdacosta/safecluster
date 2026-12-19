@@ -1,10 +1,10 @@
 ---
-title: "Saúde da rodada · 18/12/2026 18:52"
+title: "Saúde da rodada · 18/12/2026 21:51"
 date: 2026-12-18
-description: "Auditoria dos dados: Saúde da rodada. Medido em 18/12/2026 às 18:52."
+description: "Auditoria dos dados: Saúde da rodada. Medido em 18/12/2026 às 21:51."
 ---
 
-*Medido em 18/12/2026 às 18:52 · parte da [Auditoria dos dados](/auditoria/)*
+*Medido em 18/12/2026 às 21:51 · parte da [Auditoria dos dados](/auditoria/)*
 
 ## O deploy precisou de segunda tentativa?
 
@@ -13,9 +13,9 @@ O site publica por um workflow do GitHub que tenta o deploy até três vezes, po
 | Site | Rodadas olhadas | Janela | Precisaram de retry |
 |---|---:|---|---:|
 | pendulodemercado | — | — | não medido: a API respondeu 404 Not Found |
-| safecluster | 10 | 14/12 18:47 a 17/12 18:48 | **0** |
+| safecluster | 10 | 15/12 08:08 a 18/12 18:53 | **0** |
 
-Medido em **17/12/2026 às 18:48**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
+Medido em **18/12/2026 às 18:53**. Cada retry que publicou é um erro 500 que o site tomou sem ninguém ver.
 
 ## Conta real × sinal
 

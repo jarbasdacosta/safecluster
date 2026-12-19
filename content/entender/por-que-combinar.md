@@ -20,7 +20,7 @@ Nos nossos dados, a 1% por operação:
 
 |  | Pior queda |
 |---|---|
-| Setup sozinho, o que cai mais | -37% |
+| Setup sozinho, o que cai mais | -40% |
 | Setup sozinho, o do meio da lista | -23% |
 | Carteira de vários setups, a do meio das 20 escolhidas | -24% |
 
@@ -35,16 +35,16 @@ Vale ser explícito, porque é contraintuitivo: o melhor setup sozinho (Donchian
 O que a combinação compra é **suavidade**. E a etapa seguinte mostra por que suavidade, no fim, vira mais dinheiro do que retorno bruto — o que faz toda a diferença e é a ideia menos óbvia deste site.
 
 ## Quantos setups juntar
-Testamos combinações de 1 a 10 setups — 15.913 no total. Mais do que isso tem dois problemas: cada setup novo acrescenta menos suavidade que o anterior (os períodos ruins começam a se sobrepor), e na prática você precisa acompanhar todos eles todos os dias.
+Testamos combinações de 1 a 10 setups — 8.099 no total. Mais do que isso tem dois problemas: cada setup novo acrescenta menos suavidade que o anterior (os períodos ruins começam a se sobrepor), e na prática você precisa acompanhar todos eles todos os dias.
 
 
 A página da [carteira](../setups/carteira) mostra um total menor de combinações. Não é outro dado: lá as carteiras são montadas com menos setups e ordenadas pela nota de sobrevivência, que é uma segunda opinião. A recomendada sai daqui, da busca completa, e a página da carteira diz o seu limite e o seu total.
 | Setups na carteira | Quantas entre as escolhidas |
 |---|---|
-| 3 | 2 |
+| 2 | 2 |
+| 3 | 7 |
 | 4 | 8 |
-| 5 | 7 |
-| 6 | 3 |
+| 5 | 3 |
 
 Entre as carteiras que o método escolheu, a distribuição acima mostra quantos setups ele preferiu juntar.
 

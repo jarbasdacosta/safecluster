@@ -8,7 +8,7 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · das 10h às 16h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "perde quase sempre, mas quando acerta paga tudo"](https://youtu.be/11F3W1gsnGM) · testado de forma independente nos nossos dados em 11/12/2026 · página gerada em 18/12/2026 18:49 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "perde quase sempre, mas quando acerta paga tudo"](https://youtu.be/11F3W1gsnGM) · testado de forma independente nos nossos dados em 18/12/2026 · página gerada em 18/12/2026 21:49 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
 > - **R\$ 1.088.599** arriscando **1% do capital** por operação (+59% ao ano · pior queda −26% · cauda −39%)
@@ -44,7 +44,7 @@ tags: [setup, win]
 
 ### Ficha técnica da versão publicada
 
-*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,10 / 1,29**), a mesma que a bateria testou em 11/12/2026. Os valores em pontos usam o ATR de 2.900 pts e o preço de 168.005 do último dado (18/12/2026 18:31) e mudam todo dia.*
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**ATR 0,10 / 1,29**), a mesma que a bateria testou em 18/12/2026. Os valores em pontos usam o ATR de 2.900 pts e o preço de 168.005 do último dado (18/12/2026 18:31) e mudam todo dia.*
 
 | Item | Na versão publicada |
 |---|---|
@@ -70,11 +70,11 @@ tags: [setup, win]
 | Versão | Regra | Acerto · payoff | Treino → teste (pts/op) | Ao ano (+ CDI) | Pior queda (+ CDI) |
 |---|---|---|---|---|---|
 | **ATR 0,10 / 1,29** (principal) | stop 0,103 ATR · alvo 1,286 ATR (12,5× o stop) | 20% · 5,29 | +45,6 → +45,5 | +41,1% | −10,5% |
-| **como no vídeo (alvo 100, break even 300)** | stop 300 · alvo 100 pts | 77% · 0,27 | −9,6 → −3,0 | +5,8% | −12,2% |
-| **alvo 1.000** | stop 300 · alvo 1.000 pts | 28% · 3,10 | +34,4 → +35,7 | +35,4% | −11,7% |
-| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | stop 200 · alvo 2.500 pts | 19% · 5,66 | +46,2 → +50,2 | +44,9% | −11,4% |
-| **sem break even** | stop 300 · alvo 100 pts | 77% · 0,27 | −9,6 → −3,0 | +5,8% | −12,2% |
-| **canal de 40 períodos** | stop 300 · alvo 100 pts | 78% · 0,27 | −6,1 → −0,1 | +10,0% | −8,3% |
+| **como no vídeo (alvo 100, break even 300)** | stop 300 · alvo 100 pts | 76% · 0,27 | −10,8 → −7,5 | +2,3% | −14,7% |
+| **alvo 1.000** | stop 300 · alvo 1.000 pts | 28% · 3,08 | +34,9 → +32,2 | +34,1% | −11,7% |
+| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | stop 200 · alvo 2.500 pts | 19% · 5,66 | +46,6 → +50,2 | +45,1% | −11,4% |
+| **sem break even** | stop 300 · alvo 100 pts | 76% · 0,27 | −10,8 → −7,5 | +2,3% | −14,7% |
+| **canal de 40 períodos** | stop 300 · alvo 100 pts | 77% · 0,27 | −7,2 → −4,2 | +7,3% | −10,8% |
 
 ## Estatísticas da operação (1 contrato, em pontos)
 
@@ -103,20 +103,20 @@ Cada operação já desconta **15 pontos de custo** (corretagem, emolumentos e e
 
 | | Treino | Teste | Total |
 |---|---|---|---|
-| Operações | 1.151 | 1.573 | 2.724 |
-| Operações por mês | 42,6 | 43,7 | 43,2 |
-| Taxa de acerto | 76,3% | 77,8% | 77,2% |
-| Bateram o alvo / o stop / zeraram no fim do dia | 76% / 24% / 0% | 78% / 22% / 1% | 77% / 23% / 0% |
+| Operações | 1.149 | 1.567 | 2.716 |
+| Operações por mês | 42,6 | 43,5 | 43,1 |
+| Taxa de acerto | 76,0% | 76,6% | 76,4% |
+| Bateram o alvo / o stop / zeraram no fim do dia | 76% / 24% / 0% | 77% / 23% / 1% | 76% / 23% / 0% |
 | Stop típico | 300 pts | 300 pts | 300 pts |
 | Ganho médio · perda média | +85 · −314 pts | +85 · −311 pts | +85 · −312 pts |
 | Payoff (ganho médio ÷ perda média) | 0,27 | 0,27 | 0,27 |
-| Fator de lucro (total ganho ÷ total perdido) | 0,87 | 0,96 | 0,92 |
-| Resultado médio por operação | −9,6 pts (+5,4 sem custo) | −3,0 pts (+12,0 sem custo) | −5,8 pts (+9,2 sem custo) |
-| **Lucro líquido** | **−11.005 pts · −R\$ 2.201** | **−4.675 pts · −R\$ 935** | **−15.680 pts · −R\$ 3.136** |
-| Pior queda (drawdown) | −12.250 pts · −R\$ 2.450 | −7.150 pts · −R\$ 1.430 | −18.900 pts · −R\$ 3.780 |
+| Fator de lucro (total ganho ÷ total perdido) | 0,86 | 0,90 | 0,88 |
+| Resultado médio por operação | −10,8 pts (+4,2 sem custo) | −7,5 pts (+7,5 sem custo) | −8,9 pts (+6,1 sem custo) |
+| **Lucro líquido** | **−12.375 pts · −R\$ 2.475** | **−11.680 pts · −R\$ 2.336** | **−24.055 pts · −R\$ 4.811** |
+| Pior queda (drawdown) | −13.620 pts · −R\$ 2.724 | −12.265 pts · −R\$ 2.453 | −25.385 pts · −R\$ 5.077 |
 | Maior sequência de perdas | 5 seguidas | 5 seguidas | 5 seguidas |
-| Compras: acerto · lucro | 76% · −6.110 pts | 78% · −1.460 pts | 77% · −7.570 pts |
-| Vendas: acerto · lucro | 77% · −4.895 pts | 78% · −3.215 pts | 77% · −8.110 pts |
+| Compras: acerto · lucro | 76% · −6.680 pts | 77% · −3.230 pts | 77% · −9.910 pts |
+| Vendas: acerto · lucro | 76% · −5.695 pts | 76% · −8.450 pts | 76% · −14.145 pts |
 
 ### Versão alvo 1.000
 
@@ -124,18 +124,18 @@ Cada operação já desconta **15 pontos de custo** (corretagem, emolumentos e e
 |---|---|---|---|
 | Operações | 608 | 816 | 1.424 |
 | Operações por mês | 22,5 | 22,7 | 22,6 |
-| Taxa de acerto | 27,8% | 27,9% | 27,9% |
+| Taxa de acerto | 27,8% | 27,8% | 27,8% |
 | Bateram o alvo / o stop / zeraram no fim do dia | 17% / 56% / 13% | 17% / 54% / 13% | 17% / 55% / 13% |
 | Stop típico | 300 pts | 300 pts | 300 pts |
-| Ganho médio · perda média | +773 · −250 pts | +753 · −243 pts | +762 · −246 pts |
-| Payoff (ganho médio ÷ perda média) | 3,09 | 3,11 | 3,10 |
-| Fator de lucro (total ganho ÷ total perdido) | 1,19 | 1,20 | 1,20 |
-| Resultado médio por operação | +34,4 pts (+49,4 sem custo) | +35,7 pts (+50,7 sem custo) | +35,1 pts (+50,1 sem custo) |
-| **Lucro líquido** | **+20.940 pts · R\$ 4.188** | **+29.095 pts · R\$ 5.819** | **+50.035 pts · R\$ 10.007** |
-| Pior queda (drawdown) | −7.705 pts · −R\$ 1.541 | −6.910 pts · −R\$ 1.382 | −7.705 pts · −R\$ 1.541 |
+| Ganho médio · perda média | +773 · −249 pts | +745 · −243 pts | +757 · −245 pts |
+| Payoff (ganho médio ÷ perda média) | 3,10 | 3,07 | 3,08 |
+| Fator de lucro (total ganho ÷ total perdido) | 1,19 | 1,18 | 1,19 |
+| Resultado médio por operação | +34,9 pts (+49,9 sem custo) | +32,2 pts (+47,2 sem custo) | +33,4 pts (+48,4 sem custo) |
+| **Lucro líquido** | **+21.240 pts · R\$ 4.248** | **+26.260 pts · R\$ 5.252** | **+47.500 pts · R\$ 9.500** |
+| Pior queda (drawdown) | −7.705 pts · −R\$ 1.541 | −7.260 pts · −R\$ 1.452 | −7.705 pts · −R\$ 1.541 |
 | Maior sequência de perdas | 11 seguidas | 19 seguidas | 19 seguidas |
-| Compras: acerto · lucro | 31% · +14.585 pts | 30% · +23.075 pts | 30% · +37.660 pts |
-| Vendas: acerto · lucro | 25% · +6.355 pts | 26% · +6.020 pts | 26% · +12.375 pts |
+| Compras: acerto · lucro | 31% · +14.885 pts | 30% · +21.575 pts | 30% · +36.460 pts |
+| Vendas: acerto · lucro | 25% · +6.355 pts | 26% · +4.685 pts | 26% · +11.040 pts |
 
 ### Versão alvo 2.500, stop 200 (payoff 5 do vídeo)
 
@@ -144,55 +144,55 @@ Cada operação já desconta **15 pontos de custo** (corretagem, emolumentos e e
 | Operações | 597 | 802 | 1.399 |
 | Operações por mês | 22,1 | 22,3 | 22,2 |
 | Taxa de acerto | 19,6% | 18,7% | 19,1% |
-| Bateram o alvo / o stop / zeraram no fim do dia | 1% / 66% / 20% | 2% / 67% / 17% | 2% / 66% / 18% |
+| Bateram o alvo / o stop / zeraram no fim do dia | 1% / 65% / 20% | 2% / 67% / 17% | 2% / 66% / 18% |
 | Stop típico | 200 pts | 200 pts | 200 pts |
-| Ganho médio · perda média | +973 · −180 pts | +1.046 · −179 pts | +1.014 · −179 pts |
-| Payoff (ganho médio ÷ perda média) | 5,42 | 5,85 | 5,66 |
-| Fator de lucro (total ganho ÷ total perdido) | 1,32 | 1,34 | 1,33 |
-| Resultado médio por operação | +46,2 pts (+61,2 sem custo) | +50,2 pts (+65,2 sem custo) | +48,5 pts (+63,5 sem custo) |
-| **Lucro líquido** | **+27.605 pts · R\$ 5.521** | **+40.225 pts · R\$ 8.045** | **+67.830 pts · R\$ 13.566** |
+| Ganho médio · perda média | +973 · −179 pts | +1.046 · −179 pts | +1.014 · −179 pts |
+| Payoff (ganho médio ÷ perda média) | 5,43 | 5,85 | 5,66 |
+| Fator de lucro (total ganho ÷ total perdido) | 1,32 | 1,34 | 1,34 |
+| Resultado médio por operação | +46,6 pts (+61,6 sem custo) | +50,2 pts (+65,2 sem custo) | +48,6 pts (+63,6 sem custo) |
+| **Lucro líquido** | **+27.805 pts · R\$ 5.561** | **+40.225 pts · R\$ 8.045** | **+68.030 pts · R\$ 13.606** |
 | Pior queda (drawdown) | −7.220 pts · −R\$ 1.444 | −6.010 pts · −R\$ 1.202 | −7.220 pts · −R\$ 1.444 |
 | Maior sequência de perdas | 24 seguidas | 23 seguidas | 24 seguidas |
-| Compras: acerto · lucro | 23% · +22.380 pts | 18% · +19.365 pts | 20% · +41.745 pts |
+| Compras: acerto · lucro | 23% · +22.580 pts | 18% · +19.365 pts | 20% · +41.945 pts |
 | Vendas: acerto · lucro | 17% · +5.225 pts | 19% · +20.860 pts | 18% · +26.085 pts |
 
 ### Versão sem break even
 
 | | Treino | Teste | Total |
 |---|---|---|---|
-| Operações | 1.151 | 1.573 | 2.724 |
-| Operações por mês | 42,6 | 43,7 | 43,2 |
-| Taxa de acerto | 76,3% | 77,8% | 77,2% |
-| Bateram o alvo / o stop / zeraram no fim do dia | 76% / 24% / 0% | 78% / 22% / 1% | 77% / 23% / 0% |
+| Operações | 1.149 | 1.567 | 2.716 |
+| Operações por mês | 42,6 | 43,5 | 43,1 |
+| Taxa de acerto | 76,0% | 76,6% | 76,4% |
+| Bateram o alvo / o stop / zeraram no fim do dia | 76% / 24% / 0% | 77% / 23% / 1% | 76% / 23% / 0% |
 | Stop típico | 300 pts | 300 pts | 300 pts |
 | Ganho médio · perda média | +85 · −314 pts | +85 · −311 pts | +85 · −312 pts |
 | Payoff (ganho médio ÷ perda média) | 0,27 | 0,27 | 0,27 |
-| Fator de lucro (total ganho ÷ total perdido) | 0,87 | 0,96 | 0,92 |
-| Resultado médio por operação | −9,6 pts (+5,4 sem custo) | −3,0 pts (+12,0 sem custo) | −5,8 pts (+9,2 sem custo) |
-| **Lucro líquido** | **−11.005 pts · −R\$ 2.201** | **−4.675 pts · −R\$ 935** | **−15.680 pts · −R\$ 3.136** |
-| Pior queda (drawdown) | −12.250 pts · −R\$ 2.450 | −7.150 pts · −R\$ 1.430 | −18.900 pts · −R\$ 3.780 |
+| Fator de lucro (total ganho ÷ total perdido) | 0,86 | 0,90 | 0,88 |
+| Resultado médio por operação | −10,8 pts (+4,2 sem custo) | −7,5 pts (+7,5 sem custo) | −8,9 pts (+6,1 sem custo) |
+| **Lucro líquido** | **−12.375 pts · −R\$ 2.475** | **−11.680 pts · −R\$ 2.336** | **−24.055 pts · −R\$ 4.811** |
+| Pior queda (drawdown) | −13.620 pts · −R\$ 2.724 | −12.265 pts · −R\$ 2.453 | −25.385 pts · −R\$ 5.077 |
 | Maior sequência de perdas | 5 seguidas | 5 seguidas | 5 seguidas |
-| Compras: acerto · lucro | 76% · −6.110 pts | 78% · −1.460 pts | 77% · −7.570 pts |
-| Vendas: acerto · lucro | 77% · −4.895 pts | 78% · −3.215 pts | 77% · −8.110 pts |
+| Compras: acerto · lucro | 76% · −6.680 pts | 77% · −3.230 pts | 77% · −9.910 pts |
+| Vendas: acerto · lucro | 76% · −5.695 pts | 76% · −8.450 pts | 76% · −14.145 pts |
 
 ### Versão canal de 40 períodos
 
 | | Treino | Teste | Total |
 |---|---|---|---|
-| Operações | 936 | 1.300 | 2.236 |
-| Operações por mês | 34,7 | 36,1 | 35,5 |
-| Taxa de acerto | 77,1% | 78,5% | 78,0% |
-| Bateram o alvo / o stop / zeraram no fim do dia | 77% / 23% / 0% | 78% / 21% / 1% | 78% / 22% / 0% |
+| Operações | 934 | 1.295 | 2.229 |
+| Operações por mês | 34,6 | 36,0 | 35,4 |
+| Taxa de acerto | 76,9% | 77,5% | 77,2% |
+| Bateram o alvo / o stop / zeraram no fim do dia | 77% / 23% / 0% | 77% / 22% / 1% | 77% / 22% / 0% |
 | Stop típico | 300 pts | 300 pts | 300 pts |
-| Ganho médio · perda média | +85 · −314 pts | +85 · −311 pts | +85 · −312 pts |
+| Ganho médio · perda média | +85 · −314 pts | +85 · −310 pts | +85 · −312 pts |
 | Payoff (ganho médio ÷ perda média) | 0,27 | 0,27 | 0,27 |
-| Fator de lucro (total ganho ÷ total perdido) | 0,91 | 1,00 | 0,96 |
-| Resultado médio por operação | −6,1 pts (+8,9 sem custo) | −0,1 pts (+14,9 sem custo) | −2,6 pts (+12,4 sem custo) |
-| **Lucro líquido** | **−5.755 pts · −R\$ 1.151** | **−125 pts · −R\$ 25** | **−5.880 pts · −R\$ 1.176** |
-| Pior queda (drawdown) | −6.890 pts · −R\$ 1.378 | −4.735 pts · −R\$ 947 | −10.955 pts · −R\$ 2.191 |
+| Fator de lucro (total ganho ÷ total perdido) | 0,90 | 0,94 | 0,92 |
+| Resultado médio por operação | −7,2 pts (+7,8 sem custo) | −4,2 pts (+10,8 sem custo) | −5,5 pts (+9,5 sem custo) |
+| **Lucro líquido** | **−6.725 pts · −R\$ 1.345** | **−5.445 pts · −R\$ 1.089** | **−12.170 pts · −R\$ 2.434** |
+| Pior queda (drawdown) | −7.860 pts · −R\$ 1.572 | −7.700 pts · −R\$ 1.540 | −13.390 pts · −R\$ 2.678 |
 | Maior sequência de perdas | 4 seguidas | 4 seguidas | 4 seguidas |
-| Compras: acerto · lucro | 76% · −5.460 pts | 78% · −270 pts | 77% · −5.730 pts |
-| Vendas: acerto · lucro | 79% · −295 pts | 79% · +145 pts | 79% · −150 pts |
+| Compras: acerto · lucro | 75% · −6.030 pts | 78% · −1.240 pts | 77% · −7.270 pts |
+| Vendas: acerto · lucro | 78% · −695 pts | 77% · −4.205 pts | 77% · −4.900 pts |
 
 ![Pontos acumulados com 1 contrato](setups/img/donchian-com-medias_pontos.png)
 
@@ -214,11 +214,11 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | | R\$ 10.000 viraram · ao ano | Pior queda | Oscilação · Sharpe | Meses acima: CDI · Ibov | Pior · melhor mês |
 |---|---|---|---|---|---|
 | **ATR 0,10 / 1,29** | **R\$ 57.479** · +41,1% | −10,5% | 19,3% · 1,26 | 66% · 56% | −7,5% · +16,8% |
-| **como no vídeo (alvo 100, break even 300)** | **R\$ 13.295** · +5,8% | −12,2% | 7,7% · −0,81 | 37% · 44% | −3,0% · +6,2% |
-| **alvo 1.000** | **R\$ 46.693** · +35,4% | −11,7% | 16,9% · 1,16 | 63% · 66% | −5,2% · +12,7% |
-| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | **R\$ 65.987** · +44,9% | −11,4% | 18,1% · 1,48 | 66% · 55% | −5,4% · +17,8% |
-| **sem break even** | **R\$ 13.295** · +5,8% | −12,2% | 7,7% · −0,81 | 37% · 44% | −3,0% · +6,2% |
-| **canal de 40 períodos** | **R\$ 16.218** · +10,0% | −8,3% | 6,9% · −0,34 | 44% · 44% | −2,2% · +5,3% |
+| **como no vídeo (alvo 100, break even 300)** | **R\$ 11.240** · +2,3% | −14,7% | 7,8% · −1,22 | 31% · 39% | −3,4% · +6,2% |
+| **alvo 1.000** | **R\$ 44.435** · +34,1% | −11,7% | 16,8% · 1,11 | 63% · 65% | −5,2% · +12,7% |
+| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | **R\$ 66.252** · +45,1% | −11,4% | 18,1% · 1,48 | 66% · 56% | −5,4% · +17,8% |
+| **sem break even** | **R\$ 11.240** · +2,3% | −14,7% | 7,8% · −1,22 | 31% · 39% | −3,4% · +6,2% |
+| **canal de 40 períodos** | **R\$ 14.300** · +7,3% | −10,8% | 6,9% · −0,69 | 37% · 40% | −2,5% · +5,3% |
 | **risco 1%** | **R\$ 205.021** · +81,2% | −23,6% | 40,2% · 1,37 | 66% · 65% | −11,4% · +44,8% |
 | **pura** | **R\$ 31.150** · +25,0% | −12,5% | 19,3% · 0,63 | 60% · 55% | −8,1% · +15,4% |
 | **CDI** | **R\$ 18.463** · +12,8% | 0,0% | 0,1% · — | — · 45% | +0,6% · +1,3% |
@@ -231,11 +231,11 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | | 2021* | 2022 | 2023 | 2024 | 2025 | 2026* | **No período** (média/ano · R\$ 10.000 viraram) |
 |---|---|---|---|---|---|---|---|
 | **ATR 0,10 / 1,29** | −6,9% | +74,2% | +29,5% | +17,2% | +46,7% | +59,1% | **+474,8%** (+41,1% · R\$ 57.479) |
-| **como no vídeo (alvo 100, break even 300)** | +0,2% | +0,1% | +2,3% | +2,0% | +16,7% | +8,9% | **+32,9%** (+5,8% · R\$ 13.295) |
-| **alvo 1.000** | −2,2% | +60,3% | +21,0% | +18,3% | +52,7% | +36,3% | **+366,9%** (+35,4% · R\$ 46.693) |
-| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | −9,5% | +79,2% | +33,1% | +16,1% | +46,2% | +80,0% | **+559,9%** (+44,9% · R\$ 65.987) |
-| **sem break even** | +0,2% | +0,1% | +2,3% | +2,0% | +16,7% | +8,9% | **+32,9%** (+5,8% · R\$ 13.295) |
-| **canal de 40 períodos** | −0,7% | +11,2% | +3,3% | +11,0% | +15,7% | +10,8% | **+62,2%** (+10,0% · R\$ 16.218) |
+| **como no vídeo (alvo 100, break even 300)** | +0,2% | −0,9% | +0,4% | −1,9% | +12,5% | +2,1% | **+12,4%** (+2,3% · R\$ 11.240) |
+| **alvo 1.000** | −2,2% | +61,3% | +21,0% | +15,3% | +51,6% | +33,2% | **+344,3%** (+34,1% · R\$ 44.435) |
+| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | −9,5% | +79,9% | +33,1% | +16,1% | +46,2% | +80,0% | **+562,5%** (+45,1% · R\$ 66.252) |
+| **sem break even** | +0,2% | −0,9% | +0,4% | −1,9% | +12,5% | +2,1% | **+12,4%** (+2,3% · R\$ 11.240) |
+| **canal de 40 períodos** | −0,7% | +10,1% | +2,3% | +6,9% | +12,3% | +6,4% | **+43,0%** (+7,3% · R\$ 14.300) |
 | **risco 1%** | −14,9% | +173,6% | +51,8% | +25,9% | +129,6% | +100,6% | **+1950,2%** (+81,2% · R\$ 205.021) |
 | **CDI** | +1,3% | +12,3% | +13,0% | +10,8% | +14,2% | +13,5% | **+84,6%** (+12,8% · R\$ 18.463) |
 | **Ibovespa** | −0,7% | +4,7% | +22,3% | −10,4% | +34,0% | +2,4% | **+56,4%** (+9,2% · R\$ 15.638) |
@@ -319,26 +319,26 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 | Versão (+ CDI) | R\$ 5.000 por contrato | R\$ 10.000 por contrato | R\$ 20.000 por contrato | R\$ 40.000 por contrato |
 |---|---|---|---|---|
 | **ATR 0,10 / 1,29** | +70% ao ano · queda −22% | +41% ao ano · queda −10% | +27% ao ano · queda −5% | +20% ao ano · queda −2% |
-| **como no vídeo (alvo 100, break even 300)** | −1% ao ano · queda −38% | +6% ao ano · queda −12% | +9% ao ano · queda −3% | +11% ao ano · queda −1% |
-| **alvo 1.000** | +58% ao ano · queda −24% | +35% ao ano · queda −12% | +24% ao ano · queda −5% | +18% ao ano · queda −2% |
-| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | +80% ao ano · queda −24% | +45% ao ano · queda −11% | +28% ao ano · queda −5% | +20% ao ano · queda −2% |
-| **sem break even** | −1% ao ano · queda −38% | +6% ao ano · queda −12% | +9% ao ano · queda −3% | +11% ao ano · queda −1% |
-| **canal de 40 períodos** | +7% ao ano · queda −23% | +10% ao ano · queda −8% | +11% ao ano · queda −2% | +12% ao ano · queda −1% |
+| **como no vídeo (alvo 100, break even 300)** | −8% ao ano · queda −45% | +2% ao ano · queda −15% | +8% ao ano · queda −4% | +10% ao ano · queda −1% |
+| **alvo 1.000** | +55% ao ano · queda −24% | +34% ao ano · queda −12% | +23% ao ano · queda −5% | +18% ao ano · queda −2% |
+| **alvo 2.500, stop 200 (payoff 5 do vídeo)** | +81% ao ano · queda −24% | +45% ao ano · queda −11% | +28% ao ano · queda −5% | +20% ao ano · queda −2% |
+| **sem break even** | −8% ao ano · queda −45% | +2% ao ano · queda −15% | +8% ao ano · queda −4% | +10% ao ano · queda −1% |
+| **canal de 40 períodos** | +2% ao ano · queda −28% | +7% ao ano · queda −11% | +10% ao ano · queda −2% | +11% ao ano · queda −1% |
 
 *Referência: CDI +13% ao ano · Ibovespa +9% ao ano, pior queda −22%.*
 
 ## O que os testes mostraram
 
-*Testes de robustez rodados em 11/12/2026.*
+*Testes de robustez rodados em 18/12/2026.*
 
 | Pergunta | Resposta |
 |---|---|
-| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 2714 operações, 77% de acerto e fator de lucro 1,14. O vídeo mostra: 2.908 operações · 24% de acerto · payoff 3,46 (desde 2015, sem custo). |
-| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,22R por operação no treino (p 0,005) e +0,24R no teste (p 0,000). |
-| **É sorte de parâmetro?** | 9 de 12 combinações de stop × alvo deram lucro no treino **e** no teste (−0,06 a +0,24R por operação). |
-| **Cada condição importa?** | COMPLETO (versão principal): +0,22 → +0,24R · sem as três médias: +0,12 → +0,12R · canal de 10 períodos: +0,22 → +0,16R · sem break even: +0,20 → +0,24R · o dia todo (9h–17h): +0,16 → +0,17R (treino → teste). |
+| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 2716 operações, 76% de acerto e fator de lucro 1,09. O vídeo mostra: 2.908 operações · 24% de acerto · payoff 3,46 (desde 2015, sem custo). |
+| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +0,22R por operação no treino (p 0,004) e +0,23R no teste (p 0,000). |
+| **É sorte de parâmetro?** | 9 de 12 combinações de stop × alvo deram lucro no treino **e** no teste (−0,07 a +0,23R por operação). |
+| **Cada condição importa?** | COMPLETO (versão principal): +0,22 → +0,23R · sem as três médias: +0,12 → +0,11R · canal de 10 períodos: +0,22 → +0,15R · sem break even: +0,20 → +0,22R · o dia todo (9h–17h): +0,16 → +0,16R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu **ATR**. |
-| **E se o custo for maior?** | 15 pts: +0,22 → +0,24R · 25 pts: +0,17 → +0,19R · 30 pts: +0,15 → +0,16R (treino → teste). |
+| **E se o custo for maior?** | 15 pts: +0,22 → +0,23R · 25 pts: +0,17 → +0,18R · 30 pts: +0,15 → +0,15R (treino → teste). |
 
 ## Riscos e cuidados
 

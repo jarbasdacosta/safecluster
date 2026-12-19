@@ -16,14 +16,14 @@ Esta página mostra as duas no mesmo eixo.
 
 | | lote inteiro | fracionário |
 |---|---:|---:|
-| Capital final | **R\$ 15.296.046** | R\$ 26.680.661 |
+| Capital final | **R\$ 14.542.079** | R\$ 24.669.189 |
 | Quantas vezes maior | — | **1,7x** |
 | Chegou a zerar | não | impossível por construção |
-| Operações no teto de 2.000 contratos | **104 de 1.534 (7%)** | sem teto |
+| Operações no teto de 2.000 contratos | **92 de 1.534 (6%)** | sem teto |
 
 ## O que isso quer dizer na prática
 
-**O teto de contratos é o que separa as duas curvas.** Em 7% das operações a posição travou em 2.000 contratos: ali o risco de 0,97% por operação **não foi aplicado**, porque a conta pedia mais contratos do que o teto permite. Dali em diante o capital cresce e a posição não, então o retorno percentual encolhe conforme a conta engorda.
+**O teto de contratos é o que separa as duas curvas.** Em 6% das operações a posição travou em 2.000 contratos: ali o risco de 0,97% por operação **não foi aplicado**, porque a conta pedia mais contratos do que o teto permite. Dali em diante o capital cresce e a posição não, então o retorno percentual encolhe conforme a conta engorda.
 
 **Por isso o múltiplo da curva fracionária não é uma meta.** Ele descreve uma carteira sem limite de tamanho, que não existe no mini índice. O número que vale para planejar é o da coluna da esquerda.
 

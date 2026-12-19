@@ -8,11 +8,11 @@ tags: [setup, win]
 
 ✅ aprovado · Mini índice (WIN) · gráfico de 15 minutos · sinais das 9h às 12h
 
-🎬 **Vídeo de origem:** [Arthur 777 – "duas médias móveis bizarras no day trade"](https://youtu.be/yRx4xexriLY) · testado de forma independente nos nossos dados em 11/12/2026 · página gerada em 18/12/2026 18:49 BRT · [voltar para todos os setups](./)
+🎬 **Vídeo de origem:** [Arthur 777 – "duas médias móveis bizarras no day trade"](https://youtu.be/yRx4xexriLY) · testado de forma independente nos nossos dados em 18/12/2026 · página gerada em 18/12/2026 21:49 BRT · [voltar para todos os setups](./)
 
 > [!success] Em resumo: R\$ 100.000 aplicados em nov/2021 viraram
-> - **R\$ 501.675** arriscando **1% do capital** por operação (+37% ao ano · pior queda −15% · cauda −16%)
-> - **R\$ 1.876.546** arriscando **2% do capital** por operação (+77% ao ano · pior queda −28% · cauda −29%)
+> - **R\$ 501.675** arriscando **1% do capital** por operação (+37% ao ano · pior queda −15% · cauda −17%)
+> - **R\$ 1.876.546** arriscando **2% do capital** por operação (+77% ao ano · pior queda −28% · cauda −31%)
 >
 > - **R\$ 184.268** CDI (sem operar nada) — +13% ao ano, praticamente sem queda
 > - **R\$ 197.252** Ibovespa comprado e parado (BOVA11) — +14% ao ano, pior queda −21%
@@ -46,7 +46,7 @@ tags: [setup, win]
 
 ### Ficha técnica da versão publicada
 
-*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**só vendas · stop 150 · alvo 2.000**), a mesma que a bateria testou em 11/12/2026. Os valores em pontos usam o ATR de 2.900 pts e o preço de 168.005 do último dado (18/12/2026 18:31) e mudam todo dia.*
+*O quadro acima descreve as regras como o vídeo as apresenta. Esta ficha traz os números que valem na versão publicada (**só vendas · stop 150 · alvo 2.000**), a mesma que a bateria testou em 18/12/2026. Os valores em pontos usam o ATR de 2.900 pts e o preço de 168.005 do último dado (18/12/2026 18:31) e mudam todo dia.*
 
 | Item | Na versão publicada |
 |---|---|
@@ -357,23 +357,23 @@ A conta usa **R\$ 10.000 de capital para cada contrato** (o número de contrato
 
 ## O que os testes mostraram
 
-*Testes de robustez rodados em 11/12/2026.*
+*Testes de robustez rodados em 18/12/2026.*
 
 | Pergunta | Resposta |
 |---|---|
-| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 156 operações, 29% de acerto e fator de lucro 2,39. O vídeo mostra: 289 operações · payoff 2,31 · fator de lucro 1,69 · pior queda 7,83% (desde 10/12/2021, sem custo, operando os dois lados). |
-| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +1,19R por operação no treino (p 0,000) e +1,24R no teste (p 0,001). |
-| **É sorte de parâmetro?** | 16 de 16 combinações de stop × alvo deram lucro no treino **e** no teste (+0,37 a +1,26R por operação). |
-| **Cada condição importa?** | COMPLETO (versão principal): +1,19 → +1,24R · sem o filtro das médias 50/200: +0,29 → +0,23R · sem exigir a cor da vela: +0,91 → +0,33R · entrada a mercado: +0,77 → +0,72R · com o limite de 3 por dia: +1,11 → +1,23R · os dois lados: +0,71 → +0,35R · só compras (a perna descartada): −0,02 → −0,20R · o dia todo, até 17h: +0,50 → +0,55R (treino → teste). |
+| **Bate com o vídeo?** | Na versão do vídeo, sem custo, nossos dados deram 158 operações, 28% de acerto e fator de lucro 2,35. O vídeo mostra: 289 operações · payoff 2,31 · fator de lucro 1,69 · pior queda 7,83% (desde 10/12/2021, sem custo, operando os dois lados). |
+| **Ganha do acaso?** | Entradas quaisquer nos mesmos horários ficam perto de zero; o setup faz +1,19R por operação no treino (p 0,000) e +1,14R no teste (p 0,000). |
+| **É sorte de parâmetro?** | 16 de 16 combinações de stop × alvo deram lucro no treino **e** no teste (+0,26 a +1,22R por operação). |
+| **Cada condição importa?** | COMPLETO (versão principal): +1,19 → +1,14R · sem o filtro das médias 50/200: +0,29 → +0,16R · sem exigir a cor da vela: +0,91 → +0,30R · entrada a mercado: +0,77 → +0,69R · com o limite de 3 por dia: +1,11 → +1,12R · os dois lados: +0,71 → +0,33R · só compras (a perna descartada): −0,02 → −0,20R · o dia todo, até 17h: +0,50 → +0,53R (treino → teste). |
 | **Pontos, % ou ATR?** | O treino escolheu manter como no vídeo. |
-| **E se o custo for maior?** | 15 pts: +1,19 → +1,24R · 25 pts: +1,13 → +1,17R · 30 pts: +1,09 → +1,14R (treino → teste). |
+| **E se o custo for maior?** | 15 pts: +1,19 → +1,14R · 25 pts: +1,13 → +1,08R · 30 pts: +1,09 → +1,04R (treino → teste). |
 
 ## Riscos e cuidados
 
 - **Fases ruins:** a pior queda da versão só vendas · stop 150 · alvo 2.000 foi de −R\$ 594 por contrato (começou em jul/2023, recuperada em jun/2024); 18 perdas seguidas aconteceram no período.
 - **Mês a mês é quase cara ou coroa:** a versão só vendas · stop 150 · alvo 2.000 + CDI ficou abaixo do CDI em 56% dos meses. O resultado aparece no ano.
 - **Stop curto** (~150 pts): o custo e o escorregão pesam mais — veja "E se o custo for maior?".
-- **Opera pouco** (~2,6 operações por mês): os números têm mais incerteza.
+- **Opera pouco** (~2,7 operações por mês): os números têm mais incerteza.
 - **Anos negativos:** 2021.
 - **Acerto de ~22%:** a maioria das operações dá stop; sequências de stops são normais.
 - **Amostra pequena:** 155 operações em cinco anos, cerca de 2,5 por mês. Com 29% de acerto, o intervalo em torno do resultado é largo; o que dá confiança é o teste contra 6.000 sorteios de entradas ao acaso nos mesmos horários, não o tamanho da amostra.
@@ -416,7 +416,7 @@ Os três modos de risco lado a lado. **dividido** é 1% repartido entre os setup
 | Rentabilidade ao ano | +36,8% | +36,8% | +76,8% |
 | Pior queda do período | -14,8% | -14,8% | -27,7% |
 | Pior queda dentro de um ano | -12,3% | -12,3% | -23,3% |
-| Cauda — pior em 1 de 20 anos | -15,9% | -15,9% | -29,4% |
+| Cauda — pior em 1 de 20 anos | -16,6% | -16,6% | -30,5% |
 | Maior tempo sem novo topo (dias) | 336 | 336 | 336 |
 | Meses positivos | 43% | 43% | 43% |
 | Sharpe | 1,43 | 1,43 | 1,41 |

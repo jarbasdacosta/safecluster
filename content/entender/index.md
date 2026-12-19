@@ -24,7 +24,7 @@ Abaixo está o raciocínio completo: **por que juntar setups, como escolher quai
 | Etapa | O que ela responde |
 |---|---|
 | [1 · O problema](o-problema) | O que incomoda em operar um setup sozinho |
-| [2 · Os setups, um por um](os-setups) | Os 16 setups testados, as regras de cada um e a ficha completa |
+| [2 · Os setups, um por um](os-setups) | Os 15 setups testados, as regras de cada um e a ficha completa |
 | [3 · Por que combinar](por-que-combinar) | O que se ganha juntando — e não é retorno |
 | [4 · Por que a carteira mais lisa rende mais](suavidade) | A ideia central: suavidade vira dinheiro |
 | [5 · O que o passado consegue prever](o-que-o-passado-preve) | O que se repete do passado para o futuro e o que não |
@@ -40,16 +40,16 @@ Além delas: o **[glossário](glossario)**, com todos os termos usados, e as pla
 |  |  |
 |---|---|
 | Período estudado | 26/10/2021 a 18/12/2026 (5,1 anos, 1.278 dias de bolsa) |
-| Setups testados | 16 — 14 entram nas combinações |
-| Combinações avaliadas | 15.913 (de 1 a 10 setups cada) — 145 cabem no limite de perda (nesta rodada só pelo corte da queda: a cauda ficou de fora) |
+| Setups testados | 15 — 13 entram nas combinações |
+| Combinações avaliadas | 8.099 (de 1 a 10 setups cada) — 77 cabem no limite de perda (nesta rodada só pelo corte da queda: a cauda ficou de fora) |
 | Capital de partida | R\$ 100.000 |
 | Custo por operação | 15 pontos, já descontados de todo resultado |
 | Alvo de calibração da queda | 24% do patrimônio (33% no extremo) |
-| Queda esperada operando à frente | **30%** — o alvo vezes a degradação medida (1,25×) |
+| Queda esperada operando à frente | **31%** — o alvo vezes a degradação medida (1,29×) |
 
 > [!warning] O alvo de queda não é uma promessa
 > 24% é o número para o qual o risco de cada carteira é calibrado **usando o passado**. Quando esse mesmo procedimento é testado de verdade — calibrar só com os dados antigos e aplicar adiante — a queda que vem é maior.
 >
 > Por isso as duas linhas acima são diferentes, e é a segunda que vale para quem vai operar. A [etapa 10](entender/limites) mostra a medição.
 
-*Gerado em 18/12/2026 18:52 a partir dos dados de 18/12/2026.*
+*Gerado em 18/12/2026 21:51 a partir dos dados de 18/12/2026.*
